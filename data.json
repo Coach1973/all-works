@@ -401,6 +401,29 @@
    "aliases": []
   },
   {
+   "id": "christmas-wreath-1220",
+   "name": "聖誕花圈手作課｜真花 × 親手製作・2026/12/20（日）台中",
+   "desc": "2026/12/20（日）14:00-17:00 台中。跟江宜倫老師學唱一首聖誕歌，再親手做一個約 12 吋的真花聖誕花圈帶回家。會員 399 元，非會員 699 元。",
+   "url": "https://event.bymyway.com/curated/christmas-wreath-1220/",
+   "repoUrl": "https://github.com/Coach1973/christmas-wreath-1220",
+   "repo": "christmas-wreath-1220",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "christmas-wreath-1220.bymyway.com",
+    "christmas-wreath-1220.netlify.app",
+    "coach1973.github.io/christmas-wreath-1220",
+    "event.bymyway.com/christmas-wreath-1220",
+    "event.bymyway.com/curated/christmas-wreath-1220"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-29",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "bni-chapters",
    "name": "BNI大台南南區・分會列表",
    "desc": "",
@@ -448,6 +471,54 @@
    "aliases": [
     "大教練"
    ]
+  },
+  {
+   "id": "alumni-chapter-campaign",
+   "name": "校友會分會經營手冊｜成功大學 × 藝術類大學校友會運作模式 × 佩佩老師競選台南分會理事長",
+   "desc": "",
+   "url": "https://coach1973.github.io/alumni-chapter-campaign/",
+   "repoUrl": "https://github.com/Coach1973/alumni-chapter-campaign",
+   "repo": "alumni-chapter-campaign",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "alumni-chapter-campaign.bymyway.com",
+    "alumni-chapter-campaign.netlify.app",
+    "coach1973.github.io/alumni-chapter-campaign",
+    "event.bymyway.com/alumni-chapter-campaign",
+    "event.bymyway.com/curated/alumni-chapter-campaign"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-11-29",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "佩老師"
+   ]
+  },
+  {
+   "id": "all-works",
+   "name": "完整作品一覽（教練自用清單，noindex）",
+   "desc": "完整作品一覽（教練自用清單，noindex）",
+   "url": "https://coach1973.github.io/all-works/",
+   "repoUrl": "https://github.com/Coach1973/all-works",
+   "repo": "all-works",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "all-works.bymyway.com",
+    "all-works.netlify.app",
+    "coach1973.github.io/all-works",
+    "event.bymyway.com/all-works",
+    "event.bymyway.com/curated/all-works"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-11-29",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "ai-go",
@@ -521,29 +592,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "all-works",
-   "name": "完整作品一覽（教練自用清單，noindex）",
-   "desc": "完整作品一覽（教練自用清單，noindex）",
-   "url": "https://coach1973.github.io/all-works/",
-   "repoUrl": "https://github.com/Coach1973/all-works",
-   "repo": "all-works",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "all-works.bymyway.com",
-    "all-works.netlify.app",
-    "coach1973.github.io/all-works",
-    "event.bymyway.com/all-works",
-    "event.bymyway.com/curated/all-works"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-28",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "zeng-siyuan",
@@ -1250,31 +1298,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "alumni-chapter-campaign",
-   "name": "校友會分會經營手冊｜成功大學 × 藝術類大學校友會運作模式 × 佩佩老師競選台南分會理事長",
-   "desc": "",
-   "url": "https://coach1973.github.io/alumni-chapter-campaign/",
-   "repoUrl": "https://github.com/Coach1973/alumni-chapter-campaign",
-   "repo": "alumni-chapter-campaign",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "alumni-chapter-campaign.bymyway.com",
-    "alumni-chapter-campaign.netlify.app",
-    "coach1973.github.io/alumni-chapter-campaign",
-    "event.bymyway.com/alumni-chapter-campaign",
-    "event.bymyway.com/curated/alumni-chapter-campaign"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-23",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "佩老師"
-   ]
   },
   {
    "id": "ai-skill-training",
@@ -8094,5 +8117,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-11-29T14:11:55Z"
+ "generated": "2026-11-29T15:46:18Z"
 }
