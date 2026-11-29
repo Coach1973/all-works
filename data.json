@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "xu-jingwen-yuyu-muse",
+   "name": "許瀞文 yuyu 個人品牌 — 明星造型師",
+   "desc": "許瀞文 yuyu，明星造型師，整體造型 25 年，全國模範勞工。凱傑全方位藝術造型工作室負責人、台中優越髮妝造型學苑創辦人。專長彩妝、造型、特效化妝、紋繡、形象穿搭、噴槍彩繪化妝。",
+   "url": "https://event.bymyway.com/curated/xu-jingwen-yuyu-muse/",
+   "repoUrl": "https://github.com/Coach1973/xu-jingwen-yuyu-muse",
+   "repo": "xu-jingwen-yuyu-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/xu-jingwen-yuyu-muse",
+    "event.bymyway.com/curated/xu-jingwen-yuyu-muse",
+    "event.bymyway.com/xu-jingwen-yuyu-muse",
+    "xu-jingwen-yuyu-muse.bymyway.com",
+    "xu-jingwen-yuyu-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "watercolor-1202",
    "name": "時尚水彩課｜林家旭教授親授・精緻小班五席｜12/02（三）六淨山房",
    "desc": "12/02（三）09:30–12:00，台灣形象設計發展協會理事長林家旭教授親自手把手指導，水墨飛白時尚水彩小班，僅五席。含飲品點心、2 張自畫像、專屬攝影師與影片剪輯紀錄。地點：台南六淨山房（知事官邸）。",
@@ -8117,5 +8140,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-11-29T15:46:18Z"
+ "generated": "2026-11-29T16:04:13Z"
 }
