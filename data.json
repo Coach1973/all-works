@@ -2,6 +2,31 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "watercolor-1202",
+   "name": "時尚水彩課｜林家旭教授親授・精緻小班五席｜12/02（三）六淨山房",
+   "desc": "12/02（三）09:30–12:00，台灣形象設計發展協會理事長林家旭教授親自手把手指導，水墨飛白時尚水彩小班，僅五席。含飲品點心、2 張自畫像、專屬攝影師與影片剪輯紀錄。地點：台南六淨山房（知事官邸）。",
+   "url": "https://event.bymyway.com/curated/watercolor-1202/",
+   "repoUrl": "https://github.com/Coach1973/watercolor-1202",
+   "repo": "watercolor-1202",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/watercolor-1202",
+    "event.bymyway.com/curated/watercolor-1202",
+    "event.bymyway.com/watercolor-1202",
+    "watercolor-1202.bymyway.com",
+    "watercolor-1202.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-29",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "林教授"
+   ]
+  },
+  {
    "id": "tut-song",
    "name": "南應人，回家了！｜南應大校友之歌｜台南應用科技大學校友會",
    "desc": "台南應用科技大學校友會主題曲《南應人，回家了》。兩個版本都能聽，歌詞像 KTV 一樣跟著唱，右邊是從 1964 年到現在的時光走廊照片輪播。",
@@ -25,24 +50,117 @@
    "aliases": []
   },
   {
-   "id": "tava-to-claude",
-   "name": "手機做網頁｜TAVA 交給 Claude",
+   "id": "tut-alumni",
+   "name": "台南應用科技大學校友會 召集令",
    "desc": "",
-   "url": "https://coach1973.github.io/tava-to-claude/",
-   "repoUrl": "https://github.com/Coach1973/tava-to-claude",
-   "repo": "tava-to-claude",
+   "url": "https://event.bymyway.com/tut/",
+   "repoUrl": "https://github.com/Coach1973/tut-alumni",
+   "repo": "tut-alumni",
    "private": false,
    "archived": false,
    "keys": [
-    "coach1973.github.io/tava-to-claude",
-    "event.bymyway.com/curated/tava-to-claude",
-    "event.bymyway.com/tava-to-claude",
-    "tava-to-claude.bymyway.com",
-    "tava-to-claude.netlify.app"
+    "coach1973.github.io/tut-alumni",
+    "event.bymyway.com/curated/tut-alumni",
+    "event.bymyway.com/tut",
+    "event.bymyway.com/tut-alumni",
+    "tut-alumni.bymyway.com",
+    "tut-alumni.netlify.app"
    ],
    "cat": "GitHub 網頁",
-   "updated": "2026-11-28",
+   "updated": "2026-11-29",
    "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "taipeiema1017",
+   "name": "10/17 台北・一支手機的魔法夜｜中華網紅協會 × 大樹教育",
+   "desc": "10/17 台北零基礎學 AI 課全紀錄：現場一人一句寫成的歌、歌詞、提示詞、影片、簡報與海鮮鍋之夜。",
+   "url": "https://event.bymyway.com/curated/taipeiema1017/",
+   "repoUrl": "https://github.com/Coach1973/taipeiema1017",
+   "repo": "taipeiema1017",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/taipeiema1017",
+    "event.bymyway.com/curated/taipeiema1017",
+    "event.bymyway.com/taipeiema1017",
+    "taipeiema1017.bymyway.com",
+    "taipeiema1017.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-29",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "skyteam",
+   "name": "人才軍火庫顧問師天團",
+   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
+   "url": "https://event.bymyway.com/curated/skyteam/",
+   "repoUrl": "https://github.com/Coach1973/skyteam",
+   "repo": "skyteam",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/skyteam",
+    "event.bymyway.com/curated/skyteam",
+    "event.bymyway.com/skyteam",
+    "skyteam.bymyway.com",
+    "skyteam.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-29",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "run5k",
+   "name": "把五公里變成公益夜市｜2027 順發 × 港都公益路跑・五公里公益商業市集",
+   "desc": "2027 RUN FOR FUTURE 第五屆順發 × 港都公益路跑，4 月 18 日在高雄港灣文化廊帶（駁二 × 高流）開跑。五公里公益商業市集暨企業資源共享平台：品牌曝光、產品進駐、找廠商、找人才，讓品牌被看見，讓資源找到彼此。",
+   "url": "https://event.bymyway.com/curated/run5k/",
+   "repoUrl": "https://github.com/Coach1973/run5k",
+   "repo": "run5k",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/run5k",
+    "event.bymyway.com/curated/run5k",
+    "event.bymyway.com/run5k",
+    "run5k.bymyway.com",
+    "run5k.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-29",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "rongtree",
+   "name": "榮樹下｜邱裕榮與吳大樹談古論今聊家常",
+   "desc": "榮樹下 Podcast——邱裕榮與吳大樹在榕樹下專訪企業家與發明家。做對的事，自然把事做對；商業即公益，利他即商業。",
+   "url": "https://event.bymyway.com/curated/rongtree/",
+   "repoUrl": "https://github.com/Coach1973/rongtree",
+   "repo": "rongtree",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/rongtree",
+    "event.bymyway.com/curated/rongtree",
+    "event.bymyway.com/rongtree",
+    "rongtree.bymyway.com",
+    "rongtree.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-11-29",
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -64,7 +182,53 @@
     "peipei-ai-backup.netlify.app"
    ],
    "cat": "程式／內部倉庫",
-   "updated": "2026-11-28",
+   "updated": "2026-11-29",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "nmda-1128",
+   "name": "11/28（六）線上分享會｜社群經營 × 政府補助 × 研發創新 × 協會展望｜中華新媒體影音發展協會",
+   "desc": "2026/11/28（六）13:30–15:30 Zoom 線上分享會。大樹執董談社群經營、李文財談政府補助種類、張嘉仁談研發創新申請資格、Roger 說明入會資格與大禮包。主辦：中華新媒體影音發展協會；協辦：大樹教育顧問。",
+   "url": "https://event.bymyway.com/curated/nmda-1128/",
+   "repoUrl": "https://github.com/Coach1973/nmda-1128",
+   "repo": "nmda-1128",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/nmda-1128",
+    "event.bymyway.com/curated/nmda-1128",
+    "event.bymyway.com/nmda-1128",
+    "nmda-1128.bymyway.com",
+    "nmda-1128.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-29",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "my-tools",
+   "name": "大樹的常用查詢網站（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/my-tools/",
+   "repoUrl": "https://github.com/Coach1973/my-tools",
+   "repo": "my-tools",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/my-tools",
+    "event.bymyway.com/curated/my-tools",
+    "event.bymyway.com/my-tools",
+    "my-tools.bymyway.com",
+    "my-tools.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-11-29",
    "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
@@ -87,8 +251,80 @@
     "mac-openclaw-workflows.netlify.app"
    ],
    "cat": "程式／內部倉庫",
-   "updated": "2026-11-28",
+   "updated": "2026-11-29",
    "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "kinmen-kitchen-1205",
+   "name": "秋瑩姐的金門私廚 × AI 餐桌｜12/6（日）KR 養生廚房",
+   "desc": "12/6（日）11:30–15:30，台南 KR 養生廚房。道地金門人秋瑩姐掌廚：金門廣東粥、金酒咖啡、戰地炒泡麵；餐前餐後茶席，邊吃邊聊手機 AI、音樂與藝術。每位 1,500 元，限 20 位。",
+   "url": "https://event.bymyway.com/curated/kinmen-kitchen-1206/",
+   "repoUrl": "https://github.com/Coach1973/kinmen-kitchen-1205",
+   "repo": "kinmen-kitchen-1205",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/kinmen-kitchen-1205",
+    "event.bymyway.com/curated/kinmen-kitchen-1205",
+    "event.bymyway.com/curated/kinmen-kitchen-1206",
+    "event.bymyway.com/kinmen-kitchen-1205",
+    "kinmen-kitchen-1205.bymyway.com",
+    "kinmen-kitchen-1205.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-29",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "jarvis-orb",
+   "name": "賈維斯星球",
+   "desc": "大樹教練的 AI 分身、工作系統與人脈，串成一顆可轉動、可點選的 3D 星球。",
+   "url": "https://event.bymyway.com/curated/jarvis-orb/",
+   "repoUrl": "https://github.com/Coach1973/jarvis-orb",
+   "repo": "jarvis-orb",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/jarvis-orb",
+    "event.bymyway.com/curated/jarvis-orb",
+    "event.bymyway.com/jarvis-orb",
+    "jarvis-orb.bymyway.com",
+    "jarvis-orb.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-29",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "invite-superpower",
+   "name": "邀約超能力｜全方位人才邀約心法 互動式教材",
+   "desc": "將推銷轉化為連結——人才邀約超能力實戰工作坊。打破被拒絕的恐懼，從單打推銷員躍升為跨界資源整合者。原汁逐字語錄、八大抗拒點拆招、48 小時黃金回訪 SOP 與四大互動演練。",
+   "url": "https://event.bymyway.com/curated/invite-superpower/",
+   "repoUrl": "https://github.com/Coach1973/invite-superpower",
+   "repo": "invite-superpower",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/invite-superpower",
+    "event.bymyway.com/curated/invite-superpower",
+    "event.bymyway.com/invite-superpower",
+    "invite-superpower.bymyway.com",
+    "invite-superpower.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-29",
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -110,7 +346,7 @@
     "go.netlify.app"
    ],
    "cat": "教練個人創作",
-   "updated": "2026-11-28",
+   "updated": "2026-11-29",
    "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
@@ -135,7 +371,7 @@
     "event.bymyway.com/dashu-coach-ai-lessons"
    ],
    "cat": "程式／內部倉庫",
-   "updated": "2026-11-28",
+   "updated": "2026-11-29",
    "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
@@ -156,6 +392,103 @@
     "coach888.netlify.app",
     "event.bymyway.com/coach888",
     "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-11-29",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "bni-chapters",
+   "name": "BNI大台南南區・分會列表",
+   "desc": "",
+   "url": "https://chapters.bymyway.com/",
+   "repoUrl": "https://github.com/Coach1973/bni-chapters",
+   "repo": "bni-chapters",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "bni-chapters.bymyway.com",
+    "bni-chapters.netlify.app",
+    "chapters.bymyway.com",
+    "coach1973.github.io/bni-chapters",
+    "event.bymyway.com/bni-chapters",
+    "event.bymyway.com/curated/bni-chapters"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-11-29",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "bigtree",
+   "name": "大樹教練 7/1 創業 x 政府 x AI 主題講座 EDM",
+   "desc": "大樹教練 7/1 創業 x 政府 x AI 主題講座 EDM",
+   "url": "https://coach1973.github.io/bigtree/",
+   "repoUrl": "https://github.com/Coach1973/bigtree",
+   "repo": "bigtree",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "bigtree.bymyway.com",
+    "bigtree.netlify.app",
+    "coach1973.github.io/bigtree",
+    "event.bymyway.com/bigtree",
+    "event.bymyway.com/curated/bigtree"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-11-29",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "ai-go",
+   "name": "🌳 大樹教練 AI 特助心法 — 一鍵注入任何 AI（Claude/ChatGPT/Gemini/Grok）",
+   "desc": "🌳 大樹教練 AI 特助心法 — 一鍵注入任何 AI（Claude/ChatGPT/Gemini/Grok）",
+   "url": "https://coach1973.github.io/ai-go/",
+   "repoUrl": "https://github.com/Coach1973/ai-go",
+   "repo": "ai-go",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "ai-go.bymyway.com",
+    "ai-go.netlify.app",
+    "coach1973.github.io/ai-go",
+    "event.bymyway.com/ai-go",
+    "event.bymyway.com/curated/ai-go"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-11-29",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "tava-to-claude",
+   "name": "手機做網頁｜TAVA 交給 Claude",
+   "desc": "",
+   "url": "https://coach1973.github.io/tava-to-claude/",
+   "repoUrl": "https://github.com/Coach1973/tava-to-claude",
+   "repo": "tava-to-claude",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tava-to-claude",
+    "event.bymyway.com/curated/tava-to-claude",
+    "event.bymyway.com/tava-to-claude",
+    "tava-to-claude.bymyway.com",
+    "tava-to-claude.netlify.app"
    ],
    "cat": "GitHub 網頁",
    "updated": "2026-11-28",
@@ -183,31 +516,6 @@
    "cat": "策展・育",
    "updated": "2026-11-28",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
-   "id": "bigtree",
-   "name": "大樹教練 7/1 創業 x 政府 x AI 主題講座 EDM",
-   "desc": "大樹教練 7/1 創業 x 政府 x AI 主題講座 EDM",
-   "url": "https://coach1973.github.io/bigtree/",
-   "repoUrl": "https://github.com/Coach1973/bigtree",
-   "repo": "bigtree",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "bigtree.bymyway.com",
-    "bigtree.netlify.app",
-    "coach1973.github.io/bigtree",
-    "event.bymyway.com/bigtree",
-    "event.bymyway.com/curated/bigtree"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-28",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": [
@@ -283,31 +591,6 @@
    "unlistedAt": "",
    "aliases": [
     "瑪創辦人"
-   ]
-  },
-  {
-   "id": "watercolor-1202",
-   "name": "時尚水彩課｜林家旭教授親授・精緻小班五席｜12/02（三）六淨山房",
-   "desc": "12/02（三）09:30–12:00，台灣形象設計發展協會理事長林家旭教授親自手把手指導，水墨飛白時尚水彩小班，僅五席。含飲品點心、2 張自畫像、專屬攝影師與影片剪輯紀錄。地點：台南六淨山房（知事官邸）。",
-   "url": "https://event.bymyway.com/curated/watercolor-1202/",
-   "repoUrl": "https://github.com/Coach1973/watercolor-1202",
-   "repo": "watercolor-1202",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/watercolor-1202",
-    "event.bymyway.com/curated/watercolor-1202",
-    "event.bymyway.com/watercolor-1202",
-    "watercolor-1202.bymyway.com",
-    "watercolor-1202.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-27",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "林教授"
    ]
   },
   {
@@ -591,30 +874,6 @@
    "aliases": []
   },
   {
-   "id": "bni-chapters",
-   "name": "BNI大台南南區・分會列表",
-   "desc": "",
-   "url": "https://chapters.bymyway.com/",
-   "repoUrl": "https://github.com/Coach1973/bni-chapters",
-   "repo": "bni-chapters",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "bni-chapters.bymyway.com",
-    "bni-chapters.netlify.app",
-    "chapters.bymyway.com",
-    "coach1973.github.io/bni-chapters",
-    "event.bymyway.com/bni-chapters",
-    "event.bymyway.com/curated/bni-chapters"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-27",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "bigtree-web-guide",
    "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
    "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
@@ -681,30 +940,6 @@
    "cat": "教練個人創作",
    "updated": "2026-11-26",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "tut-alumni",
-   "name": "台南應用科技大學校友會 召集令",
-   "desc": "",
-   "url": "https://event.bymyway.com/tut/",
-   "repoUrl": "https://github.com/Coach1973/tut-alumni",
-   "repo": "tut-alumni",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tut-alumni",
-    "event.bymyway.com/curated/tut-alumni",
-    "event.bymyway.com/tut",
-    "event.bymyway.com/tut-alumni",
-    "tut-alumni.bymyway.com",
-    "tut-alumni.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-26",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -1184,29 +1419,6 @@
    ]
   },
   {
-   "id": "taipeiema1017",
-   "name": "10/17 台北・一支手機的魔法夜｜中華網紅協會 × 大樹教育",
-   "desc": "10/17 台北零基礎學 AI 課全紀錄：現場一人一句寫成的歌、歌詞、提示詞、影片、簡報與海鮮鍋之夜。",
-   "url": "https://event.bymyway.com/curated/taipeiema1017/",
-   "repoUrl": "https://github.com/Coach1973/taipeiema1017",
-   "repo": "taipeiema1017",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/taipeiema1017",
-    "event.bymyway.com/curated/taipeiema1017",
-    "event.bymyway.com/taipeiema1017",
-    "taipeiema1017.bymyway.com",
-    "taipeiema1017.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-22",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "superpower-game",
    "name": "邀約是一種超能力｜實戰訓練互動網頁｜大樹教練",
    "desc": "邀約超能力訓練互動網頁：抗拒點 +1 即時統計、命運轉盤、8 位金質導師、導師轉盤點評、48 小時回訪 SOP、破解方案庫。課後回到這裡，就能看到大家的答案。",
@@ -1257,75 +1469,6 @@
    ]
   },
   {
-   "id": "skyteam",
-   "name": "人才軍火庫顧問師天團",
-   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
-   "url": "https://event.bymyway.com/curated/skyteam/",
-   "repoUrl": "https://github.com/Coach1973/skyteam",
-   "repo": "skyteam",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/skyteam",
-    "event.bymyway.com/curated/skyteam",
-    "event.bymyway.com/skyteam",
-    "skyteam.bymyway.com",
-    "skyteam.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-22",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "rongtree",
-   "name": "榮樹下｜邱裕榮與吳大樹談古論今聊家常",
-   "desc": "榮樹下 Podcast——邱裕榮與吳大樹在榕樹下專訪企業家與發明家。做對的事，自然把事做對；商業即公益，利他即商業。",
-   "url": "https://event.bymyway.com/curated/rongtree/",
-   "repoUrl": "https://github.com/Coach1973/rongtree",
-   "repo": "rongtree",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/rongtree",
-    "event.bymyway.com/curated/rongtree",
-    "event.bymyway.com/rongtree",
-    "rongtree.bymyway.com",
-    "rongtree.netlify.app"
-   ],
-   "cat": "策展・樂",
-   "updated": "2026-11-22",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "my-tools",
-   "name": "大樹的常用查詢網站（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/my-tools/",
-   "repoUrl": "https://github.com/Coach1973/my-tools",
-   "repo": "my-tools",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/my-tools",
-    "event.bymyway.com/curated/my-tools",
-    "event.bymyway.com/my-tools",
-    "my-tools.bymyway.com",
-    "my-tools.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-22",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "lin-mengkuan",
    "name": "林孟寬｜把現場的需求，變成可以執行的計畫",
    "desc": "林孟寬：沅泰科技有限公司總經理、青山永續農業生技營運長兼財務長、經濟部中小及新創企業署創業顧問。從大潤發 16 年營運管理，到種出可以生吃的水果絲瓜，再到企業節能與能源管理。",
@@ -1363,29 +1506,6 @@
     "event.bymyway.com/lai-boyang-muse",
     "lai-boyang-muse.bymyway.com",
     "lai-boyang-muse.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-22",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "invite-superpower",
-   "name": "邀約超能力｜全方位人才邀約心法 互動式教材",
-   "desc": "將推銷轉化為連結——人才邀約超能力實戰工作坊。打破被拒絕的恐懼，從單打推銷員躍升為跨界資源整合者。原汁逐字語錄、八大抗拒點拆招、48 小時黃金回訪 SOP 與四大互動演練。",
-   "url": "https://event.bymyway.com/curated/invite-superpower/",
-   "repoUrl": "https://github.com/Coach1973/invite-superpower",
-   "repo": "invite-superpower",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/invite-superpower",
-    "event.bymyway.com/curated/invite-superpower",
-    "event.bymyway.com/invite-superpower",
-    "invite-superpower.bymyway.com",
-    "invite-superpower.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-11-22",
@@ -2888,31 +3008,6 @@
    "aliases": []
   },
   {
-   "id": "ai-go",
-   "name": "🌳 大樹教練 AI 特助心法 — 一鍵注入任何 AI（Claude/ChatGPT/Gemini/Grok）",
-   "desc": "🌳 大樹教練 AI 特助心法 — 一鍵注入任何 AI（Claude/ChatGPT/Gemini/Grok）",
-   "url": "https://coach1973.github.io/ai-go/",
-   "repoUrl": "https://github.com/Coach1973/ai-go",
-   "repo": "ai-go",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "ai-go.bymyway.com",
-    "ai-go.netlify.app",
-    "coach1973.github.io/ai-go",
-    "event.bymyway.com/ai-go",
-    "event.bymyway.com/curated/ai-go"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-19",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "yang-smart",
    "name": "楊健一｜數位轉型顧問・次世代 SaaS 智慧選務系統",
    "desc": "數位轉型顧問楊健一，近 30 年資訊整合實戰。次世代 SaaS 智慧選務系統：免架伺服器、3 分鐘建立投票所、QR Code 盲抽防弊、保留唱票儀式感，200 人改選 30 分鐘完成。",
@@ -3264,76 +3359,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "run5k",
-   "name": "把五公里變成公益夜市｜2027 順發 × 港都公益路跑・五公里公益商業市集",
-   "desc": "2027 RUN FOR FUTURE 第五屆順發 × 港都公益路跑，4 月 18 日在高雄港灣文化廊帶（駁二 × 高流）開跑。五公里公益商業市集暨企業資源共享平台：品牌曝光、產品進駐、找廠商、找人才，讓品牌被看見，讓資源找到彼此。",
-   "url": "https://event.bymyway.com/curated/run5k/",
-   "repoUrl": "https://github.com/Coach1973/run5k",
-   "repo": "run5k",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/run5k",
-    "event.bymyway.com/curated/run5k",
-    "event.bymyway.com/run5k",
-    "run5k.bymyway.com",
-    "run5k.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-14",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "nmda-1128",
-   "name": "11/28（六）線上分享會｜社群經營 × 政府補助 × 研發創新 × 協會展望｜中華新媒體影音發展協會",
-   "desc": "2026/11/28（六）13:30–15:30 Zoom 線上分享會。大樹執董談社群經營、李文財談政府補助種類、張嘉仁談研發創新申請資格、Roger 說明入會資格與大禮包。主辦：中華新媒體影音發展協會；協辦：大樹教育顧問。",
-   "url": "https://event.bymyway.com/curated/nmda-1128/",
-   "repoUrl": "https://github.com/Coach1973/nmda-1128",
-   "repo": "nmda-1128",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/nmda-1128",
-    "event.bymyway.com/curated/nmda-1128",
-    "event.bymyway.com/nmda-1128",
-    "nmda-1128.bymyway.com",
-    "nmda-1128.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-14",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "kinmen-kitchen-1205",
-   "name": "秋瑩姐的金門私廚 × AI 餐桌｜12/6（日）KR 養生廚房",
-   "desc": "12/6（日）11:30–15:30，台南 KR 養生廚房。道地金門人秋瑩姐掌廚：金門廣東粥、金酒咖啡、戰地炒泡麵；餐前餐後茶席，邊吃邊聊手機 AI、音樂與藝術。每位 1,500 元，限 20 位。",
-   "url": "https://event.bymyway.com/curated/kinmen-kitchen-1206/",
-   "repoUrl": "https://github.com/Coach1973/kinmen-kitchen-1205",
-   "repo": "kinmen-kitchen-1205",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/kinmen-kitchen-1205",
-    "event.bymyway.com/curated/kinmen-kitchen-1205",
-    "event.bymyway.com/curated/kinmen-kitchen-1206",
-    "event.bymyway.com/kinmen-kitchen-1205",
-    "kinmen-kitchen-1205.bymyway.com",
-    "kinmen-kitchen-1205.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-14",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "ai-image1202",
@@ -8069,5 +8094,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-11-28T17:35:17Z"
+ "generated": "2026-11-29T14:11:55Z"
 }
