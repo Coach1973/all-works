@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zheng-lisi-muse",
+   "name": "鄭儷絲 Christian｜中華網紅協會創會理事長・台灣網紅直播界教母",
+   "desc": "從報紙、電視、廣播一路走到直播間：資深媒體人鄭儷絲 Christian，帶著中華網紅協會推動網紅經濟、短影音教育與台灣品牌出海。",
+   "url": "https://event.bymyway.com/curated/zheng-lisi-muse/",
+   "repoUrl": "https://github.com/Coach1973/zheng-lisi-muse",
+   "repo": "zheng-lisi-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zheng-lisi-muse",
+    "event.bymyway.com/curated/zheng-lisi-muse",
+    "event.bymyway.com/zheng-lisi-muse",
+    "zheng-lisi-muse.bymyway.com",
+    "zheng-lisi-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "yijing-ai-backup",
    "name": "yijing-ai-backup",
    "desc": "",
@@ -48,6 +71,29 @@
    "aliases": []
   },
   {
+   "id": "xu-jiacheng-muse",
+   "name": "徐嘉成｜舜晉股份有限公司負責人兼執行長",
+   "desc": "徐嘉成，舜晉股份有限公司負責人兼執行長，臺中市青年諮詢委員會就業經濟組組長，「峰起計畫」發起人。從埔里出發，把 AI 帶進青年議事與地方創生。",
+   "url": "https://event.bymyway.com/curated/xu-jiacheng-muse/",
+   "repoUrl": "https://github.com/Coach1973/xu-jiacheng-muse",
+   "repo": "xu-jiacheng-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/xu-jiacheng-muse",
+    "event.bymyway.com/curated/xu-jiacheng-muse",
+    "event.bymyway.com/xu-jiacheng-muse",
+    "xu-jiacheng-muse.bymyway.com",
+    "xu-jiacheng-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "wu-yilong-muse",
    "name": "吳易隆｜rhalife 赤崁糖創辦人——四百年製糖世家第 23 代傳人",
    "desc": "吳易隆，rhalife 赤崁糖創辦人，四百年製糖世家第 23 代傳人。龍眼木煨六重孔明鼎，低溫熬煮 9 小時，赤崁糖最高富含 101 種甘蔗天然營養素，外銷 63 國。",
@@ -70,6 +116,54 @@
    "unlistedAt": "",
    "aliases": [
     "赤創辦人"
+   ]
+  },
+  {
+   "id": "wu-juncheng-muse",
+   "name": "吳俊誠｜全美戲院經理・赤嵌朋派創會理事長",
+   "desc": "從小住在全美戲院長大，守著台灣最後的手繪看板；創立赤嵌朋派商圈，讓老戲院成為整條街的舞台。",
+   "url": "https://event.bymyway.com/curated/wu-juncheng-muse/",
+   "repoUrl": "https://github.com/Coach1973/wu-juncheng-muse",
+   "repo": "wu-juncheng-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-juncheng-muse",
+    "event.bymyway.com/curated/wu-juncheng-muse",
+    "event.bymyway.com/wu-juncheng-muse",
+    "wu-juncheng-muse.bymyway.com",
+    "wu-juncheng-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "watercolor-1202",
+   "name": "時尚水彩課｜林家旭教授親授・精緻小班十席｜12/02（三）滴咖啡",
+   "desc": "12/02（三）14:00–16:30，台灣形象設計發展協會理事長林家旭教授親自手把手指導，水墨飛白時尚水彩小班，僅十席。一杯咖啡低消即可上價值 NT$2,000 的體驗課，含 2 張自畫像、專屬攝影師與影片剪輯紀錄。地點：台中8C 旗艦館（台中市大里區科技路182號）。",
+   "url": "https://event.bymyway.com/curated/watercolor-1202/",
+   "repoUrl": "https://github.com/Coach1973/watercolor-1202",
+   "repo": "watercolor-1202",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/watercolor-1202",
+    "event.bymyway.com/curated/watercolor-1202",
+    "event.bymyway.com/watercolor-1202",
+    "watercolor-1202.bymyway.com",
+    "watercolor-1202.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "林教授"
    ]
   },
   {
@@ -190,6 +284,55 @@
    "aliases": []
   },
   {
+   "id": "social-good",
+   "name": "真公益｜公益，是有足跡的",
+   "desc": "真公益企業家俱樂部：不靠口號，憑足跡。發起人大樹教練的公益足跡、媒體報導與照片，以及首批 100 席的加入方式。",
+   "url": "https://event.bymyway.com/curated/social-good/",
+   "repoUrl": "https://github.com/Coach1973/social-good",
+   "repo": "social-good",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/social-good",
+    "event.bymyway.com/curated/social-good",
+    "event.bymyway.com/curated/zhen-gongyi-v2",
+    "event.bymyway.com/social-good",
+    "social-good.bymyway.com",
+    "social-good.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "rpl-leadership",
+   "name": "結繩領導學官方網站",
+   "desc": "結繩領導學官方網站：《結繩領導學》兩日實戰工作坊、企業講座、企業教練，以及繩乎奇技傘繩 DIY 工作坊、線上課程與傘繩作品。創辦人蔡曜隆（曜董）：近 40 年大地工程、50 年結繩經驗。",
+   "url": "https://event.bymyway.com/curated/rpl-leadership/",
+   "repoUrl": "https://github.com/Coach1973/rpl-leadership",
+   "repo": "rpl-leadership",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/rpl-leadership",
+    "event.bymyway.com/curated/rpl-leadership",
+    "event.bymyway.com/rpl-leadership",
+    "rpl-leadership.bymyway.com",
+    "rpl-leadership.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "企教練"
+   ]
+  },
+  {
    "id": "rongtree",
    "name": "榮樹下｜邱裕榮與吳大樹談古論今聊家常",
    "desc": "榮樹下 Podcast——邱裕榮與吳大樹在榕樹下專訪企業家與發明家。做對的事，自然把事做對；商業即公益，利他即商業。",
@@ -277,6 +420,29 @@
    "cat": "程式／內部倉庫",
    "updated": "2026-11-30",
    "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "liu-weihua",
+   "name": "劉維華｜從上市鐘聲到上課鐘聲",
+   "desc": "劉維華先生：美國加州大學研究所工程及管理學位，資本市場顧問有限公司團隊成員，曾協助新浪、網易、搜狐、攜程赴 NASDAQ 上市，北京清華大學產業與資本研究中心主任，並每年帶領兩岸大學生支教隊赴雲南、四川。",
+   "url": "https://event.bymyway.com/curated/liu-weihua/",
+   "repoUrl": "https://github.com/Coach1973/liu-weihua",
+   "repo": "liu-weihua",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/liu-weihua",
+    "event.bymyway.com/curated/liu-weihua",
+    "event.bymyway.com/liu-weihua",
+    "liu-weihua.bymyway.com",
+    "liu-weihua.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-30",
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -401,6 +567,32 @@
    "aliases": []
   },
   {
+   "id": "coachwu",
+   "name": "大樹教練 吳大樹｜有效溝通，就是無價之寶",
+   "desc": "投入培訓業 27 年、超過 6,000 場演講。大樹教育顧問創辦人、海餅乾俱樂部創辦人、AI 百人導師團隊發起人、BNI 大台南南區執行董事。",
+   "url": "https://event.bymyway.com/curated/coachwu/",
+   "repoUrl": "https://github.com/Coach1973/coachwu",
+   "repo": "coachwu",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coachwu",
+    "coachwu.bymyway.com",
+    "coachwu.netlify.app",
+    "event.bymyway.com/coachwu",
+    "event.bymyway.com/curated/bigtree-2",
+    "event.bymyway.com/curated/coachwu"
+   ],
+   "cat": "策展・育",
+   "updated": "2026-11-30",
+   "inRegistry": true,
+   "delisted": true,
+   "unlistedAt": "2026-11-14 19:46",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "coach888",
    "name": "大樹AI作品總覽（個人專用）",
    "desc": "",
@@ -422,6 +614,54 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "christmas-wreath-1220",
+   "name": "聖誕花圈手作課｜真花 × 親手製作・2026/12/20（日）台中",
+   "desc": "2026/12/20（日）14:00-17:00 台中。跟江宜倫老師學唱一首聖誕歌，再親手做一個約 12 吋的真花聖誕花圈帶回家。會員 399 元，非會員 699 元。",
+   "url": "https://event.bymyway.com/curated/christmas-wreath-1220/",
+   "repoUrl": "https://github.com/Coach1973/christmas-wreath-1220",
+   "repo": "christmas-wreath-1220",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "christmas-wreath-1220.bymyway.com",
+    "christmas-wreath-1220.netlify.app",
+    "coach1973.github.io/christmas-wreath-1220",
+    "event.bymyway.com/christmas-wreath-1220",
+    "event.bymyway.com/curated/christmas-wreath-1220"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "chen-long-ai-1204",
+   "name": "姓名學 × 零基礎 AI 講座｜2026/12/04（五）台北・立馬吃一鍋 仁愛店",
+   "desc": "名字裡的玄機 × 手機裡的魔法——陳龍 × 大樹教練首次合辦。2026/12/04（五）15:30 台北立馬吃一鍋仁愛店，現場做出一首歌、一張 AI 圖、一個上線的網站。",
+   "url": "https://event.bymyway.com/curated/chen-long-ai-1204/",
+   "repoUrl": "https://github.com/Coach1973/chen-long-ai-1204",
+   "repo": "chen-long-ai-1204",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "chen-long-ai-1204.bymyway.com",
+    "chen-long-ai-1204.netlify.app",
+    "coach1973.github.io/chen-long-ai-1204",
+    "event.bymyway.com/chen-long-ai-1204",
+    "event.bymyway.com/curated/chen-long-ai-1204"
+   ],
+   "cat": "策展・育",
+   "updated": "2026-11-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
   },
   {
    "id": "bni-chapters",
@@ -518,31 +758,6 @@
    "unlistedAt": "",
    "aliases": [
     "大教練"
-   ]
-  },
-  {
-   "id": "watercolor-1202",
-   "name": "時尚水彩課｜林家旭教授親授・精緻小班五席｜12/02（三）六淨山房",
-   "desc": "12/02（三）09:30–12:00，台灣形象設計發展協會理事長林家旭教授親自手把手指導，水墨飛白時尚水彩小班，僅五席。含飲品點心、2 張自畫像、專屬攝影師與影片剪輯紀錄。地點：台南六淨山房（知事官邸）。",
-   "url": "https://event.bymyway.com/curated/watercolor-1202/",
-   "repoUrl": "https://github.com/Coach1973/watercolor-1202",
-   "repo": "watercolor-1202",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/watercolor-1202",
-    "event.bymyway.com/curated/watercolor-1202",
-    "event.bymyway.com/watercolor-1202",
-    "watercolor-1202.bymyway.com",
-    "watercolor-1202.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-29",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "林教授"
    ]
   },
   {
@@ -732,29 +947,6 @@
    "aliases": []
   },
   {
-   "id": "christmas-wreath-1220",
-   "name": "聖誕花圈手作課｜真花 × 親手製作・2026/12/20（日）台中",
-   "desc": "2026/12/20（日）14:00-17:00 台中。跟江宜倫老師學唱一首聖誕歌，再親手做一個約 12 吋的真花聖誕花圈帶回家。會員 399 元，非會員 699 元。",
-   "url": "https://event.bymyway.com/curated/christmas-wreath-1220/",
-   "repoUrl": "https://github.com/Coach1973/christmas-wreath-1220",
-   "repo": "christmas-wreath-1220",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "christmas-wreath-1220.bymyway.com",
-    "christmas-wreath-1220.netlify.app",
-    "coach1973.github.io/christmas-wreath-1220",
-    "event.bymyway.com/christmas-wreath-1220",
-    "event.bymyway.com/curated/christmas-wreath-1220"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-29",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "bigtree",
    "name": "大樹教練 7/1 創業 x 政府 x AI 主題講座 EDM",
    "desc": "大樹教練 7/1 創業 x 政府 x AI 主題講座 EDM",
@@ -802,31 +994,6 @@
    "unlistedAt": "",
    "aliases": [
     "佩老師"
-   ]
-  },
-  {
-   "id": "chen-long-ai-1204",
-   "name": "姓名學 × 零基礎 AI 講座｜2026/12/04（五）台北・立馬吃一鍋 仁愛店",
-   "desc": "名字裡的玄機 × 手機裡的魔法——陳龍 × 大樹教練首次合辦。2026/12/04（五）15:30 台北立馬吃一鍋仁愛店，現場做出一首歌、一張 AI 圖、一個上線的網站。",
-   "url": "https://event.bymyway.com/curated/chen-long-ai-1204/",
-   "repoUrl": "https://github.com/Coach1973/chen-long-ai-1204",
-   "repo": "chen-long-ai-1204",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "chen-long-ai-1204.bymyway.com",
-    "chen-long-ai-1204.netlify.app",
-    "coach1973.github.io/chen-long-ai-1204",
-    "event.bymyway.com/chen-long-ai-1204",
-    "event.bymyway.com/curated/chen-long-ai-1204"
-   ],
-   "cat": "策展・育",
-   "updated": "2026-11-28",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
    ]
   },
   {
@@ -1273,31 +1440,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "rpl-leadership",
-   "name": "結繩領導學官方網站",
-   "desc": "結繩領導學官方網站：《結繩領導學》兩日實戰工作坊、企業講座、企業教練，以及繩乎奇技傘繩 DIY 工作坊、線上課程與傘繩作品。創辦人蔡曜隆（曜董）：近 40 年大地工程、50 年結繩經驗。",
-   "url": "https://event.bymyway.com/curated/rpl-leadership/",
-   "repoUrl": "https://github.com/Coach1973/rpl-leadership",
-   "repo": "rpl-leadership",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/rpl-leadership",
-    "event.bymyway.com/curated/rpl-leadership",
-    "event.bymyway.com/rpl-leadership",
-    "rpl-leadership.bymyway.com",
-    "rpl-leadership.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "企教練"
-   ]
   },
   {
    "id": "kong-ai-backup",
@@ -2143,29 +2285,6 @@
    "aliases": []
   },
   {
-   "id": "liu-weihua",
-   "name": "劉維華｜從上市鐘聲到上課鐘聲",
-   "desc": "劉維華先生：美國加州大學研究所工程及管理學位，資本市場顧問有限公司團隊成員，曾協助新浪、網易、搜狐、攜程赴 NASDAQ 上市，北京清華大學產業與資本研究中心主任，並每年帶領兩岸大學生支教隊赴雲南、四川。",
-   "url": "https://event.bymyway.com/curated/liu-weihua/",
-   "repoUrl": "https://github.com/Coach1973/liu-weihua",
-   "repo": "liu-weihua",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/liu-weihua",
-    "event.bymyway.com/curated/liu-weihua",
-    "event.bymyway.com/liu-weihua",
-    "liu-weihua.bymyway.com",
-    "liu-weihua.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-20",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "lior",
    "name": "洪誠佑 Lior｜愛喝茶的品牌經營者",
    "desc": "洪誠佑 Lior：象楠茗茶、象楠地板品牌經營者，象楠國際有限公司代表人，林口幸福扶輪社服務計畫委員會主委。",
@@ -2476,29 +2595,6 @@
    ]
   },
   {
-   "id": "zheng-lisi-muse",
-   "name": "鄭儷絲 Christian｜中華網紅協會創會理事長・台灣網紅直播界教母",
-   "desc": "從報紙、電視、廣播一路走到直播間：資深媒體人鄭儷絲 Christian，帶著中華網紅協會推動網紅經濟、短影音教育與台灣品牌出海。",
-   "url": "https://event.bymyway.com/curated/zheng-lisi-muse/",
-   "repoUrl": "https://github.com/Coach1973/zheng-lisi-muse",
-   "repo": "zheng-lisi-muse",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/zheng-lisi-muse",
-    "event.bymyway.com/curated/zheng-lisi-muse",
-    "event.bymyway.com/zheng-lisi-muse",
-    "zheng-lisi-muse.bymyway.com",
-    "zheng-lisi-muse.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "zhao-qixian-muse",
    "name": "寫寫文字｜趙啟弦——把每一天寫下來，再把它說出口",
    "desc": "趙啟弦（寫寫）：2022/1/1 開始日更寫作，2024/9/1 開播 Podcast《寫寫跟你說》，不到兩年突破 1000 集。閱讀心得、生活隨筆與聲音創作。",
@@ -2722,29 +2818,6 @@
     "wu-riqin.netlify.app"
    ],
    "cat": "策展・樂",
-   "updated": "2026-11-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "wu-juncheng-muse",
-   "name": "吳俊誠｜全美戲院經理・赤嵌朋派創會理事長",
-   "desc": "從小住在全美戲院長大，守著台灣最後的手繪看板；創立赤嵌朋派商圈，讓老戲院成為整條街的舞台。",
-   "url": "https://event.bymyway.com/curated/wu-juncheng-muse/",
-   "repoUrl": "https://github.com/Coach1973/wu-juncheng-muse",
-   "repo": "wu-juncheng-muse",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/wu-juncheng-muse",
-    "event.bymyway.com/curated/wu-juncheng-muse",
-    "event.bymyway.com/wu-juncheng-muse",
-    "wu-juncheng-muse.bymyway.com",
-    "wu-juncheng-muse.netlify.app"
-   ],
-   "cat": "教練個人創作",
    "updated": "2026-11-19",
    "inRegistry": true,
    "delisted": false,
@@ -4854,32 +4927,6 @@
    "aliases": []
   },
   {
-   "id": "coachwu",
-   "name": "大樹教練 吳大樹｜有效溝通，就是無價之寶",
-   "desc": "投入培訓業 27 年、超過 6,000 場演講。大樹教育顧問創辦人、海餅乾俱樂部創辦人、AI 百人導師團隊發起人、BNI 大台南南區執行董事。",
-   "url": "https://event.bymyway.com/curated/coachwu/",
-   "repoUrl": "https://github.com/Coach1973/coachwu",
-   "repo": "coachwu",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/coachwu",
-    "coachwu.bymyway.com",
-    "coachwu.netlify.app",
-    "event.bymyway.com/coachwu",
-    "event.bymyway.com/curated/bigtree-2",
-    "event.bymyway.com/curated/coachwu"
-   ],
-   "cat": "策展・育",
-   "updated": "2026-10-29",
-   "inRegistry": true,
-   "delisted": true,
-   "unlistedAt": "2026-11-14 19:46",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "champagne-salon",
    "name": "香檳下午茶國際禮儀沙龍｜台灣形象設計發展協會",
    "desc": "你不需要變成另一個人，只需要讓更好的自己，自然地被看見。2026/11/9 台南香格里拉遠東國際大飯店，限額 20 席。",
@@ -5885,30 +5932,6 @@
    "cat": "GitHub 網頁",
    "updated": "2026-10-14",
    "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "social-good",
-   "name": "真公益｜公益，是有足跡的",
-   "desc": "真公益企業家俱樂部：不靠口號，憑足跡。發起人大樹教練的公益足跡、媒體報導與照片，以及首批 100 席的加入方式。",
-   "url": "https://event.bymyway.com/curated/social-good/",
-   "repoUrl": "https://github.com/Coach1973/social-good",
-   "repo": "social-good",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/social-good",
-    "event.bymyway.com/curated/social-good",
-    "event.bymyway.com/curated/zhen-gongyi-v2",
-    "event.bymyway.com/social-good",
-    "social-good.bymyway.com",
-    "social-good.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-10-14",
-   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -8236,5 +8259,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-11-30T03:45:57Z"
+ "generated": "2026-11-30T14:26:36Z"
 }
