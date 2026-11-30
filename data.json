@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zhang-hongtai",
+   "name": "張宏泰｜乳房外科醫師・醫院管理者",
+   "desc": "張宏泰，馨蕙馨醫療體系乳房健康中心執行長、馨蕙馨醫院榮譽院長。乳癌手術逾3,000例，創立蓮馨關懷協會，返鄉新埤經營共下咖啡館。",
+   "url": "https://event.bymyway.com/curated/zhang-hongtai/",
+   "repoUrl": "https://github.com/Coach1973/zhang-hongtai",
+   "repo": "zhang-hongtai",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhang-hongtai",
+    "event.bymyway.com/curated/zhang-hongtai",
+    "event.bymyway.com/zhang-hongtai",
+    "zhang-hongtai.bymyway.com",
+    "zhang-hongtai.netlify.app"
+   ],
+   "cat": "策展・食",
+   "updated": "2026-12-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zheng-lisi-muse",
    "name": "鄭儷絲 Christian｜中華網紅協會創會理事長・台灣網紅直播界教母",
    "desc": "從報紙、電視、廣播一路走到直播間：資深媒體人鄭儷絲 Christian，帶著中華網紅協會推動網紅經濟、短影音教育與台灣品牌出海。",
@@ -181,6 +204,29 @@
     "event.bymyway.com/wang-yiwen-muse",
     "wang-yiwen-muse.bymyway.com",
     "wang-yiwen-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "tut-alumni-1213",
+   "name": "2026會員大會暨聖誕餐會｜藍白冬日・璀璨相聚｜臺南市台南應用科技大學校友會",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/tut-alumni-1213/",
+   "repoUrl": "https://github.com/Coach1973/tut-alumni-1213",
+   "repo": "tut-alumni-1213",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tut-alumni-1213",
+    "event.bymyway.com/curated/tut-alumni-1213",
+    "event.bymyway.com/tut-alumni-1213",
+    "tut-alumni-1213.bymyway.com",
+    "tut-alumni-1213.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-11-30",
@@ -3306,29 +3352,6 @@
     "event.bymyway.com/tut-membership",
     "tut-membership.bymyway.com",
     "tut-membership.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-18",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "tut-alumni-1213",
-   "name": "2026會員大會暨聖誕餐會｜藍白冬日・璀璨相聚｜臺南市台南應用科技大學校友會",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/tut-alumni-1213/",
-   "repoUrl": "https://github.com/Coach1973/tut-alumni-1213",
-   "repo": "tut-alumni-1213",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tut-alumni-1213",
-    "event.bymyway.com/curated/tut-alumni-1213",
-    "event.bymyway.com/tut-alumni-1213",
-    "tut-alumni-1213.bymyway.com",
-    "tut-alumni-1213.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-11-18",
@@ -8259,5 +8282,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-11-30T14:26:36Z"
+ "generated": "2026-11-30T17:11:28Z"
 }
