@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "yijing-ai-backup",
+   "name": "yijing-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/yijing-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/yijing-ai-backup",
+   "repo": "yijing-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/yijing-ai-backup",
+    "event.bymyway.com/curated/yijing-ai-backup",
+    "event.bymyway.com/yijing-ai-backup",
+    "yijing-ai-backup.bymyway.com",
+    "yijing-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-11-30",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "xu-jingwen-yuyu-muse",
    "name": "許瀞文 yuyu 個人品牌 — 明星造型師",
    "desc": "許瀞文 yuyu，明星造型師，整體造型 25 年，全國模範勞工。凱傑全方位藝術造型工作室負責人、台中優越髮妝造型學苑創辦人。專長彩妝、造型、特效化妝、紋繡、形象穿搭、噴槍彩繪化妝。",
@@ -23,6 +46,242 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "wang-yiwen-muse",
+   "name": "王怡雯 Bella Wang 個人品牌",
+   "desc": "王怡雯 Bella Wang——臺灣數位企業總會執行長，人稱「二代女王」。陪伴新世代企業家接班、推動雙軸轉型與二代社群共學。",
+   "url": "https://event.bymyway.com/curated/wang-yiwen-muse/",
+   "repoUrl": "https://github.com/Coach1973/wang-yiwen-muse",
+   "repo": "wang-yiwen-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wang-yiwen-muse",
+    "event.bymyway.com/curated/wang-yiwen-muse",
+    "event.bymyway.com/wang-yiwen-muse",
+    "wang-yiwen-muse.bymyway.com",
+    "wang-yiwen-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "tava-to-claude",
+   "name": "手機做網頁｜TAVA 交給 Claude",
+   "desc": "",
+   "url": "https://coach1973.github.io/tava-to-claude/",
+   "repoUrl": "https://github.com/Coach1973/tava-to-claude",
+   "repo": "tava-to-claude",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tava-to-claude",
+    "event.bymyway.com/curated/tava-to-claude",
+    "event.bymyway.com/tava-to-claude",
+    "tava-to-claude.bymyway.com",
+    "tava-to-claude.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-11-30",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "tava-brand-web-playbook",
+   "name": "個人行銷／品牌網頁｜開工指令與製作經驗",
+   "desc": "",
+   "url": "https://coach1973.github.io/tava-brand-web-playbook/",
+   "repoUrl": "https://github.com/Coach1973/tava-brand-web-playbook",
+   "repo": "tava-brand-web-playbook",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tava-brand-web-playbook",
+    "event.bymyway.com/curated/tava-brand-web-playbook",
+    "event.bymyway.com/tava-brand-web-playbook",
+    "tava-brand-web-playbook.bymyway.com",
+    "tava-brand-web-playbook.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-11-30",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "peipei-ai-backup",
+   "name": "peipei-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
+   "repo": "peipei-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-ai-backup",
+    "event.bymyway.com/curated/peipei-ai-backup",
+    "event.bymyway.com/peipei-ai-backup",
+    "peipei-ai-backup.bymyway.com",
+    "peipei-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-11-30",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "mac-openclaw-workflows",
+   "name": "mac-openclaw-workflows",
+   "desc": "",
+   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repo": "mac-openclaw-workflows",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/mac-openclaw-workflows",
+    "event.bymyway.com/curated/mac-openclaw-workflows",
+    "event.bymyway.com/mac-openclaw-workflows",
+    "mac-openclaw-workflows.bymyway.com",
+    "mac-openclaw-workflows.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-11-30",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "lin-mengkuan",
+   "name": "林孟寬｜把現場的需求，變成可以執行的計畫",
+   "desc": "林孟寬：沅泰科技有限公司總經理、青山永續農業生技營運長兼財務長、經濟部中小及新創企業署創業顧問。從大潤發 16 年營運管理，到種出可以生吃的水果絲瓜，再到企業節能與能源管理。",
+   "url": "https://event.bymyway.com/curated/lin-mengkuan/",
+   "repoUrl": "https://github.com/Coach1973/lin-mengkuan",
+   "repo": "lin-mengkuan",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lin-mengkuan",
+    "event.bymyway.com/curated/lin-mengkuan",
+    "event.bymyway.com/lin-mengkuan",
+    "lin-mengkuan.bymyway.com",
+    "lin-mengkuan.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "jarvis-orb",
+   "name": "賈維斯星球",
+   "desc": "大樹教練的 AI 分身、工作系統與人脈，串成一顆可轉動、可點選的 3D 星球。",
+   "url": "https://event.bymyway.com/curated/jarvis-orb/",
+   "repoUrl": "https://github.com/Coach1973/jarvis-orb",
+   "repo": "jarvis-orb",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/jarvis-orb",
+    "event.bymyway.com/curated/jarvis-orb",
+    "event.bymyway.com/jarvis-orb",
+    "jarvis-orb.bymyway.com",
+    "jarvis-orb.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "go",
+   "name": "大樹入口",
+   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
+   "url": "https://event.bymyway.com/curated/go/",
+   "repoUrl": "https://github.com/Coach1973/go",
+   "repo": "go",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/go",
+    "event.bymyway.com/curated/go",
+    "event.bymyway.com/go",
+    "go.bymyway.com",
+    "go.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "coach888",
+   "name": "大樹AI作品總覽（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/coach888/",
+   "repoUrl": "https://github.com/Coach1973/coach888",
+   "repo": "coach888",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coach888",
+    "coach888.bymyway.com",
+    "coach888.netlify.app",
+    "event.bymyway.com/coach888",
+    "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-11-30",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "bigtree-web-guide",
+   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "url": "https://coach1973.github.io/bigtree-web-guide/",
+   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
+   "repo": "bigtree-web-guide",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "bigtree-web-guide.bymyway.com",
+    "bigtree-web-guide.netlify.app",
+    "coach1973.github.io/bigtree-web-guide",
+    "event.bymyway.com/bigtree-web-guide",
+    "event.bymyway.com/curated/bigtree-web-guide"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-11-30",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
   },
   {
    "id": "watercolor-1202",
@@ -189,29 +448,6 @@
    "aliases": []
   },
   {
-   "id": "peipei-ai-backup",
-   "name": "peipei-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
-   "repo": "peipei-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-ai-backup",
-    "event.bymyway.com/curated/peipei-ai-backup",
-    "event.bymyway.com/peipei-ai-backup",
-    "peipei-ai-backup.bymyway.com",
-    "peipei-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-11-29",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "nmda-1128",
    "name": "11/28（六）線上分享會｜社群經營 × 政府補助 × 研發創新 × 協會展望｜中華新媒體影音發展協會",
    "desc": "2026/11/28（六）13:30–15:30 Zoom 線上分享會。大樹執董談社群經營、李文財談政府補助種類、張嘉仁談研發創新申請資格、Roger 說明入會資格與大禮包。主辦：中華新媒體影音發展協會；協辦：大樹教育顧問。",
@@ -235,6 +471,29 @@
    "aliases": []
   },
   {
+   "id": "nmda",
+   "name": "中華新媒體影音發展協會｜讓專業被看見，讓合作真正發生",
+   "desc": "中華新媒體影音發展協會官方品牌網站：推動新媒體人才培育、產業串聯與跨界合作。2026年10月31日台中正式啟動大會。",
+   "url": "https://event.bymyway.com/curated/nmda/",
+   "repoUrl": "https://github.com/Coach1973/nmda",
+   "repo": "nmda",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/nmda",
+    "event.bymyway.com/curated/nmda",
+    "event.bymyway.com/nmda",
+    "nmda.bymyway.com",
+    "nmda.netlify.app"
+   ],
+   "cat": "策展・衣",
+   "updated": "2026-11-29",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "my-tools",
    "name": "大樹的常用查詢網站（個人專用）",
    "desc": "",
@@ -251,29 +510,6 @@
     "my-tools.netlify.app"
    ],
    "cat": "GitHub 網頁",
-   "updated": "2026-11-29",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "mac-openclaw-workflows",
-   "name": "mac-openclaw-workflows",
-   "desc": "",
-   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repo": "mac-openclaw-workflows",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/mac-openclaw-workflows",
-    "event.bymyway.com/curated/mac-openclaw-workflows",
-    "event.bymyway.com/mac-openclaw-workflows",
-    "mac-openclaw-workflows.bymyway.com",
-    "mac-openclaw-workflows.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
    "updated": "2026-11-29",
    "inRegistry": false,
    "delisted": false,
@@ -305,31 +541,6 @@
    "aliases": []
   },
   {
-   "id": "jarvis-orb",
-   "name": "賈維斯星球",
-   "desc": "大樹教練的 AI 分身、工作系統與人脈，串成一顆可轉動、可點選的 3D 星球。",
-   "url": "https://event.bymyway.com/curated/jarvis-orb/",
-   "repoUrl": "https://github.com/Coach1973/jarvis-orb",
-   "repo": "jarvis-orb",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/jarvis-orb",
-    "event.bymyway.com/curated/jarvis-orb",
-    "event.bymyway.com/jarvis-orb",
-    "jarvis-orb.bymyway.com",
-    "jarvis-orb.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-29",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "invite-superpower",
    "name": "邀約超能力｜全方位人才邀約心法 互動式教材",
    "desc": "將推銷轉化為連結——人才邀約超能力實戰工作坊。打破被拒絕的恐懼，從單打推銷員躍升為跨界資源整合者。原汁逐字語錄、八大抗拒點拆招、48 小時黃金回訪 SOP 與四大互動演練。",
@@ -353,31 +564,6 @@
    "aliases": []
   },
   {
-   "id": "go",
-   "name": "大樹入口",
-   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
-   "url": "https://event.bymyway.com/curated/go/",
-   "repoUrl": "https://github.com/Coach1973/go",
-   "repo": "go",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/go",
-    "event.bymyway.com/curated/go",
-    "event.bymyway.com/go",
-    "go.bymyway.com",
-    "go.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-29",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "dashu-coach-ai-lessons",
    "name": "dashu-coach-ai-lessons",
    "desc": "",
@@ -394,29 +580,6 @@
     "event.bymyway.com/dashu-coach-ai-lessons"
    ],
    "cat": "程式／內部倉庫",
-   "updated": "2026-11-29",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "coach888",
-   "name": "大樹AI作品總覽（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/coach888/",
-   "repoUrl": "https://github.com/Coach1973/coach888",
-   "repo": "coach888",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/coach888",
-    "coach888.bymyway.com",
-    "coach888.netlify.app",
-    "event.bymyway.com/coach888",
-    "event.bymyway.com/curated/coach888"
-   ],
-   "cat": "GitHub 網頁",
    "updated": "2026-11-29",
    "inRegistry": false,
    "delisted": false,
@@ -567,29 +730,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "tava-to-claude",
-   "name": "手機做網頁｜TAVA 交給 Claude",
-   "desc": "",
-   "url": "https://coach1973.github.io/tava-to-claude/",
-   "repoUrl": "https://github.com/Coach1973/tava-to-claude",
-   "repo": "tava-to-claude",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tava-to-claude",
-    "event.bymyway.com/curated/tava-to-claude",
-    "event.bymyway.com/tava-to-claude",
-    "tava-to-claude.bymyway.com",
-    "tava-to-claude.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-28",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "chen-long-ai-1204",
@@ -945,31 +1085,6 @@
    "aliases": []
   },
   {
-   "id": "bigtree-web-guide",
-   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "url": "https://coach1973.github.io/bigtree-web-guide/",
-   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
-   "repo": "bigtree-web-guide",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "bigtree-web-guide.bymyway.com",
-    "bigtree-web-guide.netlify.app",
-    "coach1973.github.io/bigtree-web-guide",
-    "event.bymyway.com/bigtree-web-guide",
-    "event.bymyway.com/curated/bigtree-web-guide"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-27",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "aerogel-muse",
    "name": "新一代高效保暖材料｜氣凝膠保暖解決方案・品牌招商",
    "desc": "氣凝膠保暖絨與保暖絮片，輕盈、保暖、耐久。找同業來代理、代工、加盟、經營，一起打市場。",
@@ -1153,29 +1268,6 @@
    "cat": "教練個人創作",
    "updated": "2026-11-23",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "yijing-ai-backup",
-   "name": "yijing-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/yijing-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/yijing-ai-backup",
-   "repo": "yijing-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/yijing-ai-backup",
-    "event.bymyway.com/curated/yijing-ai-backup",
-    "event.bymyway.com/yijing-ai-backup",
-    "yijing-ai-backup.bymyway.com",
-    "yijing-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-11-23",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -1515,29 +1607,6 @@
    ]
   },
   {
-   "id": "lin-mengkuan",
-   "name": "林孟寬｜把現場的需求，變成可以執行的計畫",
-   "desc": "林孟寬：沅泰科技有限公司總經理、青山永續農業生技營運長兼財務長、經濟部中小及新創企業署創業顧問。從大潤發 16 年營運管理，到種出可以生吃的水果絲瓜，再到企業節能與能源管理。",
-   "url": "https://event.bymyway.com/curated/lin-mengkuan/",
-   "repoUrl": "https://github.com/Coach1973/lin-mengkuan",
-   "repo": "lin-mengkuan",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/lin-mengkuan",
-    "event.bymyway.com/curated/lin-mengkuan",
-    "event.bymyway.com/lin-mengkuan",
-    "lin-mengkuan.bymyway.com",
-    "lin-mengkuan.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-22",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "lai-boyang-muse",
    "name": "賴柏仰｜康傑國際總經理・企業培訓講師・《積極致富》作者",
    "desc": "賴柏仰：政大經濟系、中山EMBA，康傑國際與欣力企管總經理，中華元極研究會總會秘書長。2006 年出版《積極致富》，輔導授課橫跨企業、社團、學校、保險業 40 餘個單位。",
@@ -1671,29 +1740,6 @@
    "cat": "教練個人創作",
    "updated": "2026-11-21",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "tava-brand-web-playbook",
-   "name": "個人行銷／品牌網頁｜開工指令與製作經驗",
-   "desc": "",
-   "url": "https://coach1973.github.io/tava-brand-web-playbook/",
-   "repoUrl": "https://github.com/Coach1973/tava-brand-web-playbook",
-   "repo": "tava-brand-web-playbook",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tava-brand-web-playbook",
-    "event.bymyway.com/curated/tava-brand-web-playbook",
-    "event.bymyway.com/tava-brand-web-playbook",
-    "tava-brand-web-playbook.bymyway.com",
-    "tava-brand-web-playbook.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-21",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -4517,29 +4563,6 @@
     "smart-town.netlify.app"
    ],
    "cat": "教練個人創作",
-   "updated": "2026-10-30",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "nmda",
-   "name": "中華新媒體影音發展協會｜讓專業被看見，讓合作真正發生",
-   "desc": "中華新媒體影音發展協會官方品牌網站：推動新媒體人才培育、產業串聯與跨界合作。2026年10月31日台中正式啟動大會。",
-   "url": "https://event.bymyway.com/curated/nmda/",
-   "repoUrl": "https://github.com/Coach1973/nmda",
-   "repo": "nmda",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/nmda",
-    "event.bymyway.com/curated/nmda",
-    "event.bymyway.com/nmda",
-    "nmda.bymyway.com",
-    "nmda.netlify.app"
-   ],
-   "cat": "策展・衣",
    "updated": "2026-10-30",
    "inRegistry": true,
    "delisted": false,
@@ -8140,5 +8163,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-11-29T16:04:13Z"
+ "generated": "2026-11-30T02:03:37Z"
 }
