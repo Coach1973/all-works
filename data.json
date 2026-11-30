@@ -71,6 +71,31 @@
    "aliases": []
   },
   {
+   "id": "team-invite-peipei",
+   "name": "佩佩老師的商務合作邀請函｜30 分鐘合作洽談",
+   "desc": "佩佩老師的商務合作邀請函。30 分鐘，我們只談一件事：能不能合作。填一個您方便的時間，送出後，佩佩會透過 LINE 回覆你。",
+   "url": "https://event.bymyway.com/curated/team-invite-peipei/",
+   "repoUrl": "https://github.com/Coach1973/team-invite-peipei",
+   "repo": "team-invite-peipei",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/team-invite-peipei",
+    "event.bymyway.com/curated/team-invite-peipei",
+    "event.bymyway.com/team-invite-peipei",
+    "team-invite-peipei.bymyway.com",
+    "team-invite-peipei.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "佩老師"
+   ]
+  },
+  {
    "id": "tava-to-claude",
    "name": "手機做網頁｜TAVA 交給 Claude",
    "desc": "",
@@ -282,6 +307,29 @@
    "aliases": [
     "大教練"
    ]
+  },
+  {
+   "id": "all-works",
+   "name": "完整作品一覽（教練自用清單，noindex）",
+   "desc": "完整作品一覽（教練自用清單，noindex）",
+   "url": "https://coach1973.github.io/all-works/",
+   "repoUrl": "https://github.com/Coach1973/all-works",
+   "repo": "all-works",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "all-works.bymyway.com",
+    "all-works.netlify.app",
+    "coach1973.github.io/all-works",
+    "event.bymyway.com/all-works",
+    "event.bymyway.com/curated/all-works"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-11-30",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "watercolor-1202",
@@ -682,29 +730,6 @@
    "aliases": [
     "佩老師"
    ]
-  },
-  {
-   "id": "all-works",
-   "name": "完整作品一覽（教練自用清單，noindex）",
-   "desc": "完整作品一覽（教練自用清單，noindex）",
-   "url": "https://coach1973.github.io/all-works/",
-   "repoUrl": "https://github.com/Coach1973/all-works",
-   "repo": "all-works",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "all-works.bymyway.com",
-    "all-works.netlify.app",
-    "coach1973.github.io/all-works",
-    "event.bymyway.com/all-works",
-    "event.bymyway.com/curated/all-works"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-29",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "ai-go",
@@ -8163,5 +8188,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-11-30T02:03:37Z"
+ "generated": "2026-11-30T02:38:00Z"
 }
