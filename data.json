@@ -48,6 +48,31 @@
    "aliases": []
   },
   {
+   "id": "wu-yilong-muse",
+   "name": "吳易隆｜rhalife 赤崁糖創辦人——四百年製糖世家第 23 代傳人",
+   "desc": "吳易隆，rhalife 赤崁糖創辦人，四百年製糖世家第 23 代傳人。龍眼木煨六重孔明鼎，低溫熬煮 9 小時，赤崁糖最高富含 101 種甘蔗天然營養素，外銷 63 國。",
+   "url": "https://event.bymyway.com/curated/wu-yilong-muse/",
+   "repoUrl": "https://github.com/Coach1973/wu-yilong-muse",
+   "repo": "wu-yilong-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-yilong-muse",
+    "event.bymyway.com/curated/wu-yilong-muse",
+    "event.bymyway.com/wu-yilong-muse",
+    "wu-yilong-muse.bymyway.com",
+    "wu-yilong-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-11-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "赤創辦人"
+   ]
+  },
+  {
    "id": "wang-yiwen-muse",
    "name": "王怡雯 Bella Wang 個人品牌",
    "desc": "王怡雯 Bella Wang——臺灣數位企業總會執行長，人稱「二代女王」。陪伴新世代企業家接班、推動雙軸轉型與二代社群共學。",
@@ -328,6 +353,29 @@
    "aliases": [
     "大教練"
    ]
+  },
+  {
+   "id": "dashu-coach-ai-lessons",
+   "name": "dashu-coach-ai-lessons",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repo": "dashu-coach-ai-lessons",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-coach-ai-lessons",
+    "dashu-coach-ai-lessons.bymyway.com",
+    "dashu-coach-ai-lessons.netlify.app",
+    "event.bymyway.com/curated/dashu-coach-ai-lessons",
+    "event.bymyway.com/dashu-coach-ai-lessons"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-11-30",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "coffee-sind-muse",
@@ -679,29 +727,6 @@
    "cat": "教練個人創作",
    "updated": "2026-11-29",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "dashu-coach-ai-lessons",
-   "name": "dashu-coach-ai-lessons",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repo": "dashu-coach-ai-lessons",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-coach-ai-lessons",
-    "dashu-coach-ai-lessons.bymyway.com",
-    "dashu-coach-ai-lessons.netlify.app",
-    "event.bymyway.com/curated/dashu-coach-ai-lessons",
-    "event.bymyway.com/dashu-coach-ai-lessons"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-11-29",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -8211,5 +8236,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-11-30T03:20:58Z"
+ "generated": "2026-11-30T03:45:57Z"
 }
