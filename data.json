@@ -25,127 +25,6 @@
    "aliases": []
   },
   {
-   "id": "wu-zhixiang-5",
-   "name": "伍志翔 Mike Wu｜服務設計・治理設計・ESG轉型",
-   "desc": "伍志翔 Mike Wu，服務設計博士，DreamVok 意集設計與 5% Design Action 共同創辦人，懷世代公益加速器總顧問。用服務設計，讓社會創新走得長遠。",
-   "url": "https://event.bymyway.com/curated/wu-zhixiang-5/",
-   "repoUrl": "https://github.com/Coach1973/wu-zhixiang-5",
-   "repo": "wu-zhixiang-5",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/wu-zhixiang-5",
-    "event.bymyway.com/curated/wu-zhixiang-5",
-    "event.bymyway.com/wu-zhixiang-5",
-    "wu-zhixiang-5.bymyway.com",
-    "wu-zhixiang-5.netlify.app"
-   ],
-   "cat": "策展・樂",
-   "updated": "2026-12-01",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "共創辦人"
-   ]
-  },
-  {
-   "id": "wu-zhixiang-4",
-   "name": "伍志翔 Mike Wu｜服務設計・治理設計・ESG轉型",
-   "desc": "伍志翔 Mike Wu，服務設計博士，DreamVok 意集設計與 5% Design Action 共同創辦人，懷世代公益加速器總顧問。用服務設計，讓社會創新走得長遠。",
-   "url": "https://event.bymyway.com/curated/wu-zhixiang-4/",
-   "repoUrl": "https://github.com/Coach1973/wu-zhixiang-4",
-   "repo": "wu-zhixiang-4",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/wu-zhixiang-4",
-    "event.bymyway.com/curated/wu-zhixiang-4",
-    "event.bymyway.com/wu-zhixiang-4",
-    "wu-zhixiang-4.bymyway.com",
-    "wu-zhixiang-4.netlify.app"
-   ],
-   "cat": "策展・樂",
-   "updated": "2026-12-01",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "共創辦人"
-   ]
-  },
-  {
-   "id": "wu-zhixiang-3",
-   "name": "伍志翔 Mike Wu｜服務設計・治理設計・ESG轉型",
-   "desc": "",
-   "url": "https://coach1973.github.io/wu-zhixiang-3/",
-   "repoUrl": "https://github.com/Coach1973/wu-zhixiang-3",
-   "repo": "wu-zhixiang-3",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/wu-zhixiang-3",
-    "event.bymyway.com/curated/wu-zhixiang-3",
-    "event.bymyway.com/wu-zhixiang-3",
-    "wu-zhixiang-3.bymyway.com",
-    "wu-zhixiang-3.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-01",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "wu-zhixiang-2",
-   "name": "伍志翔 Mike Wu｜服務設計・治理設計・ESG轉型",
-   "desc": "伍志翔 Mike Wu，服務設計博士，DreamVok 意集設計與 5% Design Action 共同創辦人，懷世代公益加速器總顧問。用服務設計，讓社會創新走得長遠。",
-   "url": "https://event.bymyway.com/curated/wu-zhixiang-2/",
-   "repoUrl": "https://github.com/Coach1973/wu-zhixiang-2",
-   "repo": "wu-zhixiang-2",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/wu-zhixiang-2",
-    "event.bymyway.com/curated/wu-zhixiang-2",
-    "event.bymyway.com/wu-zhixiang-2",
-    "wu-zhixiang-2.bymyway.com",
-    "wu-zhixiang-2.netlify.app"
-   ],
-   "cat": "策展・樂",
-   "updated": "2026-12-01",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "共創辦人"
-   ]
-  },
-  {
-   "id": "wu-zhixiang",
-   "name": "伍志翔 Mike Wu｜服務設計・治理設計・ESG轉型",
-   "desc": "",
-   "url": "https://coach1973.github.io/wu-zhixiang/",
-   "repoUrl": "https://github.com/Coach1973/wu-zhixiang",
-   "repo": "wu-zhixiang",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/wu-zhixiang",
-    "event.bymyway.com/curated/wu-zhixiang",
-    "event.bymyway.com/wu-zhixiang",
-    "wu-zhixiang.bymyway.com",
-    "wu-zhixiang.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-01",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -236,6 +115,144 @@
    "updated": "2026-12-01",
    "inRegistry": false,
    "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "all-works",
+   "name": "完整作品一覽（教練自用清單，noindex）",
+   "desc": "完整作品一覽（教練自用清單，noindex）",
+   "url": "https://coach1973.github.io/all-works/",
+   "repoUrl": "https://github.com/Coach1973/all-works",
+   "repo": "all-works",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "all-works.bymyway.com",
+    "all-works.netlify.app",
+    "coach1973.github.io/all-works",
+    "event.bymyway.com/all-works",
+    "event.bymyway.com/curated/all-works"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-01",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "_archived_wu-zhixiang-5",
+   "name": "【封存副本】wu-zhixiang-5",
+   "desc": "",
+   "url": "https://github.com/Coach1973/_archived_wu-zhixiang-5",
+   "repoUrl": "https://github.com/Coach1973/_archived_wu-zhixiang-5",
+   "repo": "_archived_wu-zhixiang-5",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "_archived_wu-zhixiang-5.bymyway.com",
+    "_archived_wu-zhixiang-5.netlify.app",
+    "coach1973.github.io/_archived_wu-zhixiang-5",
+    "event.bymyway.com/_archived_wu-zhixiang-5",
+    "event.bymyway.com/curated/_archived_wu-zhixiang-5"
+   ],
+   "cat": "封存副本",
+   "updated": "2026-12-01",
+   "inRegistry": false,
+   "delisted": true,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "_archived_wu-zhixiang-4",
+   "name": "【封存副本】wu-zhixiang-4",
+   "desc": "",
+   "url": "https://github.com/Coach1973/_archived_wu-zhixiang-4",
+   "repoUrl": "https://github.com/Coach1973/_archived_wu-zhixiang-4",
+   "repo": "_archived_wu-zhixiang-4",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "_archived_wu-zhixiang-4.bymyway.com",
+    "_archived_wu-zhixiang-4.netlify.app",
+    "coach1973.github.io/_archived_wu-zhixiang-4",
+    "event.bymyway.com/_archived_wu-zhixiang-4",
+    "event.bymyway.com/curated/_archived_wu-zhixiang-4"
+   ],
+   "cat": "封存副本",
+   "updated": "2026-12-01",
+   "inRegistry": false,
+   "delisted": true,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "_archived_wu-zhixiang-3",
+   "name": "【封存副本】wu-zhixiang-3",
+   "desc": "",
+   "url": "https://github.com/Coach1973/_archived_wu-zhixiang-3",
+   "repoUrl": "https://github.com/Coach1973/_archived_wu-zhixiang-3",
+   "repo": "_archived_wu-zhixiang-3",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "_archived_wu-zhixiang-3.bymyway.com",
+    "_archived_wu-zhixiang-3.netlify.app",
+    "coach1973.github.io/_archived_wu-zhixiang-3",
+    "event.bymyway.com/_archived_wu-zhixiang-3",
+    "event.bymyway.com/curated/_archived_wu-zhixiang-3"
+   ],
+   "cat": "封存副本",
+   "updated": "2026-12-01",
+   "inRegistry": false,
+   "delisted": true,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "_archived_wu-zhixiang-2",
+   "name": "【封存副本】wu-zhixiang-2",
+   "desc": "",
+   "url": "https://github.com/Coach1973/_archived_wu-zhixiang-2",
+   "repoUrl": "https://github.com/Coach1973/_archived_wu-zhixiang-2",
+   "repo": "_archived_wu-zhixiang-2",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "_archived_wu-zhixiang-2.bymyway.com",
+    "_archived_wu-zhixiang-2.netlify.app",
+    "coach1973.github.io/_archived_wu-zhixiang-2",
+    "event.bymyway.com/_archived_wu-zhixiang-2",
+    "event.bymyway.com/curated/_archived_wu-zhixiang-2"
+   ],
+   "cat": "封存副本",
+   "updated": "2026-12-01",
+   "inRegistry": false,
+   "delisted": true,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "_archived_wu-zhixiang",
+   "name": "【封存副本】wu-zhixiang",
+   "desc": "",
+   "url": "https://github.com/Coach1973/_archived_wu-zhixiang",
+   "repoUrl": "https://github.com/Coach1973/_archived_wu-zhixiang",
+   "repo": "_archived_wu-zhixiang",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "_archived_wu-zhixiang.bymyway.com",
+    "_archived_wu-zhixiang.netlify.app",
+    "coach1973.github.io/_archived_wu-zhixiang",
+    "event.bymyway.com/_archived_wu-zhixiang",
+    "event.bymyway.com/curated/_archived_wu-zhixiang"
+   ],
+   "cat": "封存副本",
+   "updated": "2026-12-01",
+   "inRegistry": false,
+   "delisted": true,
    "unlistedAt": "",
    "aliases": []
   },
@@ -878,29 +895,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "all-works",
-   "name": "完整作品一覽（教練自用清單，noindex）",
-   "desc": "完整作品一覽（教練自用清單，noindex）",
-   "url": "https://coach1973.github.io/all-works/",
-   "repoUrl": "https://github.com/Coach1973/all-works",
-   "repo": "all-works",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "all-works.bymyway.com",
-    "all-works.netlify.app",
-    "coach1973.github.io/all-works",
-    "event.bymyway.com/all-works",
-    "event.bymyway.com/curated/all-works"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-30",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "ai-go",
@@ -8403,5 +8397,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-01T03:27:42Z"
+ "generated": "2026-12-01T03:29:53Z"
 }
