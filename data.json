@@ -236,6 +236,29 @@
    "aliases": []
   },
   {
+   "id": "lin-jiayu",
+   "name": "林家羽｜中華新媒體影音發展協會秘書長",
+   "desc": "林家羽：中華新媒體影音發展協會秘書長、時尚爵士數位影音有限公司執行長、南山人壽業務襄理、MDRT 百萬圓桌會員、亞伯安磁力健康按摩鞋營銷總監。",
+   "url": "https://event.bymyway.com/curated/lin-jiayu/",
+   "repoUrl": "https://github.com/Coach1973/lin-jiayu",
+   "repo": "lin-jiayu",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lin-jiayu",
+    "event.bymyway.com/curated/lin-jiayu",
+    "event.bymyway.com/lin-jiayu",
+    "lin-jiayu.bymyway.com",
+    "lin-jiayu.netlify.app"
+   ],
+   "cat": "策展・衣",
+   "updated": "2026-12-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "jarvis-orb",
    "name": "賈維斯星球",
    "desc": "大樹教練的 AI 分身、工作系統與人脈，串成一顆可轉動、可點選的 3D 星球。",
@@ -8491,5 +8514,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-01T13:18:19Z"
+ "generated": "2026-12-01T13:45:26Z"
 }
