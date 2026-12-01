@@ -71,6 +71,29 @@
    "aliases": []
   },
   {
+   "id": "bni-yin-jian-ji-suan-ji",
+   "name": "BNI 引薦計算機",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/bni-yin-jian-ji-suan-ji/",
+   "repoUrl": "https://github.com/Coach1973/bni-yin-jian-ji-suan-ji",
+   "repo": "bni-yin-jian-ji-suan-ji",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "bni-yin-jian-ji-suan-ji.bymyway.com",
+    "bni-yin-jian-ji-suan-ji.netlify.app",
+    "coach1973.github.io/bni-yin-jian-ji-suan-ji",
+    "event.bymyway.com/bni-yin-jian-ji-suan-ji",
+    "event.bymyway.com/curated/bni-yin-jian-ji-suan-ji"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-02",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zhang-hongtai",
    "name": "張宏泰｜乳房外科醫師・醫院管理者",
    "desc": "張宏泰，馨蕙馨醫療體系乳房健康中心執行長、馨蕙馨醫院榮譽院長。乳癌手術逾3,000例，創立蓮馨關懷協會，返鄉新埤經營共下咖啡館。",
@@ -8583,5 +8606,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-01T18:20:40Z"
+ "generated": "2026-12-01T19:15:18Z"
 }
