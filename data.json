@@ -25,6 +25,29 @@
    "aliases": []
   },
   {
+   "id": "ye-jianwei",
+   "name": "葉建葳｜你的網站顧問好幫手",
+   "desc": "葉建葳，經濟部認可 AI應用規劃師、網站顧問。網站是 24 小時不打烊的店面，協助 200+ 家企業數位轉型。",
+   "url": "https://event.bymyway.com/curated/ye-jianwei/",
+   "repoUrl": "https://github.com/Coach1973/ye-jianwei",
+   "repo": "ye-jianwei",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/ye-jianwei",
+    "event.bymyway.com/curated/ye-jianwei",
+    "event.bymyway.com/ye-jianwei",
+    "ye-jianwei.bymyway.com",
+    "ye-jianwei.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "wu-zhixiang",
    "name": "伍志翔 Mike Wu｜服務設計・治理設計・ESG轉型",
    "desc": "伍志翔 Mike Wu，服務設計博士，DreamVok 意集設計與 5% Design Action 共同創辦人，懷世代公益加速器總顧問。用服務設計，讓社會創新走得長遠。",
@@ -73,6 +96,54 @@
    "aliases": []
   },
   {
+   "id": "rs-demo",
+   "name": "反向技能書 14 招示範",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/rs-demo/",
+   "repoUrl": "https://github.com/Coach1973/rs-demo",
+   "repo": "rs-demo",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/rs-demo",
+    "event.bymyway.com/curated/rs-demo",
+    "event.bymyway.com/rs-demo",
+    "rs-demo.bymyway.com",
+    "rs-demo.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reverse-skill",
+   "name": "反向操作技能書｜看到喜歡的網頁，拆解後換成你的產品重做",
+   "desc": "大樹教練的反向操作技能書：把別人網站上的特效拆開、看懂，再換成自己的產品與服務重做。附開工指令、技法庫、製作經驗與交付檢查表。",
+   "url": "https://event.bymyway.com/curated/reverse-skill/",
+   "repoUrl": "https://github.com/Coach1973/reverse-skill",
+   "repo": "reverse-skill",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/reverse-skill",
+    "event.bymyway.com/curated/reverse-skill",
+    "event.bymyway.com/reverse-skill",
+    "reverse-skill.bymyway.com",
+    "reverse-skill.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -119,6 +190,31 @@
    "aliases": []
   },
   {
+   "id": "jarvis-orb",
+   "name": "賈維斯星球",
+   "desc": "大樹教練的 AI 分身、工作系統與人脈，串成一顆可轉動、可點選的 3D 星球。",
+   "url": "https://event.bymyway.com/curated/jarvis-orb/",
+   "repoUrl": "https://github.com/Coach1973/jarvis-orb",
+   "repo": "jarvis-orb",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/jarvis-orb",
+    "event.bymyway.com/curated/jarvis-orb",
+    "event.bymyway.com/jarvis-orb",
+    "jarvis-orb.bymyway.com",
+    "jarvis-orb.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "go",
    "name": "大樹入口",
    "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
@@ -142,6 +238,29 @@
    "aliases": [
     "大教練"
    ]
+  },
+  {
+   "id": "course-signup-playbook",
+   "name": "課程推廣報名網頁｜開工指令與製作經驗",
+   "desc": "",
+   "url": "https://coach1973.github.io/course-signup-playbook/",
+   "repoUrl": "https://github.com/Coach1973/course-signup-playbook",
+   "repo": "course-signup-playbook",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/course-signup-playbook",
+    "course-signup-playbook.bymyway.com",
+    "course-signup-playbook.netlify.app",
+    "event.bymyway.com/course-signup-playbook",
+    "event.bymyway.com/curated/course-signup-playbook"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-01",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "coach888",
@@ -185,6 +304,54 @@
    "cat": "策展・樂",
    "updated": "2026-12-01",
    "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "bigtree-web-guide",
+   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "url": "https://coach1973.github.io/bigtree-web-guide/",
+   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
+   "repo": "bigtree-web-guide",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "bigtree-web-guide.bymyway.com",
+    "bigtree-web-guide.netlify.app",
+    "coach1973.github.io/bigtree-web-guide",
+    "event.bymyway.com/bigtree-web-guide",
+    "event.bymyway.com/curated/bigtree-web-guide"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-01",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "association-site-playbook",
+   "name": "協會官網｜開工指令與製作經驗",
+   "desc": "協會官網｜開工指令與製作經驗",
+   "url": "https://coach1973.github.io/association-site-playbook/",
+   "repoUrl": "https://github.com/Coach1973/association-site-playbook",
+   "repo": "association-site-playbook",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "association-site-playbook.bymyway.com",
+    "association-site-playbook.netlify.app",
+    "coach1973.github.io/association-site-playbook",
+    "event.bymyway.com/association-site-playbook",
+    "event.bymyway.com/curated/association-site-playbook"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-01",
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -774,31 +941,6 @@
    "aliases": []
   },
   {
-   "id": "jarvis-orb",
-   "name": "賈維斯星球",
-   "desc": "大樹教練的 AI 分身、工作系統與人脈，串成一顆可轉動、可點選的 3D 星球。",
-   "url": "https://event.bymyway.com/curated/jarvis-orb/",
-   "repoUrl": "https://github.com/Coach1973/jarvis-orb",
-   "repo": "jarvis-orb",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/jarvis-orb",
-    "event.bymyway.com/curated/jarvis-orb",
-    "event.bymyway.com/jarvis-orb",
-    "jarvis-orb.bymyway.com",
-    "jarvis-orb.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-30",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "dashu-coach-ai-lessons",
    "name": "dashu-coach-ai-lessons",
    "desc": "",
@@ -941,31 +1083,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "bigtree-web-guide",
-   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "url": "https://coach1973.github.io/bigtree-web-guide/",
-   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
-   "repo": "bigtree-web-guide",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "bigtree-web-guide.bymyway.com",
-    "bigtree-web-guide.netlify.app",
-    "coach1973.github.io/bigtree-web-guide",
-    "event.bymyway.com/bigtree-web-guide",
-    "event.bymyway.com/curated/bigtree-web-guide"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-30",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "ai-go",
@@ -2192,52 +2309,6 @@
    "aliases": []
   },
   {
-   "id": "course-signup-playbook",
-   "name": "課程推廣報名網頁｜開工指令與製作經驗",
-   "desc": "",
-   "url": "https://coach1973.github.io/course-signup-playbook/",
-   "repoUrl": "https://github.com/Coach1973/course-signup-playbook",
-   "repo": "course-signup-playbook",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/course-signup-playbook",
-    "course-signup-playbook.bymyway.com",
-    "course-signup-playbook.netlify.app",
-    "event.bymyway.com/course-signup-playbook",
-    "event.bymyway.com/curated/course-signup-playbook"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-21",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "association-site-playbook",
-   "name": "協會官網｜開工指令與製作經驗",
-   "desc": "協會官網｜開工指令與製作經驗",
-   "url": "https://coach1973.github.io/association-site-playbook/",
-   "repoUrl": "https://github.com/Coach1973/association-site-playbook",
-   "repo": "association-site-playbook",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "association-site-playbook.bymyway.com",
-    "association-site-playbook.netlify.app",
-    "coach1973.github.io/association-site-playbook",
-    "event.bymyway.com/association-site-playbook",
-    "event.bymyway.com/curated/association-site-playbook"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-21",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "zhu-zhicheng",
    "name": "朱志成顧問｜連鎖品牌・加盟總部・HRM 經營顧問",
    "desc": "35 年海內外連鎖餐飲經營實務，經濟部創業暨品牌輔導顧問朱志成：品牌診斷、連鎖加盟總部建置、HRM 人資制度與 AI 經營應用。",
@@ -3101,54 +3172,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "rs-demo",
-   "name": "反向技能書 14 招示範",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/rs-demo/",
-   "repoUrl": "https://github.com/Coach1973/rs-demo",
-   "repo": "rs-demo",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/rs-demo",
-    "event.bymyway.com/curated/rs-demo",
-    "event.bymyway.com/rs-demo",
-    "rs-demo.bymyway.com",
-    "rs-demo.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "reverse-skill",
-   "name": "反向操作技能書｜看到喜歡的網頁，拆解後換成你的產品重做",
-   "desc": "大樹教練的反向操作技能書：把別人網站上的特效拆開、看懂，再換成自己的產品與服務重做。附開工指令、技法庫、製作經驗與交付檢查表。",
-   "url": "https://event.bymyway.com/curated/reverse-skill/",
-   "repoUrl": "https://github.com/Coach1973/reverse-skill",
-   "repo": "reverse-skill",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/reverse-skill",
-    "event.bymyway.com/curated/reverse-skill",
-    "event.bymyway.com/reverse-skill",
-    "reverse-skill.bymyway.com",
-    "reverse-skill.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "qiu-yurong-muse",
@@ -8445,5 +8468,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-01T03:44:20Z"
+ "generated": "2026-12-01T11:02:05Z"
 }
