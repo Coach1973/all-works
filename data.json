@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zhen-haisheng-2027",
+   "name": "真海盛籌備會 2027 互動簡報",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/zhen-haisheng-2027/",
+   "repoUrl": "https://github.com/Coach1973/zhen-haisheng-2027",
+   "repo": "zhen-haisheng-2027",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhen-haisheng-2027",
+    "event.bymyway.com/curated/zhen-haisheng-2027",
+    "event.bymyway.com/zhen-haisheng-2027",
+    "zhen-haisheng-2027.bymyway.com",
+    "zhen-haisheng-2027.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-02",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "pao-chan-ye-lian",
    "name": "跑產業鏈｜業務人脈圈夥伴圖",
    "desc": "",
@@ -8537,5 +8560,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-01T17:59:45Z"
+ "generated": "2026-12-01T18:11:27Z"
 }
