@@ -25,6 +25,31 @@
    "aliases": []
   },
   {
+   "id": "wu-zhixiang",
+   "name": "伍志翔 Mike Wu｜服務設計・治理設計・ESG轉型",
+   "desc": "伍志翔 Mike Wu，服務設計博士，DreamVok 意集設計與 5% Design Action 共同創辦人，懷世代公益加速器總顧問。用服務設計，讓社會創新走得長遠。",
+   "url": "https://event.bymyway.com/curated/wu-zhixiang/",
+   "repoUrl": "https://github.com/Coach1973/wu-zhixiang",
+   "repo": "wu-zhixiang",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-zhixiang",
+    "event.bymyway.com/curated/wu-zhixiang",
+    "event.bymyway.com/wu-zhixiang",
+    "wu-zhixiang.bymyway.com",
+    "wu-zhixiang.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "共創辦人"
+   ]
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -8397,5 +8422,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-01T03:29:53Z"
+ "generated": "2026-12-01T03:30:16Z"
 }
