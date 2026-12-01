@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "pao-chan-ye-lian",
+   "name": "跑產業鏈｜業務人脈圈夥伴圖",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/pao-chan-ye-lian/",
+   "repoUrl": "https://github.com/Coach1973/pao-chan-ye-lian",
+   "repo": "pao-chan-ye-lian",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/pao-chan-ye-lian",
+    "event.bymyway.com/curated/pao-chan-ye-lian",
+    "event.bymyway.com/pao-chan-ye-lian",
+    "pao-chan-ye-lian.bymyway.com",
+    "pao-chan-ye-lian.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-02",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zhang-hongtai",
    "name": "張宏泰｜乳房外科醫師・醫院管理者",
    "desc": "張宏泰，馨蕙馨醫療體系乳房健康中心執行長、馨蕙馨醫院榮譽院長。乳癌手術逾3,000例，創立蓮馨關懷協會，返鄉新埤經營共下咖啡館。",
@@ -307,6 +330,29 @@
    "aliases": [
     "大教練"
    ]
+  },
+  {
+   "id": "dashu-coach-ai-lessons",
+   "name": "dashu-coach-ai-lessons",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repo": "dashu-coach-ai-lessons",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-coach-ai-lessons",
+    "dashu-coach-ai-lessons.bymyway.com",
+    "dashu-coach-ai-lessons.netlify.app",
+    "event.bymyway.com/curated/dashu-coach-ai-lessons",
+    "event.bymyway.com/dashu-coach-ai-lessons"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-01",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "course-signup-playbook",
@@ -1029,29 +1075,6 @@
    "cat": "教練個人創作",
    "updated": "2026-11-30",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "dashu-coach-ai-lessons",
-   "name": "dashu-coach-ai-lessons",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repo": "dashu-coach-ai-lessons",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-coach-ai-lessons",
-    "dashu-coach-ai-lessons.bymyway.com",
-    "dashu-coach-ai-lessons.netlify.app",
-    "event.bymyway.com/curated/dashu-coach-ai-lessons",
-    "event.bymyway.com/dashu-coach-ai-lessons"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-11-30",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -8514,5 +8537,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-01T13:45:26Z"
+ "generated": "2026-12-01T17:59:45Z"
 }
