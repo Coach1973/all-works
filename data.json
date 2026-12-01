@@ -76,7 +76,7 @@
   },
   {
    "id": "wu-zhixiang-3",
-   "name": "wu-zhixiang-3",
+   "name": "伍志翔 Mike Wu｜服務設計・治理設計・ESG轉型",
    "desc": "",
    "url": "https://coach1973.github.io/wu-zhixiang-3/",
    "repoUrl": "https://github.com/Coach1973/wu-zhixiang-3",
@@ -190,6 +190,31 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "go",
+   "name": "大樹入口",
+   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
+   "url": "https://event.bymyway.com/curated/go/",
+   "repoUrl": "https://github.com/Coach1973/go",
+   "repo": "go",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/go",
+    "event.bymyway.com/curated/go",
+    "event.bymyway.com/go",
+    "go.bymyway.com",
+    "go.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
   },
   {
    "id": "coach888",
@@ -675,31 +700,6 @@
     "event.bymyway.com/jarvis-orb",
     "jarvis-orb.bymyway.com",
     "jarvis-orb.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-30",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
-   "id": "go",
-   "name": "大樹入口",
-   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
-   "url": "https://event.bymyway.com/curated/go/",
-   "repoUrl": "https://github.com/Coach1973/go",
-   "repo": "go",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/go",
-    "event.bymyway.com/curated/go",
-    "event.bymyway.com/go",
-    "go.bymyway.com",
-    "go.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-11-30",
@@ -8403,5 +8403,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-01T03:27:22Z"
+ "generated": "2026-12-01T03:27:42Z"
 }
