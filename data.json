@@ -50,6 +50,29 @@
    ]
   },
   {
+   "id": "tainan-shangquan",
+   "name": "大臺南商圈整合計劃 · 大台南策展中心",
+   "desc": "",
+   "url": "https://event.bymyway.com/tainan-shangquan/",
+   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
+   "repo": "tainan-shangquan",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tainan-shangquan",
+    "event.bymyway.com/curated/tainan-shangquan",
+    "event.bymyway.com/tainan-shangquan",
+    "tainan-shangquan.bymyway.com",
+    "tainan-shangquan.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-01",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -139,6 +162,29 @@
    "cat": "GitHub 網頁",
    "updated": "2026-12-01",
    "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "casper",
+   "name": "卡斯伯 Casper｜前端，沒有極限",
+   "desc": "卡斯伯（Casper，本名王志誠），六角學院共同創辦人・營運長，視覺設計出身的前端工程師，口袋工具站長。前端，沒有極限。",
+   "url": "https://event.bymyway.com/curated/casper/",
+   "repoUrl": "https://github.com/Coach1973/casper",
+   "repo": "casper",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "casper.bymyway.com",
+    "casper.netlify.app",
+    "coach1973.github.io/casper",
+    "event.bymyway.com/casper",
+    "event.bymyway.com/curated/casper"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-01",
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -1251,29 +1297,6 @@
    "inRegistry": true,
    "delisted": true,
    "unlistedAt": "2026-11-19 13:05",
-   "aliases": []
-  },
-  {
-   "id": "tainan-shangquan",
-   "name": "大臺南商圈整合計劃 · 大台南策展中心",
-   "desc": "",
-   "url": "https://event.bymyway.com/tainan-shangquan/",
-   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
-   "repo": "tainan-shangquan",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tainan-shangquan",
-    "event.bymyway.com/curated/tainan-shangquan",
-    "event.bymyway.com/tainan-shangquan",
-    "tainan-shangquan.bymyway.com",
-    "tainan-shangquan.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-27",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
    "aliases": []
   },
   {
@@ -8422,5 +8445,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-01T03:30:16Z"
+ "generated": "2026-12-01T03:44:20Z"
 }
