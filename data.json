@@ -25,6 +25,29 @@
    "aliases": []
   },
   {
+   "id": "su-miaojie",
+   "name": "蘇苗婕｜創業名人 I・總裁級品牌大使",
+   "desc": "蘇苗婕，NU SKIN 如新台灣創業名人 I、總裁級品牌大使、二屆寰宇領袖。百萬女性事業規劃師，陪伴女性二度創業、健康管理、優雅慢老。",
+   "url": "https://event.bymyway.com/curated/su-miaojie/",
+   "repoUrl": "https://github.com/Coach1973/su-miaojie",
+   "repo": "su-miaojie",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/su-miaojie",
+    "event.bymyway.com/curated/su-miaojie",
+    "event.bymyway.com/su-miaojie",
+    "su-miaojie.bymyway.com",
+    "su-miaojie.netlify.app"
+   ],
+   "cat": "策展・衣",
+   "updated": "2026-12-02",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "pao-chan-ye-lian",
    "name": "跑產業鏈｜業務人脈圈夥伴圖",
    "desc": "",
@@ -8560,5 +8583,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-01T18:11:27Z"
+ "generated": "2026-12-01T18:20:40Z"
 }
