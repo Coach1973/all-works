@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "you-junzhe",
+   "name": "尤濬哲｜夜市小霸王 — 生生有 Token",
+   "desc": "尤濬哲，夜市小霸王科技教學品牌創辦人、小霸王有限公司負責人。2018 年離開大學講台，做出專為台灣教育場域設計的生生有 Token AI 額度管理平台。",
+   "url": "https://event.bymyway.com/curated/you-junzhe/",
+   "repoUrl": "https://github.com/Coach1973/you-junzhe",
+   "repo": "you-junzhe",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/you-junzhe",
+    "event.bymyway.com/curated/you-junzhe",
+    "event.bymyway.com/you-junzhe",
+    "you-junzhe.bymyway.com",
+    "you-junzhe.netlify.app"
+   ],
+   "cat": "策展・衣",
+   "updated": "2026-12-03",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "shangzhan-1216",
    "name": "商戰｜商業模式與資本運作｜2026/12/16 線上課程｜顧瀚鈞 Jacky × 大樹教練",
    "desc": "2026/12/16（三）線上 3 小時。商業模式架構師顧瀚鈞 Jacky 用資本的視角，拆解公司的 4 種類型、4 種賣法與健檢 6 個維度；大樹教練與談「人是最偉大的資源」。",
@@ -8700,5 +8723,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-02T22:09:08Z"
+ "generated": "2026-12-02T23:34:16Z"
 }
