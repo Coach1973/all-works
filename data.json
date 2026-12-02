@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "liao-ziling",
+   "name": "廖紫鈴｜華笙廣告工程副理・美樂家會籍顧問",
+   "desc": "廖紫鈴，華笙廣告工程企業社副理，美樂家會籍顧問。廣告、看板、招牌、立體字、燈箱、LED、霓虹、亮化工程，設計到安裝一條龍；生活裡分享美樂家全方位富足。",
+   "url": "https://event.bymyway.com/curated/liao-ziling/",
+   "repoUrl": "https://github.com/Coach1973/liao-ziling",
+   "repo": "liao-ziling",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/liao-ziling",
+    "event.bymyway.com/curated/liao-ziling",
+    "event.bymyway.com/liao-ziling",
+    "liao-ziling.bymyway.com",
+    "liao-ziling.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-03",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zhen-haisheng-2027",
    "name": "真海盛籌備會 2027 互動簡報",
    "desc": "",
@@ -94,6 +117,29 @@
    "aliases": []
   },
   {
+   "id": "real-ai",
+   "name": "真 AI 線上分會 — 真 AI 線上團隊．商業導師席",
+   "desc": "真 AI 線上分會：二十八位顧問，一整套團隊技能。這裡沒有競爭，卻能讓您擁有無與倫比的商務競爭力。點進去，就能認識每一位顧問。",
+   "url": "https://event.bymyway.com/curated/real-ai/",
+   "repoUrl": "https://github.com/Coach1973/real-ai",
+   "repo": "real-ai",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/real-ai",
+    "event.bymyway.com/curated/real-ai",
+    "event.bymyway.com/real-ai",
+    "real-ai.bymyway.com",
+    "real-ai.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-02",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -161,6 +207,54 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "lin-jiayu",
+   "name": "林家羽｜中華新媒體影音發展協會秘書長",
+   "desc": "林家羽：中華新媒體影音發展協會秘書長、時尚爵士數位影音有限公司執行長、南山人壽業務襄理、MDRT 百萬圓桌會員、亞伯安磁力健康按摩鞋營銷總監。",
+   "url": "https://event.bymyway.com/curated/lin-jiayu/",
+   "repoUrl": "https://github.com/Coach1973/lin-jiayu",
+   "repo": "lin-jiayu",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lin-jiayu",
+    "event.bymyway.com/curated/lin-jiayu",
+    "event.bymyway.com/lin-jiayu",
+    "lin-jiayu.bymyway.com",
+    "lin-jiayu.netlify.app"
+   ],
+   "cat": "策展・衣",
+   "updated": "2026-12-02",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "go",
+   "name": "大樹入口",
+   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
+   "url": "https://event.bymyway.com/curated/go/",
+   "repoUrl": "https://github.com/Coach1973/go",
+   "repo": "go",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/go",
+    "event.bymyway.com/curated/go",
+    "event.bymyway.com/go",
+    "go.bymyway.com",
+    "go.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-02",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
   },
   {
    "id": "dashu-coach-ai-lessons",
@@ -232,6 +326,54 @@
    "aliases": []
   },
   {
+   "id": "c-challenge",
+   "name": "證明給機器看——大樹教練與軍師的四夜長談",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/c-challenge/",
+   "repoUrl": "https://github.com/Coach1973/c-challenge",
+   "repo": "c-challenge",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "c-challenge.bymyway.com",
+    "c-challenge.netlify.app",
+    "coach1973.github.io/c-challenge",
+    "event.bymyway.com/c-challenge",
+    "event.bymyway.com/curated/c-challenge"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-02",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "business-bni",
+   "name": "BNI 冷卻期標準話術 SOP ｜ 邀約 · 回訪 · 假設前提 互動教材",
+   "desc": "離會未滿半年怎麼回應 BNI 邀約？身分判斷、可直接複製的 LINE 範本、協會過渡方案，加上邀約技巧、來賓回訪、假設前提三套互動教材。內容來源：大樹教練培訓內容。",
+   "url": "https://event.bymyway.com/curated/business-bni/",
+   "repoUrl": "https://github.com/Coach1973/business-bni",
+   "repo": "business-bni",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "business-bni.bymyway.com",
+    "business-bni.netlify.app",
+    "coach1973.github.io/business-bni",
+    "event.bymyway.com/business-bni",
+    "event.bymyway.com/curated/business-bni"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-02",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "bni-yin-jian-ji-suan-ji",
    "name": "BNI 引薦計算機",
    "desc": "",
@@ -252,6 +394,125 @@
    "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "bni-gusest",
+   "name": "你的假設對了嗎？｜BNI 來賓接待培訓工作坊 · 互動教材",
+   "desc": "45 分鐘來賓接待工作坊互動教材：假設前提決定行為，行為決定結果。三個單元、三個練習、課後自我檢核。",
+   "url": "https://event.bymyway.com/curated/bni-gusest/",
+   "repoUrl": "https://github.com/Coach1973/bni-gusest",
+   "repo": "bni-gusest",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "bni-gusest.bymyway.com",
+    "bni-gusest.netlify.app",
+    "coach1973.github.io/bni-gusest",
+    "event.bymyway.com/bni-gusest",
+    "event.bymyway.com/curated/bni-gusest"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-02",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "bigtree-web-guide",
+   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "url": "https://coach1973.github.io/bigtree-web-guide/",
+   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
+   "repo": "bigtree-web-guide",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "bigtree-web-guide.bymyway.com",
+    "bigtree-web-guide.netlify.app",
+    "coach1973.github.io/bigtree-web-guide",
+    "event.bymyway.com/bigtree-web-guide",
+    "event.bymyway.com/curated/bigtree-web-guide"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-02",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "bigtree",
+   "name": "大樹教練 7/1 創業 x 政府 x AI 主題講座 EDM",
+   "desc": "大樹教練 7/1 創業 x 政府 x AI 主題講座 EDM",
+   "url": "https://coach1973.github.io/bigtree/",
+   "repoUrl": "https://github.com/Coach1973/bigtree",
+   "repo": "bigtree",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "bigtree.bymyway.com",
+    "bigtree.netlify.app",
+    "coach1973.github.io/bigtree",
+    "event.bymyway.com/bigtree",
+    "event.bymyway.com/curated/bigtree"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-02",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "all-works",
+   "name": "完整作品一覽（教練自用清單，noindex）",
+   "desc": "完整作品一覽（教練自用清單，noindex）",
+   "url": "https://coach1973.github.io/all-works/",
+   "repoUrl": "https://github.com/Coach1973/all-works",
+   "repo": "all-works",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "all-works.bymyway.com",
+    "all-works.netlify.app",
+    "coach1973.github.io/all-works",
+    "event.bymyway.com/all-works",
+    "event.bymyway.com/curated/all-works"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-02",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "8ccafe",
+   "name": "蕭蓓霖 Michelle｜8C咖啡創辦人・咖啡證照協會創會理事長",
+   "desc": "蕭蓓霖（Michelle），8C咖啡創辦人、惠饌國際企業有限公司董事長、台灣國際咖啡證照協會與臺中市國際咖啡證照協會創會理事長。一杯回不去的咖啡，傳遞希望的溫度。",
+   "url": "https://event.bymyway.com/curated/8ccafe/",
+   "repoUrl": "https://github.com/Coach1973/8ccafe",
+   "repo": "8ccafe",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "8ccafe.bymyway.com",
+    "8ccafe.netlify.app",
+    "coach1973.github.io/8ccafe",
+    "event.bymyway.com/8ccafe",
+    "event.bymyway.com/curated/8ccafe"
+   ],
+   "cat": "策展・食",
+   "updated": "2026-12-02",
+   "inRegistry": true,
+   "delisted": true,
+   "unlistedAt": "2026-11-14 19:46",
    "aliases": []
   },
   {
@@ -443,29 +704,6 @@
    ]
   },
   {
-   "id": "lin-jiayu",
-   "name": "林家羽｜中華新媒體影音發展協會秘書長",
-   "desc": "林家羽：中華新媒體影音發展協會秘書長、時尚爵士數位影音有限公司執行長、南山人壽業務襄理、MDRT 百萬圓桌會員、亞伯安磁力健康按摩鞋營銷總監。",
-   "url": "https://event.bymyway.com/curated/lin-jiayu/",
-   "repoUrl": "https://github.com/Coach1973/lin-jiayu",
-   "repo": "lin-jiayu",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/lin-jiayu",
-    "event.bymyway.com/curated/lin-jiayu",
-    "event.bymyway.com/lin-jiayu",
-    "lin-jiayu.bymyway.com",
-    "lin-jiayu.netlify.app"
-   ],
-   "cat": "策展・衣",
-   "updated": "2026-12-01",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "jarvis-orb",
    "name": "賈維斯星球",
    "desc": "大樹教練的 AI 分身、工作系統與人脈，串成一顆可轉動、可點選的 3D 星球。",
@@ -480,31 +718,6 @@
     "event.bymyway.com/jarvis-orb",
     "jarvis-orb.bymyway.com",
     "jarvis-orb.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-01",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
-   "id": "go",
-   "name": "大樹入口",
-   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
-   "url": "https://event.bymyway.com/curated/go/",
-   "repoUrl": "https://github.com/Coach1973/go",
-   "repo": "go",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/go",
-    "event.bymyway.com/curated/go",
-    "event.bymyway.com/go",
-    "go.bymyway.com",
-    "go.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-01",
@@ -586,31 +799,6 @@
    "aliases": []
   },
   {
-   "id": "bigtree-web-guide",
-   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "url": "https://coach1973.github.io/bigtree-web-guide/",
-   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
-   "repo": "bigtree-web-guide",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "bigtree-web-guide.bymyway.com",
-    "bigtree-web-guide.netlify.app",
-    "coach1973.github.io/bigtree-web-guide",
-    "event.bymyway.com/bigtree-web-guide",
-    "event.bymyway.com/curated/bigtree-web-guide"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-01",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "association-site-playbook",
    "name": "協會官網｜開工指令與製作經驗",
    "desc": "協會官網｜開工指令與製作經驗",
@@ -625,29 +813,6 @@
     "coach1973.github.io/association-site-playbook",
     "event.bymyway.com/association-site-playbook",
     "event.bymyway.com/curated/association-site-playbook"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-01",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "all-works",
-   "name": "完整作品一覽（教練自用清單，noindex）",
-   "desc": "完整作品一覽（教練自用清單，noindex）",
-   "url": "https://coach1973.github.io/all-works/",
-   "repoUrl": "https://github.com/Coach1973/all-works",
-   "repo": "all-works",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "all-works.bymyway.com",
-    "all-works.netlify.app",
-    "coach1973.github.io/all-works",
-    "event.bymyway.com/all-works",
-    "event.bymyway.com/curated/all-works"
    ],
    "cat": "GitHub 網頁",
    "updated": "2026-12-01",
@@ -1480,31 +1645,6 @@
    "aliases": []
   },
   {
-   "id": "bigtree",
-   "name": "大樹教練 7/1 創業 x 政府 x AI 主題講座 EDM",
-   "desc": "大樹教練 7/1 創業 x 政府 x AI 主題講座 EDM",
-   "url": "https://coach1973.github.io/bigtree/",
-   "repoUrl": "https://github.com/Coach1973/bigtree",
-   "repo": "bigtree",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "bigtree.bymyway.com",
-    "bigtree.netlify.app",
-    "coach1973.github.io/bigtree",
-    "event.bymyway.com/bigtree",
-    "event.bymyway.com/curated/bigtree"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-29",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "alumni-chapter-campaign",
    "name": "校友會分會經營手冊｜成功大學 × 藝術類大學校友會運作模式 × 佩佩老師競選台南分會理事長",
    "desc": "",
@@ -1619,29 +1759,6 @@
    "cat": "GitHub 網頁",
    "updated": "2026-11-27",
    "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "real-ai",
-   "name": "真 AI 線上分會 — 真 AI 線上團隊．商業導師席",
-   "desc": "真 AI 線上分會：二十八位顧問，一整套團隊技能。這裡沒有競爭，卻能讓您擁有無與倫比的商務競爭力。點進去，就能認識每一位顧問。",
-   "url": "https://event.bymyway.com/curated/real-ai/",
-   "repoUrl": "https://github.com/Coach1973/real-ai",
-   "repo": "real-ai",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/real-ai",
-    "event.bymyway.com/curated/real-ai",
-    "event.bymyway.com/real-ai",
-    "real-ai.bymyway.com",
-    "real-ai.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-27",
-   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -4773,31 +4890,6 @@
    "aliases": []
   },
   {
-   "id": "business-bni",
-   "name": "BNI 冷卻期標準話術 SOP ｜ 邀約 · 回訪 · 假設前提 互動教材",
-   "desc": "離會未滿半年怎麼回應 BNI 邀約？身分判斷、可直接複製的 LINE 範本、協會過渡方案，加上邀約技巧、來賓回訪、假設前提三套互動教材。內容來源：大樹教練培訓內容。",
-   "url": "https://event.bymyway.com/curated/business-bni/",
-   "repoUrl": "https://github.com/Coach1973/business-bni",
-   "repo": "business-bni",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "business-bni.bymyway.com",
-    "business-bni.netlify.app",
-    "coach1973.github.io/business-bni",
-    "event.bymyway.com/business-bni",
-    "event.bymyway.com/curated/business-bni"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-05",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "xue-dimin",
    "name": "薛德民 Seven｜金門扶輪社第29屆社長",
    "desc": "薛德民（Seven），國際扶輪3481地區金門扶輪社第29屆社長（2026–27），金門縣薛氏宗親會前理事長、珠山社區營造推手。",
@@ -5538,29 +5630,6 @@
    ]
   },
   {
-   "id": "bni-gusest",
-   "name": "你的假設對了嗎？｜BNI 來賓接待培訓工作坊 · 互動教材",
-   "desc": "45 分鐘來賓接待工作坊互動教材：假設前提決定行為，行為決定結果。三個單元、三個練習、課後自我檢核。",
-   "url": "https://event.bymyway.com/curated/bni-gusest/",
-   "repoUrl": "https://github.com/Coach1973/bni-gusest",
-   "repo": "bni-gusest",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "bni-gusest.bymyway.com",
-    "bni-gusest.netlify.app",
-    "coach1973.github.io/bni-gusest",
-    "event.bymyway.com/bni-gusest",
-    "event.bymyway.com/curated/bni-gusest"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-10-25",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "yang-zai-zhen",
    "name": "幸福導師 Esther 楊在珍｜陪伴退休教師知識創業，完成自己的線上課程",
    "desc": "楊在珍（Esther），專注教育現場 34 年的特教學校退休教師、信望愛全方位幸福學苑創辦人。退休後人生使命：2028 年陪伴 1000 名退休教師知識創業，完成自己的線上課程。",
@@ -6260,29 +6329,6 @@
    "aliases": []
   },
   {
-   "id": "8ccafe",
-   "name": "蕭蓓霖 Michelle｜8C咖啡創辦人・咖啡證照協會創會理事長",
-   "desc": "蕭蓓霖（Michelle），8C咖啡創辦人、惠饌國際企業有限公司董事長、台灣國際咖啡證照協會與臺中市國際咖啡證照協會創會理事長。一杯回不去的咖啡，傳遞希望的溫度。",
-   "url": "https://event.bymyway.com/curated/8ccafe/",
-   "repoUrl": "https://github.com/Coach1973/8ccafe",
-   "repo": "8ccafe",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "8ccafe.bymyway.com",
-    "8ccafe.netlify.app",
-    "coach1973.github.io/8ccafe",
-    "event.bymyway.com/8ccafe",
-    "event.bymyway.com/curated/8ccafe"
-   ],
-   "cat": "策展・食",
-   "updated": "2026-10-24",
-   "inRegistry": true,
-   "delisted": true,
-   "unlistedAt": "2026-11-14 19:46",
-   "aliases": []
-  },
-  {
    "id": "bni-trust",
    "name": "BNI 系統實戰與心態修練教材｜信任資產活教材",
    "desc": "從商業本質、情緒智慧到 76 國世界級規則：打造不可摧毀的信任資產與事業槓桿。",
@@ -6560,29 +6606,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "c-challenge",
-   "name": "證明給機器看——大樹教練與軍師的四夜長談",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/c-challenge/",
-   "repoUrl": "https://github.com/Coach1973/c-challenge",
-   "repo": "c-challenge",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "c-challenge.bymyway.com",
-    "c-challenge.netlify.app",
-    "coach1973.github.io/c-challenge",
-    "event.bymyway.com/c-challenge",
-    "event.bymyway.com/curated/c-challenge"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-10-09",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "bni-workshop",
@@ -8652,5 +8675,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-02T08:45:20Z"
+ "generated": "2026-12-02T16:41:55Z"
 }
