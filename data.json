@@ -2,6 +2,31 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "shangzhan-1216",
+   "name": "商戰｜商業模式與資本運作｜2026/12/16 線上課程｜顧瀚鈞 Jacky × 大樹教練",
+   "desc": "2026/12/16（三）線上 3 小時。商業模式架構師顧瀚鈞 Jacky 用資本的視角，拆解公司的 4 種類型、4 種賣法與健檢 6 個維度；大樹教練與談「人是最偉大的資源」。",
+   "url": "https://event.bymyway.com/curated/shangzhan-1216/",
+   "repoUrl": "https://github.com/Coach1973/shangzhan-1216",
+   "repo": "shangzhan-1216",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/shangzhan-1216",
+    "event.bymyway.com/curated/shangzhan-1216",
+    "event.bymyway.com/shangzhan-1216",
+    "shangzhan-1216.bymyway.com",
+    "shangzhan-1216.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-03",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "liao-ziling",
    "name": "廖紫鈴｜華笙廣告工程副理・美樂家會籍顧問",
    "desc": "廖紫鈴，華笙廣告工程企業社副理，美樂家會籍顧問。廣告、看板、招牌、立體字、燈箱、LED、霓虹、亮化工程，設計到安裝一條龍；生活裡分享美樂家全方位富足。",
@@ -8675,5 +8700,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-02T16:41:55Z"
+ "generated": "2026-12-02T22:09:08Z"
 }
