@@ -25,6 +25,29 @@
    "aliases": []
   },
   {
+   "id": "tut10-edm",
+   "name": "請支持第十屆理監事參選團隊｜臺南市台南應用科技大學校友會",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/tut10-edm/",
+   "repoUrl": "https://github.com/Coach1973/tut10-edm",
+   "repo": "tut10-edm",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tut10-edm",
+    "event.bymyway.com/curated/tut10-edm",
+    "event.bymyway.com/tut10-edm",
+    "tut10-edm.bymyway.com",
+    "tut10-edm.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-04",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "you-junzhe",
    "name": "尤濬哲｜夜市小霸王 — 生生有 Token",
    "desc": "尤濬哲，夜市小霸王科技教學品牌創辦人、小霸王有限公司負責人。2018 年離開大學講台，做出專為台灣教育場域設計的生生有 Token AI 額度管理平台。",
@@ -285,6 +308,29 @@
    ]
   },
   {
+   "id": "dashu-coach-ai-lessons",
+   "name": "dashu-coach-ai-lessons",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repo": "dashu-coach-ai-lessons",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-coach-ai-lessons",
+    "dashu-coach-ai-lessons.bymyway.com",
+    "dashu-coach-ai-lessons.netlify.app",
+    "event.bymyway.com/curated/dashu-coach-ai-lessons",
+    "event.bymyway.com/dashu-coach-ai-lessons"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-03",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "coach888",
    "name": "大樹AI作品總覽（個人專用）",
    "desc": "",
@@ -535,29 +581,6 @@
    "cat": "策展・衣",
    "updated": "2026-12-02",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "dashu-coach-ai-lessons",
-   "name": "dashu-coach-ai-lessons",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repo": "dashu-coach-ai-lessons",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-coach-ai-lessons",
-    "dashu-coach-ai-lessons.bymyway.com",
-    "dashu-coach-ai-lessons.netlify.app",
-    "event.bymyway.com/curated/dashu-coach-ai-lessons",
-    "event.bymyway.com/dashu-coach-ai-lessons"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-02",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -8838,5 +8861,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-03T18:18:20Z"
+ "generated": "2026-12-03T18:59:49Z"
 }
