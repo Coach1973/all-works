@@ -333,6 +333,29 @@
    "aliases": []
   },
   {
+   "id": "aiagentbox-why-muse",
+   "name": "為什麼是盒子 · 盒裝特助｜人工智慧該像水電一樣，裝在自己家裡就好",
+   "desc": "為什麼是盒子：資料留在自己的機器上、斷網照用、驗證過的升級包、電費一年約九十七元。四種選擇比較、20 個不一樣、常見質疑一次講清楚。",
+   "url": "https://event.bymyway.com/curated/aiagentbox-why-muse/",
+   "repoUrl": "https://github.com/Coach1973/aiagentbox-why-muse",
+   "repo": "aiagentbox-why-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "aiagentbox-why-muse.bymyway.com",
+    "aiagentbox-why-muse.netlify.app",
+    "coach1973.github.io/aiagentbox-why-muse",
+    "event.bymyway.com/aiagentbox-why-muse",
+    "event.bymyway.com/curated/aiagentbox-why-muse"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-03",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "aiagentbox-muse",
    "name": "盒裝特助 · 地端人工智慧・私有開源｜一人公司不用請人，也能把事一件一件做好",
    "desc": "盒裝特助是一台放在店裡或家裡的盒子，內建七個工具：知天命、運籌帷幄、記帳、電子名片、一頁門面、互動式廣告、代理式 CRM。資料只在自己手裡，不上別人雲端。免費註冊先試三十天。",
@@ -8792,5 +8815,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-03T08:55:42Z"
+ "generated": "2026-12-03T09:32:01Z"
 }
