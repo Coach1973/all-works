@@ -48,6 +48,101 @@
    "aliases": []
   },
   {
+   "id": "tut-alumni",
+   "name": "台南應用科技大學校友會 召集令",
+   "desc": "",
+   "url": "https://event.bymyway.com/tut/",
+   "repoUrl": "https://github.com/Coach1973/tut-alumni",
+   "repo": "tut-alumni",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tut-alumni",
+    "event.bymyway.com/curated/tut-alumni",
+    "event.bymyway.com/tut",
+    "event.bymyway.com/tut-alumni",
+    "tut-alumni.bymyway.com",
+    "tut-alumni.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-03",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "tina-hsu",
+   "name": "許鳳翎 Tina｜剪刀手造型美學會館 共同創辦人・執行長",
+   "desc": "許鳳翎 Tina，台中「剪刀手造型美學會館」共同創辦人兼執行長。1994 年與 BOSS 葉宗賢在豐原創業，深耕美業三十餘年，國際扶輪 3460 地區 2014-15 年度社長，長年帶領團隊公益義剪。",
+   "url": "https://event.bymyway.com/curated/tina-hsu/",
+   "repoUrl": "https://github.com/Coach1973/tina-hsu",
+   "repo": "tina-hsu",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tina-hsu",
+    "event.bymyway.com/curated/tina-hsu",
+    "event.bymyway.com/tina-hsu",
+    "tina-hsu.bymyway.com",
+    "tina-hsu.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-03",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "共創辦人"
+   ]
+  },
+  {
+   "id": "tangkou-noodle-muse",
+   "name": "堂口麵館（草屯）｜客家麵食・自製水晶餃與秘製辣椒醬",
+   "desc": "草屯炎峰街的客家麵館：豬頭肉現煮、湯頭用頭骨與豬大骨久熬，每碗淋上當天現炒的客家油蔥酥；水晶餃皮自己擀、辣椒醬自己炒。線上點餐、算取餐時間、打電話訂餐都在這裡。",
+   "url": "https://event.bymyway.com/curated/tangkou-noodle-muse/",
+   "repoUrl": "https://github.com/Coach1973/tangkou-noodle-muse",
+   "repo": "tangkou-noodle-muse",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tangkou-noodle-muse",
+    "event.bymyway.com/curated/tangkou-noodle-muse",
+    "event.bymyway.com/tangkou-noodle-muse",
+    "tangkou-noodle-muse.bymyway.com",
+    "tangkou-noodle-muse.netlify.app"
+   ],
+   "cat": "策展・食",
+   "updated": "2026-12-03",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "tainan-shangquan",
+   "name": "大臺南商圈整合計劃 · 大台南策展中心",
+   "desc": "",
+   "url": "https://event.bymyway.com/tainan-shangquan/",
+   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
+   "repo": "tainan-shangquan",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tainan-shangquan",
+    "event.bymyway.com/curated/tainan-shangquan",
+    "event.bymyway.com/tainan-shangquan",
+    "tainan-shangquan.bymyway.com",
+    "tainan-shangquan.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-03",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "shangzhan-1216",
    "name": "商戰｜商業模式與資本運作｜2026/12/16 線上課程｜顧瀚鈞 Jacky × 大樹教練",
    "desc": "2026/12/16（三）線上 3 小時。商業模式架構師顧瀚鈞 Jacky 用資本的視角，拆解公司的 4 種類型、4 種賣法與健檢 6 個維度；大樹教練與談「人是最偉大的資源」。",
@@ -142,6 +237,31 @@
    "aliases": []
   },
   {
+   "id": "go",
+   "name": "大樹入口",
+   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
+   "url": "https://event.bymyway.com/curated/go/",
+   "repoUrl": "https://github.com/Coach1973/go",
+   "repo": "go",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/go",
+    "event.bymyway.com/curated/go",
+    "event.bymyway.com/go",
+    "go.bymyway.com",
+    "go.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-03",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "coach888",
    "name": "大樹AI作品總覽（個人專用）",
    "desc": "",
@@ -156,6 +276,54 @@
     "coach888.netlify.app",
     "event.bymyway.com/coach888",
     "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-03",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "bigtree-web-guide",
+   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "url": "https://coach1973.github.io/bigtree-web-guide/",
+   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
+   "repo": "bigtree-web-guide",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "bigtree-web-guide.bymyway.com",
+    "bigtree-web-guide.netlify.app",
+    "coach1973.github.io/bigtree-web-guide",
+    "event.bymyway.com/bigtree-web-guide",
+    "event.bymyway.com/curated/bigtree-web-guide"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-03",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "all-works",
+   "name": "完整作品一覽（教練自用清單，noindex）",
+   "desc": "完整作品一覽（教練自用清單，noindex）",
+   "url": "https://coach1973.github.io/all-works/",
+   "repoUrl": "https://github.com/Coach1973/all-works",
+   "repo": "all-works",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "all-works.bymyway.com",
+    "all-works.netlify.app",
+    "coach1973.github.io/all-works",
+    "event.bymyway.com/all-works",
+    "event.bymyway.com/curated/all-works"
    ],
    "cat": "GitHub 網頁",
    "updated": "2026-12-03",
@@ -183,29 +351,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-02",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "tainan-shangquan",
-   "name": "大臺南商圈整合計劃 · 大台南策展中心",
-   "desc": "",
-   "url": "https://event.bymyway.com/tainan-shangquan/",
-   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
-   "repo": "tainan-shangquan",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tainan-shangquan",
-    "event.bymyway.com/curated/tainan-shangquan",
-    "event.bymyway.com/tainan-shangquan",
-    "tainan-shangquan.bymyway.com",
-    "tainan-shangquan.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-02",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -324,31 +469,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "go",
-   "name": "大樹入口",
-   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
-   "url": "https://event.bymyway.com/curated/go/",
-   "repoUrl": "https://github.com/Coach1973/go",
-   "repo": "go",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/go",
-    "event.bymyway.com/curated/go",
-    "event.bymyway.com/go",
-    "go.bymyway.com",
-    "go.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-02",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "dashu-coach-ai-lessons",
@@ -491,31 +611,6 @@
    "aliases": []
   },
   {
-   "id": "bigtree-web-guide",
-   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "url": "https://coach1973.github.io/bigtree-web-guide/",
-   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
-   "repo": "bigtree-web-guide",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "bigtree-web-guide.bymyway.com",
-    "bigtree-web-guide.netlify.app",
-    "coach1973.github.io/bigtree-web-guide",
-    "event.bymyway.com/bigtree-web-guide",
-    "event.bymyway.com/curated/bigtree-web-guide"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-02",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "bigtree",
    "name": "大樹教練 7/1 創業 x 政府 x AI 主題講座 EDM",
    "desc": "大樹教練 7/1 創業 x 政府 x AI 主題講座 EDM",
@@ -539,29 +634,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "all-works",
-   "name": "完整作品一覽（教練自用清單，noindex）",
-   "desc": "完整作品一覽（教練自用清單，noindex）",
-   "url": "https://coach1973.github.io/all-works/",
-   "repoUrl": "https://github.com/Coach1973/all-works",
-   "repo": "all-works",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "all-works.bymyway.com",
-    "all-works.netlify.app",
-    "coach1973.github.io/all-works",
-    "event.bymyway.com/all-works",
-    "event.bymyway.com/curated/all-works"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-02",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "8ccafe",
@@ -1576,30 +1648,6 @@
    "aliases": []
   },
   {
-   "id": "tut-alumni",
-   "name": "台南應用科技大學校友會 召集令",
-   "desc": "",
-   "url": "https://event.bymyway.com/tut/",
-   "repoUrl": "https://github.com/Coach1973/tut-alumni",
-   "repo": "tut-alumni",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tut-alumni",
-    "event.bymyway.com/curated/tut-alumni",
-    "event.bymyway.com/tut",
-    "event.bymyway.com/tut-alumni",
-    "tut-alumni.bymyway.com",
-    "tut-alumni.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-29",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "run5k",
    "name": "把五公里變成公益夜市｜2027 順發 × 港都公益路跑・五公里公益商業市集",
    "desc": "2027 RUN FOR FUTURE 第五屆順發 × 港都公益路跑，4 月 18 日在高雄港灣文化廊帶（駁二 × 高流）開跑。五公里公益商業市集暨企業資源共享平台：品牌曝光、產品進駐、找廠商、找人才，讓品牌被看見，讓資源找到彼此。",
@@ -2443,31 +2491,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "tina-hsu",
-   "name": "許鳳翎 Tina｜剪刀手造型美學會館 共同創辦人・執行長",
-   "desc": "許鳳翎 Tina，台中「剪刀手造型美學會館」共同創辦人兼執行長。1994 年與 BOSS 葉宗賢在豐原創業，深耕美業三十餘年，國際扶輪 3460 地區 2014-15 年度社長，長年帶領團隊公益義剪。",
-   "url": "https://event.bymyway.com/curated/tina-hsu/",
-   "repoUrl": "https://github.com/Coach1973/tina-hsu",
-   "repo": "tina-hsu",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tina-hsu",
-    "event.bymyway.com/curated/tina-hsu",
-    "event.bymyway.com/tina-hsu",
-    "tina-hsu.bymyway.com",
-    "tina-hsu.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-22",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "共創辦人"
-   ]
   },
   {
    "id": "superpower-game",
@@ -8746,5 +8769,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-03T01:07:45Z"
+ "generated": "2026-12-03T08:52:54Z"
 }
