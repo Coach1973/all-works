@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "tutteam10",
+   "name": "承前啟後・匯聚南應力｜臺南市台南應用科技大學校友會 第十屆理監事參選團隊",
+   "desc": "臺南市台南應用科技大學校友會第十屆理監事參選團隊：35 位校友候選人，四個承諾——讓校友被看見、串接商務資源、把 AI 帶進生活、讓母校培育更多人才。",
+   "url": "https://event.bymyway.com/curated/tutteam10/",
+   "repoUrl": "https://github.com/Coach1973/tutteam10",
+   "repo": "tutteam10",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tutteam10",
+    "event.bymyway.com/curated/tutteam10",
+    "event.bymyway.com/tutteam10",
+    "tutteam10.bymyway.com",
+    "tutteam10.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-04",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "you-junzhe",
    "name": "尤濬哲｜夜市小霸王 — 生生有 Token",
    "desc": "尤濬哲，夜市小霸王科技教學品牌創辦人、小霸王有限公司負責人。2018 年離開大學講台，做出專為台灣教育場域設計的生生有 Token AI 額度管理平台。",
@@ -8815,5 +8838,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-03T09:32:01Z"
+ "generated": "2026-12-03T18:18:20Z"
 }
