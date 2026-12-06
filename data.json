@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zhang-hanyuan-muse",
+   "name": "張瀚元｜艾琳諾實業前董事長・大臺南生命線協會第23屆理事長",
+   "desc": "張瀚元，台南新營企業家。曾任艾琳諾實業有限公司董事長、大臺南生命線協會第23屆理事長、南瀛IMC第17屆社長。",
+   "url": "https://event.bymyway.com/curated/zhang-hanyuan-muse/",
+   "repoUrl": "https://github.com/Coach1973/zhang-hanyuan-muse",
+   "repo": "zhang-hanyuan-muse",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhang-hanyuan-muse",
+    "event.bymyway.com/curated/zhang-hanyuan-muse",
+    "event.bymyway.com/zhang-hanyuan-muse",
+    "zhang-hanyuan-muse.bymyway.com",
+    "zhang-hanyuan-muse.netlify.app"
+   ],
+   "cat": "策展・育",
+   "updated": "2026-12-06",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "yijing-ai-backup",
    "name": "yijing-ai-backup",
    "desc": "",
@@ -118,6 +141,29 @@
    "aliases": []
   },
   {
+   "id": "tainan-shangquan",
+   "name": "大臺南商圈整合計劃 · 大台南策展中心",
+   "desc": "",
+   "url": "https://event.bymyway.com/tainan-shangquan/",
+   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
+   "repo": "tainan-shangquan",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tainan-shangquan",
+    "event.bymyway.com/curated/tainan-shangquan",
+    "event.bymyway.com/tainan-shangquan",
+    "tainan-shangquan.bymyway.com",
+    "tainan-shangquan.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-06",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "rpl-diy",
    "name": "傘繩 DIY-4｜三款鑰匙圈・半天手作教室 | 光線尺顧問有限公司",
    "desc": "半天（約 3～3.5 小時）專業教室實作，親手完成並帶回 3 款質感傘繩鑰匙圈吊飾。個人標準 NT$1,280／人，三人同行 NT$3,000。",
@@ -210,6 +256,56 @@
    "aliases": []
   },
   {
+   "id": "jarvis-orb",
+   "name": "賈維斯星球",
+   "desc": "大樹教練的 AI 分身、工作系統與人脈，串成一顆可轉動、可點選的 3D 星球。",
+   "url": "https://event.bymyway.com/curated/jarvis-orb/",
+   "repoUrl": "https://github.com/Coach1973/jarvis-orb",
+   "repo": "jarvis-orb",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/jarvis-orb",
+    "event.bymyway.com/curated/jarvis-orb",
+    "event.bymyway.com/jarvis-orb",
+    "jarvis-orb.bymyway.com",
+    "jarvis-orb.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-06",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "go",
+   "name": "大樹入口",
+   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
+   "url": "https://event.bymyway.com/curated/go/",
+   "repoUrl": "https://github.com/Coach1973/go",
+   "repo": "go",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/go",
+    "event.bymyway.com/curated/go",
+    "event.bymyway.com/go",
+    "go.bymyway.com",
+    "go.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-06",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "dashu-coach-ai-lessons",
    "name": "dashu-coach-ai-lessons",
    "desc": "",
@@ -247,6 +343,29 @@
     "coach888.netlify.app",
     "event.bymyway.com/coach888",
     "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-06",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "all-works",
+   "name": "完整作品一覽（教練自用清單，noindex）",
+   "desc": "完整作品一覽（教練自用清單，noindex）",
+   "url": "https://coach1973.github.io/all-works/",
+   "repoUrl": "https://github.com/Coach1973/all-works",
+   "repo": "all-works",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "all-works.bymyway.com",
+    "all-works.netlify.app",
+    "coach1973.github.io/all-works",
+    "event.bymyway.com/all-works",
+    "event.bymyway.com/curated/all-works"
    ],
    "cat": "GitHub 網頁",
    "updated": "2026-12-06",
@@ -328,31 +447,6 @@
    "aliases": []
   },
   {
-   "id": "go",
-   "name": "大樹入口",
-   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
-   "url": "https://event.bymyway.com/curated/go/",
-   "repoUrl": "https://github.com/Coach1973/go",
-   "repo": "go",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/go",
-    "event.bymyway.com/curated/go",
-    "event.bymyway.com/go",
-    "go.bymyway.com",
-    "go.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-04",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "chen-long-ai-1204",
    "name": "姓名學 × 零基礎 AI 講座｜2026/12/04（五）台北・立馬吃一鍋 仁愛店",
    "desc": "名字裡的玄機 × 手機裡的魔法——陳龍 × 大樹教練首次合辦。2026/12/04（五）15:30 台北立馬吃一鍋仁愛店，現場做出一首歌、一張 AI 圖、一個上線的網站。",
@@ -401,29 +495,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "all-works",
-   "name": "完整作品一覽（教練自用清單，noindex）",
-   "desc": "完整作品一覽（教練自用清單，noindex）",
-   "url": "https://coach1973.github.io/all-works/",
-   "repoUrl": "https://github.com/Coach1973/all-works",
-   "repo": "all-works",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "all-works.bymyway.com",
-    "all-works.netlify.app",
-    "coach1973.github.io/all-works",
-    "event.bymyway.com/all-works",
-    "event.bymyway.com/curated/all-works"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-04",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "you-junzhe",
@@ -515,29 +586,6 @@
    "cat": "策展・食",
    "updated": "2026-12-03",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "tainan-shangquan",
-   "name": "大臺南商圈整合計劃 · 大台南策展中心",
-   "desc": "",
-   "url": "https://event.bymyway.com/tainan-shangquan/",
-   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
-   "repo": "tainan-shangquan",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tainan-shangquan",
-    "event.bymyway.com/curated/tainan-shangquan",
-    "event.bymyway.com/tainan-shangquan",
-    "tainan-shangquan.bymyway.com",
-    "tainan-shangquan.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-03",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -1117,31 +1165,6 @@
     "event.bymyway.com/reverse-skill",
     "reverse-skill.bymyway.com",
     "reverse-skill.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-01",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
-   "id": "jarvis-orb",
-   "name": "賈維斯星球",
-   "desc": "大樹教練的 AI 分身、工作系統與人脈，串成一顆可轉動、可點選的 3D 星球。",
-   "url": "https://event.bymyway.com/curated/jarvis-orb/",
-   "repoUrl": "https://github.com/Coach1973/jarvis-orb",
-   "repo": "jarvis-orb",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/jarvis-orb",
-    "event.bymyway.com/curated/jarvis-orb",
-    "event.bymyway.com/jarvis-orb",
-    "jarvis-orb.bymyway.com",
-    "jarvis-orb.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-01",
@@ -8910,5 +8933,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-06T11:01:58Z"
+ "generated": "2026-12-06T11:46:29Z"
 }
