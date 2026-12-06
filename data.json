@@ -18,7 +18,238 @@
     "yijing-ai-backup.netlify.app"
    ],
    "cat": "程式／內部倉庫",
-   "updated": "2026-12-04",
+   "updated": "2026-12-06",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "tutteam10",
+   "name": "承前啟後・匯聚南應力｜臺南市台南應用科技大學校友會 第十屆理監事參選團隊",
+   "desc": "臺南市台南應用科技大學校友會第十屆理監事參選團隊：35 位校友候選人，四個承諾——讓校友被看見、串接商務資源、把 AI 帶進生活、讓母校培育更多人才。",
+   "url": "https://event.bymyway.com/curated/tutteam10/",
+   "repoUrl": "https://github.com/Coach1973/tutteam10",
+   "repo": "tutteam10",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tutteam10",
+    "event.bymyway.com/curated/tutteam10",
+    "event.bymyway.com/tutteam10",
+    "tutteam10.bymyway.com",
+    "tutteam10.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-06",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "tut10-edm",
+   "name": "請支持第十屆理監事參選團隊｜臺南市台南應用科技大學校友會",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/tut10-edm/",
+   "repoUrl": "https://github.com/Coach1973/tut10-edm",
+   "repo": "tut10-edm",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tut10-edm",
+    "event.bymyway.com/curated/tut10-edm",
+    "event.bymyway.com/tut10-edm",
+    "tut10-edm.bymyway.com",
+    "tut10-edm.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-06",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "tut-alumni-1213",
+   "name": "2026會員大會暨聖誕餐會｜藍白冬日・璀璨相聚｜臺南市台南應用科技大學校友會",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/tut-alumni-1213/",
+   "repoUrl": "https://github.com/Coach1973/tut-alumni-1213",
+   "repo": "tut-alumni-1213",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tut-alumni-1213",
+    "event.bymyway.com/curated/tut-alumni-1213",
+    "event.bymyway.com/tut-alumni-1213",
+    "tut-alumni-1213.bymyway.com",
+    "tut-alumni-1213.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-06",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "tut-alumni",
+   "name": "台南應用科技大學校友會 召集令",
+   "desc": "",
+   "url": "https://event.bymyway.com/tut/",
+   "repoUrl": "https://github.com/Coach1973/tut-alumni",
+   "repo": "tut-alumni",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tut-alumni",
+    "event.bymyway.com/curated/tut-alumni",
+    "event.bymyway.com/tut",
+    "event.bymyway.com/tut-alumni",
+    "tut-alumni.bymyway.com",
+    "tut-alumni.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-06",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "rpl-diy",
+   "name": "傘繩 DIY-4｜三款鑰匙圈・半天手作教室 | 光線尺顧問有限公司",
+   "desc": "半天（約 3～3.5 小時）專業教室實作，親手完成並帶回 3 款質感傘繩鑰匙圈吊飾。個人標準 NT$1,280／人，三人同行 NT$3,000。",
+   "url": "https://event.bymyway.com/curated/rpl-diy/",
+   "repoUrl": "https://github.com/Coach1973/rpl-diy",
+   "repo": "rpl-diy",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/rpl-diy",
+    "event.bymyway.com/curated/rpl-diy",
+    "event.bymyway.com/rpl-diy",
+    "rpl-diy.bymyway.com",
+    "rpl-diy.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-06",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "peipei-ai-backup",
+   "name": "peipei-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
+   "repo": "peipei-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-ai-backup",
+    "event.bymyway.com/curated/peipei-ai-backup",
+    "event.bymyway.com/peipei-ai-backup",
+    "peipei-ai-backup.bymyway.com",
+    "peipei-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-06",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "mac-openclaw-workflows",
+   "name": "mac-openclaw-workflows",
+   "desc": "",
+   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repo": "mac-openclaw-workflows",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/mac-openclaw-workflows",
+    "event.bymyway.com/curated/mac-openclaw-workflows",
+    "event.bymyway.com/mac-openclaw-workflows",
+    "mac-openclaw-workflows.bymyway.com",
+    "mac-openclaw-workflows.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-06",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "jarvis-planet",
+   "name": "賈維斯星球升級版",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/jarvis-planet/",
+   "repoUrl": "https://github.com/Coach1973/jarvis-planet",
+   "repo": "jarvis-planet",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/jarvis-planet",
+    "event.bymyway.com/curated/jarvis-planet",
+    "event.bymyway.com/jarvis-planet",
+    "jarvis-planet.bymyway.com",
+    "jarvis-planet.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-06",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "dashu-coach-ai-lessons",
+   "name": "dashu-coach-ai-lessons",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repo": "dashu-coach-ai-lessons",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-coach-ai-lessons",
+    "dashu-coach-ai-lessons.bymyway.com",
+    "dashu-coach-ai-lessons.netlify.app",
+    "event.bymyway.com/curated/dashu-coach-ai-lessons",
+    "event.bymyway.com/dashu-coach-ai-lessons"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-06",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "coach888",
+   "name": "大樹AI作品總覽（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/coach888/",
+   "repoUrl": "https://github.com/Coach1973/coach888",
+   "repo": "coach888",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coach888",
+    "coach888.bymyway.com",
+    "coach888.netlify.app",
+    "event.bymyway.com/coach888",
+    "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-06",
    "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
@@ -43,99 +274,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-04",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "tutteam10",
-   "name": "承前啟後・匯聚南應力｜臺南市台南應用科技大學校友會 第十屆理監事參選團隊",
-   "desc": "臺南市台南應用科技大學校友會第十屆理監事參選團隊：35 位校友候選人，四個承諾——讓校友被看見、串接商務資源、把 AI 帶進生活、讓母校培育更多人才。",
-   "url": "https://event.bymyway.com/curated/tutteam10/",
-   "repoUrl": "https://github.com/Coach1973/tutteam10",
-   "repo": "tutteam10",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tutteam10",
-    "event.bymyway.com/curated/tutteam10",
-    "event.bymyway.com/tutteam10",
-    "tutteam10.bymyway.com",
-    "tutteam10.netlify.app"
-   ],
-   "cat": "策展・樂",
-   "updated": "2026-12-04",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "tut10-edm",
-   "name": "請支持第十屆理監事參選團隊｜臺南市台南應用科技大學校友會",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/tut10-edm/",
-   "repoUrl": "https://github.com/Coach1973/tut10-edm",
-   "repo": "tut10-edm",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tut10-edm",
-    "event.bymyway.com/curated/tut10-edm",
-    "event.bymyway.com/tut10-edm",
-    "tut10-edm.bymyway.com",
-    "tut10-edm.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-04",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "tut-alumni",
-   "name": "台南應用科技大學校友會 召集令",
-   "desc": "",
-   "url": "https://event.bymyway.com/tut/",
-   "repoUrl": "https://github.com/Coach1973/tut-alumni",
-   "repo": "tut-alumni",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tut-alumni",
-    "event.bymyway.com/curated/tut-alumni",
-    "event.bymyway.com/tut",
-    "event.bymyway.com/tut-alumni",
-    "tut-alumni.bymyway.com",
-    "tut-alumni.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-04",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "peipei-ai-backup",
-   "name": "peipei-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
-   "repo": "peipei-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-ai-backup",
-    "event.bymyway.com/curated/peipei-ai-backup",
-    "event.bymyway.com/peipei-ai-backup",
-    "peipei-ai-backup.bymyway.com",
-    "peipei-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-04",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -167,29 +305,6 @@
    ]
   },
   {
-   "id": "mac-openclaw-workflows",
-   "name": "mac-openclaw-workflows",
-   "desc": "",
-   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repo": "mac-openclaw-workflows",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/mac-openclaw-workflows",
-    "event.bymyway.com/curated/mac-openclaw-workflows",
-    "event.bymyway.com/mac-openclaw-workflows",
-    "mac-openclaw-workflows.bymyway.com",
-    "mac-openclaw-workflows.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-04",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "kong-ai-backup",
    "name": "kong-ai-backup",
    "desc": "",
@@ -213,27 +328,29 @@
    "aliases": []
   },
   {
-   "id": "coach888",
-   "name": "大樹AI作品總覽（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/coach888/",
-   "repoUrl": "https://github.com/Coach1973/coach888",
-   "repo": "coach888",
-   "private": false,
+   "id": "go",
+   "name": "大樹入口",
+   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
+   "url": "https://event.bymyway.com/curated/go/",
+   "repoUrl": "https://github.com/Coach1973/go",
+   "repo": "go",
+   "private": true,
    "archived": false,
    "keys": [
-    "coach1973.github.io/coach888",
-    "coach888.bymyway.com",
-    "coach888.netlify.app",
-    "event.bymyway.com/coach888",
-    "event.bymyway.com/curated/coach888"
+    "coach1973.github.io/go",
+    "event.bymyway.com/curated/go",
+    "event.bymyway.com/go",
+    "go.bymyway.com",
+    "go.netlify.app"
    ],
-   "cat": "GitHub 網頁",
+   "cat": "教練個人創作",
    "updated": "2026-12-04",
-   "inRegistry": false,
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
-   "aliases": []
+   "aliases": [
+    "大教練"
+   ]
   },
   {
    "id": "chen-long-ai-1204",
@@ -259,6 +376,54 @@
    "aliases": [
     "大教練"
    ]
+  },
+  {
+   "id": "bigtree",
+   "name": "大樹教練 7/1 創業 x 政府 x AI 主題講座 EDM",
+   "desc": "大樹教練 7/1 創業 x 政府 x AI 主題講座 EDM",
+   "url": "https://coach1973.github.io/bigtree/",
+   "repoUrl": "https://github.com/Coach1973/bigtree",
+   "repo": "bigtree",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "bigtree.bymyway.com",
+    "bigtree.netlify.app",
+    "coach1973.github.io/bigtree",
+    "event.bymyway.com/bigtree",
+    "event.bymyway.com/curated/bigtree"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-04",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "all-works",
+   "name": "完整作品一覽（教練自用清單，noindex）",
+   "desc": "完整作品一覽（教練自用清單，noindex）",
+   "url": "https://coach1973.github.io/all-works/",
+   "repoUrl": "https://github.com/Coach1973/all-works",
+   "repo": "all-works",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "all-works.bymyway.com",
+    "all-works.netlify.app",
+    "coach1973.github.io/all-works",
+    "event.bymyway.com/all-works",
+    "event.bymyway.com/curated/all-works"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-04",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "you-junzhe",
@@ -449,54 +614,6 @@
    "aliases": []
   },
   {
-   "id": "go",
-   "name": "大樹入口",
-   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
-   "url": "https://event.bymyway.com/curated/go/",
-   "repoUrl": "https://github.com/Coach1973/go",
-   "repo": "go",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/go",
-    "event.bymyway.com/curated/go",
-    "event.bymyway.com/go",
-    "go.bymyway.com",
-    "go.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-03",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
-   "id": "dashu-coach-ai-lessons",
-   "name": "dashu-coach-ai-lessons",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repo": "dashu-coach-ai-lessons",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-coach-ai-lessons",
-    "dashu-coach-ai-lessons.bymyway.com",
-    "dashu-coach-ai-lessons.netlify.app",
-    "event.bymyway.com/curated/dashu-coach-ai-lessons",
-    "event.bymyway.com/dashu-coach-ai-lessons"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-03",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "bigtree-web-guide",
    "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
    "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
@@ -520,29 +637,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "all-works",
-   "name": "完整作品一覽（教練自用清單，noindex）",
-   "desc": "完整作品一覽（教練自用清單，noindex）",
-   "url": "https://coach1973.github.io/all-works/",
-   "repoUrl": "https://github.com/Coach1973/all-works",
-   "repo": "all-works",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "all-works.bymyway.com",
-    "all-works.netlify.app",
-    "coach1973.github.io/all-works",
-    "event.bymyway.com/all-works",
-    "event.bymyway.com/curated/all-works"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-03",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "aiagentbox-why-muse",
@@ -821,31 +915,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "bigtree",
-   "name": "大樹教練 7/1 創業 x 政府 x AI 主題講座 EDM",
-   "desc": "大樹教練 7/1 創業 x 政府 x AI 主題講座 EDM",
-   "url": "https://coach1973.github.io/bigtree/",
-   "repoUrl": "https://github.com/Coach1973/bigtree",
-   "repo": "bigtree",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "bigtree.bymyway.com",
-    "bigtree.netlify.app",
-    "coach1973.github.io/bigtree",
-    "event.bymyway.com/bigtree",
-    "event.bymyway.com/curated/bigtree"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-02",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "8ccafe",
@@ -1473,29 +1542,6 @@
     "event.bymyway.com/wang-yiwen-muse",
     "wang-yiwen-muse.bymyway.com",
     "wang-yiwen-muse.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-30",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "tut-alumni-1213",
-   "name": "2026會員大會暨聖誕餐會｜藍白冬日・璀璨相聚｜臺南市台南應用科技大學校友會",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/tut-alumni-1213/",
-   "repoUrl": "https://github.com/Coach1973/tut-alumni-1213",
-   "repo": "tut-alumni-1213",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tut-alumni-1213",
-    "event.bymyway.com/curated/tut-alumni-1213",
-    "event.bymyway.com/tut-alumni-1213",
-    "tut-alumni-1213.bymyway.com",
-    "tut-alumni-1213.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-11-30",
@@ -2813,29 +2859,6 @@
     "event.bymyway.com/works-map",
     "works-map.bymyway.com",
     "works-map.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-21",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "rpl-diy",
-   "name": "傘繩 DIY-4｜三款鑰匙圈・半天手作教室 | 光線尺顧問有限公司",
-   "desc": "半天（約 3～3.5 小時）專業教室實作，親手完成並帶回 3 款質感傘繩鑰匙圈吊飾。個人標準 NT$1,280／人，三人同行 NT$3,000。",
-   "url": "https://event.bymyway.com/curated/rpl-diy/",
-   "repoUrl": "https://github.com/Coach1973/rpl-diy",
-   "repo": "rpl-diy",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/rpl-diy",
-    "event.bymyway.com/curated/rpl-diy",
-    "event.bymyway.com/rpl-diy",
-    "rpl-diy.bymyway.com",
-    "rpl-diy.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-11-21",
@@ -8887,5 +8910,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-04T11:30:49Z"
+ "generated": "2026-12-06T11:01:58Z"
 }
