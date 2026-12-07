@@ -188,6 +188,31 @@
    "aliases": []
   },
   {
+   "id": "dashu-birthday",
+   "name": "吳大樹生日快樂！｜大樹教練生日感謝｜Suno 創作",
+   "desc": "大樹教練的生日感謝頁：謝謝約 100 位朋友的生日祝福，這首〈吳大樹生日快樂〉是回禮。照片像 KTV 螢幕一樣輪播，歌詞在底下跟著唱。",
+   "url": "https://event.bymyway.com/curated/dashu-birthday/",
+   "repoUrl": "https://github.com/Coach1973/dashu-birthday",
+   "repo": "dashu-birthday",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-birthday",
+    "dashu-birthday.bymyway.com",
+    "dashu-birthday.netlify.app",
+    "event.bymyway.com/curated/dashu-birthday",
+    "event.bymyway.com/dashu-birthday"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-07",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "coach888",
    "name": "大樹AI作品總覽（個人專用）",
    "desc": "",
@@ -9002,5 +9027,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-07T13:08:37Z"
+ "generated": "2026-12-07T13:20:59Z"
 }
