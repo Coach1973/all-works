@@ -119,6 +119,29 @@
    ]
   },
   {
+   "id": "dea-muse",
+   "name": "台中市數位知識經濟協會｜資源到位、成功加倍",
+   "desc": "台中市數位知識經濟協會：數位賦能、知識經濟。產業數位轉型與AI賦能、政策資源對接與計畫輔導、知識教育與專業人才培訓、循環經濟與創新加值。",
+   "url": "https://event.bymyway.com/curated/dea-muse/",
+   "repoUrl": "https://github.com/Coach1973/dea-muse",
+   "repo": "dea-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dea-muse",
+    "dea-muse.bymyway.com",
+    "dea-muse.netlify.app",
+    "event.bymyway.com/curated/dea-muse",
+    "event.bymyway.com/dea-muse"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-07",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "coach888",
    "name": "大樹AI作品總覽（個人專用）",
    "desc": "",
@@ -157,6 +180,29 @@
     "coach1973.github.io/bni-chapters",
     "event.bymyway.com/bni-chapters",
     "event.bymyway.com/curated/bni-chapters"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-07",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "all-works",
+   "name": "完整作品一覽（教練自用清單，noindex）",
+   "desc": "完整作品一覽（教練自用清單，noindex）",
+   "url": "https://coach1973.github.io/all-works/",
+   "repoUrl": "https://github.com/Coach1973/all-works",
+   "repo": "all-works",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "all-works.bymyway.com",
+    "all-works.netlify.app",
+    "coach1973.github.io/all-works",
+    "event.bymyway.com/all-works",
+    "event.bymyway.com/curated/all-works"
    ],
    "cat": "GitHub 網頁",
    "updated": "2026-12-07",
@@ -392,29 +438,6 @@
     "event.bymyway.com/dashu-coach-ai-lessons"
    ],
    "cat": "程式／內部倉庫",
-   "updated": "2026-12-06",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "all-works",
-   "name": "完整作品一覽（教練自用清單，noindex）",
-   "desc": "完整作品一覽（教練自用清單，noindex）",
-   "url": "https://coach1973.github.io/all-works/",
-   "repoUrl": "https://github.com/Coach1973/all-works",
-   "repo": "all-works",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "all-works.bymyway.com",
-    "all-works.netlify.app",
-    "coach1973.github.io/all-works",
-    "event.bymyway.com/all-works",
-    "event.bymyway.com/curated/all-works"
-   ],
-   "cat": "GitHub 網頁",
    "updated": "2026-12-06",
    "inRegistry": false,
    "delisted": false,
@@ -8956,5 +8979,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-07T08:20:01Z"
+ "generated": "2026-12-07T12:57:10Z"
 }
