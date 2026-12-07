@@ -48,6 +48,29 @@
    "aliases": []
   },
   {
+   "id": "tainan-calender-2027",
+   "name": "2027 全年度行事曆",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/tainan-calender-2027/",
+   "repoUrl": "https://github.com/Coach1973/tainan-calender-2027",
+   "repo": "tainan-calender-2027",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tainan-calender-2027",
+    "event.bymyway.com/curated/tainan-calender-2027",
+    "event.bymyway.com/tainan-calender-2027",
+    "tainan-calender-2027.bymyway.com",
+    "tainan-calender-2027.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-07",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -9027,5 +9050,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-07T13:20:59Z"
+ "generated": "2026-12-07T14:43:15Z"
 }
