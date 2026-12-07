@@ -25,6 +25,29 @@
    "aliases": []
   },
   {
+   "id": "tainan-shangquan",
+   "name": "大臺南商圈整合計劃 · 大台南策展中心",
+   "desc": "",
+   "url": "https://event.bymyway.com/tainan-shangquan/",
+   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
+   "repo": "tainan-shangquan",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tainan-shangquan",
+    "event.bymyway.com/curated/tainan-shangquan",
+    "event.bymyway.com/tainan-shangquan",
+    "tainan-shangquan.bymyway.com",
+    "tainan-shangquan.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-07",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -117,6 +140,29 @@
    "aliases": [
     "大教練"
    ]
+  },
+  {
+   "id": "dea-muse-v2",
+   "name": "台中市數位知識經濟協會｜資源到位、成功加倍",
+   "desc": "台中市數位知識經濟協會：數位賦能、知識經濟。產業數位轉型與AI賦能、政策資源對接與計畫輔導、知識教育與專業人才培訓、循環經濟與創新加值。",
+   "url": "https://event.bymyway.com/curated/dea-muse-v2/",
+   "repoUrl": "https://github.com/Coach1973/dea-muse-v2",
+   "repo": "dea-muse-v2",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dea-muse-v2",
+    "dea-muse-v2.bymyway.com",
+    "dea-muse-v2.netlify.app",
+    "event.bymyway.com/curated/dea-muse-v2",
+    "event.bymyway.com/dea-muse-v2"
+   ],
+   "cat": "策展・育",
+   "updated": "2026-12-07",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "dea-muse",
@@ -319,29 +365,6 @@
     "event.bymyway.com/tut-alumni",
     "tut-alumni.bymyway.com",
     "tut-alumni.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-06",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "tainan-shangquan",
-   "name": "大臺南商圈整合計劃 · 大台南策展中心",
-   "desc": "",
-   "url": "https://event.bymyway.com/tainan-shangquan/",
-   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
-   "repo": "tainan-shangquan",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tainan-shangquan",
-    "event.bymyway.com/curated/tainan-shangquan",
-    "event.bymyway.com/tainan-shangquan",
-    "tainan-shangquan.bymyway.com",
-    "tainan-shangquan.netlify.app"
    ],
    "cat": "GitHub 網頁",
    "updated": "2026-12-06",
@@ -8979,5 +9002,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-07T12:57:10Z"
+ "generated": "2026-12-07T13:08:37Z"
 }
