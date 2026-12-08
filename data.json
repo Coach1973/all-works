@@ -25,29 +25,6 @@
    "aliases": []
   },
   {
-   "id": "reg:bni-feedback",
-   "name": "BNI 分會・來賓回饋分享表",
-   "desc": "感謝您今天來到 BNI 分會。用手機點一點，約 2 分鐘，就能留下您的回饋，也看見您想去的 B 點。",
-   "url": "https://event.bymyway.com/curated/bni-feedback/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "bni-feedback.bymyway.com",
-    "bni-feedback.netlify.app",
-    "coach1973.github.io/bni-feedback",
-    "event.bymyway.com/bni-feedback",
-    "event.bymyway.com/curated/bni-feedback"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-08",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "peipei-pc-ai",
    "name": "peipei-pc-ai",
    "desc": "",
@@ -202,6 +179,29 @@
     "coach1973.github.io/chen-junhong-muse",
     "event.bymyway.com/chen-junhong-muse",
     "event.bymyway.com/curated/chen-junhong-muse"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-08",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "bni-feedback",
+   "name": "BNI 分會・來賓回饋分享表",
+   "desc": "感謝您今天來到 BNI 分會。用手機點一點，約 2 分鐘，就能留下您的回饋，也看見您想去的 B 點。",
+   "url": "https://event.bymyway.com/curated/bni-feedback/",
+   "repoUrl": "https://github.com/Coach1973/bni-feedback",
+   "repo": "bni-feedback",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "bni-feedback.bymyway.com",
+    "bni-feedback.netlify.app",
+    "coach1973.github.io/bni-feedback",
+    "event.bymyway.com/bni-feedback",
+    "event.bymyway.com/curated/bni-feedback"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-08",
@@ -9142,5 +9142,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-08T13:46:37Z"
+ "generated": "2026-12-08T13:46:59Z"
 }
