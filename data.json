@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "dan-koe-life-reset",
+   "name": "一天，重啟人生｜Dan Koe 互動式教學",
+   "desc": "把 Dan Koe 的文章變成可以動手做的互動教學：七個觀念、九個心智階段、控制迴圈模擬器、一日重啟清單與人生遊戲卡產生器。",
+   "url": "https://event.bymyway.com/curated/dan-koe-life-reset/",
+   "repoUrl": "https://github.com/Coach1973/dan-koe-life-reset",
+   "repo": "dan-koe-life-reset",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dan-koe-life-reset",
+    "dan-koe-life-reset.bymyway.com",
+    "dan-koe-life-reset.netlify.app",
+    "event.bymyway.com/curated/dan-koe-life-reset",
+    "event.bymyway.com/dan-koe-life-reset"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-09",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "yijing-ai-backup",
    "name": "yijing-ai-backup",
    "desc": "",
@@ -18,6 +41,29 @@
     "yijing-ai-backup.netlify.app"
    ],
    "cat": "程式／內部倉庫",
+   "updated": "2026-12-08",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "tainan-calender",
+   "name": "2026 全年度行事曆",
+   "desc": "",
+   "url": "https://event.bymyway.com/tainan-calender/",
+   "repoUrl": "https://github.com/Coach1973/tainan-calender",
+   "repo": "tainan-calender",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tainan-calender",
+    "event.bymyway.com/curated/tainan-calender",
+    "event.bymyway.com/tainan-calender",
+    "tainan-calender.bymyway.com",
+    "tainan-calender.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
    "updated": "2026-12-08",
    "inRegistry": false,
    "delisted": false,
@@ -346,29 +392,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-07",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "tainan-calender",
-   "name": "2026 全年度行事曆",
-   "desc": "",
-   "url": "https://event.bymyway.com/tainan-calender/",
-   "repoUrl": "https://github.com/Coach1973/tainan-calender",
-   "repo": "tainan-calender",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tainan-calender",
-    "event.bymyway.com/curated/tainan-calender",
-    "event.bymyway.com/tainan-calender",
-    "tainan-calender.bymyway.com",
-    "tainan-calender.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-07",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -9142,5 +9165,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-08T13:46:59Z"
+ "generated": "2026-12-08T16:07:33Z"
 }
