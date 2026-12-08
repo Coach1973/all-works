@@ -18,8 +18,100 @@
     "yijing-ai-backup.netlify.app"
    ],
    "cat": "程式／內部倉庫",
-   "updated": "2026-12-07",
+   "updated": "2026-12-08",
    "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "peipei-ai-backup",
+   "name": "peipei-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
+   "repo": "peipei-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-ai-backup",
+    "event.bymyway.com/curated/peipei-ai-backup",
+    "event.bymyway.com/peipei-ai-backup",
+    "peipei-ai-backup.bymyway.com",
+    "peipei-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-08",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "coach888",
+   "name": "大樹AI作品總覽（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/coach888/",
+   "repoUrl": "https://github.com/Coach1973/coach888",
+   "repo": "coach888",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coach888",
+    "coach888.bymyway.com",
+    "coach888.netlify.app",
+    "event.bymyway.com/coach888",
+    "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-08",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "chen-junhong-muse",
+   "name": "陳俊宏｜大臺南生命線協會理事長",
+   "desc": "陳俊宏，社團法人臺南市大臺南生命線協會理事長（第24、25屆）。帶領協會推展24小時「1995」生命線自殺防治、心理支持與生命關懷服務。",
+   "url": "https://event.bymyway.com/curated/chen-junhong-muse/",
+   "repoUrl": "https://github.com/Coach1973/chen-junhong-muse",
+   "repo": "chen-junhong-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "chen-junhong-muse.bymyway.com",
+    "chen-junhong-muse.netlify.app",
+    "coach1973.github.io/chen-junhong-muse",
+    "event.bymyway.com/chen-junhong-muse",
+    "event.bymyway.com/curated/chen-junhong-muse"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-08",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "tut-song",
+   "name": "南應人，回家了！｜南應大校友之歌｜台南應用科技大學校友會",
+   "desc": "台南應用科技大學校友會主題曲《南應人，回家了》。兩個版本都能聽，歌詞像 KTV 一樣跟著唱，右邊是從 1964 年到現在的時光走廊照片輪播。",
+   "url": "https://event.bymyway.com/curated/tut-song/",
+   "repoUrl": "https://github.com/Coach1973/tut-song",
+   "repo": "tut-song",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tut-song",
+    "event.bymyway.com/curated/tut-song",
+    "event.bymyway.com/tut-song",
+    "tut-song.bymyway.com",
+    "tut-song.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-07",
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -71,22 +163,22 @@
    "aliases": []
   },
   {
-   "id": "peipei-ai-backup",
-   "name": "peipei-ai-backup",
+   "id": "tainan-calender",
+   "name": "2026 全年度行事曆",
    "desc": "",
-   "url": "https://github.com/Coach1973/peipei-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
-   "repo": "peipei-ai-backup",
-   "private": true,
+   "url": "https://event.bymyway.com/tainan-calender/",
+   "repoUrl": "https://github.com/Coach1973/tainan-calender",
+   "repo": "tainan-calender",
+   "private": false,
    "archived": false,
    "keys": [
-    "coach1973.github.io/peipei-ai-backup",
-    "event.bymyway.com/curated/peipei-ai-backup",
-    "event.bymyway.com/peipei-ai-backup",
-    "peipei-ai-backup.bymyway.com",
-    "peipei-ai-backup.netlify.app"
+    "coach1973.github.io/tainan-calender",
+    "event.bymyway.com/curated/tainan-calender",
+    "event.bymyway.com/tainan-calender",
+    "tainan-calender.bymyway.com",
+    "tainan-calender.netlify.app"
    ],
-   "cat": "程式／內部倉庫",
+   "cat": "GitHub 網頁",
    "updated": "2026-12-07",
    "inRegistry": false,
    "delisted": false,
@@ -211,6 +303,29 @@
    "aliases": []
   },
   {
+   "id": "dashu-coach-ai-lessons",
+   "name": "dashu-coach-ai-lessons",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repo": "dashu-coach-ai-lessons",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-coach-ai-lessons",
+    "dashu-coach-ai-lessons.bymyway.com",
+    "dashu-coach-ai-lessons.netlify.app",
+    "event.bymyway.com/curated/dashu-coach-ai-lessons",
+    "event.bymyway.com/dashu-coach-ai-lessons"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-07",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "dashu-birthday",
    "name": "吳大樹生日快樂！｜大樹教練生日感謝｜Suno 創作",
    "desc": "大樹教練的生日感謝頁：謝謝約 100 位朋友的生日祝福，這首〈吳大樹生日快樂〉是回禮。照片像 KTV 螢幕一樣輪播，歌詞在底下跟著唱。",
@@ -234,29 +349,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "coach888",
-   "name": "大樹AI作品總覽（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/coach888/",
-   "repoUrl": "https://github.com/Coach1973/coach888",
-   "repo": "coach888",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/coach888",
-    "coach888.bymyway.com",
-    "coach888.netlify.app",
-    "event.bymyway.com/coach888",
-    "event.bymyway.com/curated/coach888"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-07",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "bni-chapters",
@@ -491,29 +583,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "dashu-coach-ai-lessons",
-   "name": "dashu-coach-ai-lessons",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repo": "dashu-coach-ai-lessons",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-coach-ai-lessons",
-    "dashu-coach-ai-lessons.bymyway.com",
-    "dashu-coach-ai-lessons.netlify.app",
-    "event.bymyway.com/curated/dashu-coach-ai-lessons",
-    "event.bymyway.com/dashu-coach-ai-lessons"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-06",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "yang-shang-ru-muse",
@@ -1975,29 +2044,6 @@
    "aliases": []
   },
   {
-   "id": "tut-song",
-   "name": "南應人，回家了！｜南應大校友之歌｜台南應用科技大學校友會",
-   "desc": "台南應用科技大學校友會主題曲《南應人，回家了》。兩個版本都能聽，歌詞像 KTV 一樣跟著唱，右邊是從 1964 年到現在的時光走廊照片輪播。",
-   "url": "https://event.bymyway.com/curated/tut-song/",
-   "repoUrl": "https://github.com/Coach1973/tut-song",
-   "repo": "tut-song",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tut-song",
-    "event.bymyway.com/curated/tut-song",
-    "event.bymyway.com/tut-song",
-    "tut-song.bymyway.com",
-    "tut-song.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-29",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "run5k",
    "name": "把五公里變成公益夜市｜2027 順發 × 港都公益路跑・五公里公益商業市集",
    "desc": "2027 RUN FOR FUTURE 第五屆順發 × 港都公益路跑，4 月 18 日在高雄港灣文化廊帶（駁二 × 高流）開跑。五公里公益商業市集暨企業資源共享平台：品牌曝光、產品進駐、找廠商、找人才，讓品牌被看見，讓資源找到彼此。",
@@ -2207,29 +2253,6 @@
    "inRegistry": true,
    "delisted": true,
    "unlistedAt": "2026-11-19 13:05",
-   "aliases": []
-  },
-  {
-   "id": "tainan-calender",
-   "name": "2026 全年度行事曆",
-   "desc": "",
-   "url": "https://event.bymyway.com/tainan-calender/",
-   "repoUrl": "https://github.com/Coach1973/tainan-calender",
-   "repo": "tainan-calender",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tainan-calender",
-    "event.bymyway.com/curated/tainan-calender",
-    "event.bymyway.com/tainan-calender",
-    "tainan-calender.bymyway.com",
-    "tainan-calender.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-27",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
    "aliases": []
   },
   {
@@ -9050,5 +9073,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-07T14:43:15Z"
+ "generated": "2026-12-08T05:31:08Z"
 }
