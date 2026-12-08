@@ -188,6 +188,29 @@
    "aliases": []
   },
   {
+   "id": "bni-feedback-2",
+   "name": "BNI 分會・來賓回饋分享表",
+   "desc": "感謝您今天來到 BNI 分會。用手機點一點，約 2 分鐘，就能留下您的回饋，也看見您想去的 B 點。",
+   "url": "https://event.bymyway.com/curated/bni-feedback-2/",
+   "repoUrl": "https://github.com/Coach1973/bni-feedback-2",
+   "repo": "bni-feedback-2",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "bni-feedback-2.bymyway.com",
+    "bni-feedback-2.netlify.app",
+    "coach1973.github.io/bni-feedback-2",
+    "event.bymyway.com/bni-feedback-2",
+    "event.bymyway.com/curated/bni-feedback-2"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-08",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "all-works",
    "name": "完整作品一覽（教練自用清單，noindex）",
    "desc": "完整作品一覽（教練自用清單，noindex）",
@@ -9096,5 +9119,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-08T12:02:44Z"
+ "generated": "2026-12-08T13:45:59Z"
 }
