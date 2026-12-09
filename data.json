@@ -2,20 +2,20 @@
  "owner": "Coach1973",
  "items": [
   {
-   "id": "dan-koe-life-reset",
-   "name": "一天，重啟人生｜Dan Koe 互動式教學",
-   "desc": "把 Dan Koe 的文章變成可以動手做的互動教學：七個觀念、九個心智階段、控制迴圈模擬器、一日重啟清單與人生遊戲卡產生器。",
-   "url": "https://event.bymyway.com/curated/dan-koe-life-reset/",
-   "repoUrl": "https://github.com/Coach1973/dan-koe-life-reset",
-   "repo": "dan-koe-life-reset",
+   "id": "zoom-beginner-guide",
+   "name": "第一次用 Zoom？三分鐘就上手｜新手說明書",
+   "desc": "第一次用 Zoom 的新手說明書：Zoom 是什麼、怎麼下載、怎麼加入會議、會議中六個按鈕怎麼用，全部用白話講清楚。",
+   "url": "https://event.bymyway.com/curated/zoom-beginner-guide/",
+   "repoUrl": "https://github.com/Coach1973/zoom-beginner-guide",
+   "repo": "zoom-beginner-guide",
    "private": true,
    "archived": false,
    "keys": [
-    "coach1973.github.io/dan-koe-life-reset",
-    "dan-koe-life-reset.bymyway.com",
-    "dan-koe-life-reset.netlify.app",
-    "event.bymyway.com/curated/dan-koe-life-reset",
-    "event.bymyway.com/dan-koe-life-reset"
+    "coach1973.github.io/zoom-beginner-guide",
+    "event.bymyway.com/curated/zoom-beginner-guide",
+    "event.bymyway.com/zoom-beginner-guide",
+    "zoom-beginner-guide.bymyway.com",
+    "zoom-beginner-guide.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-09",
@@ -41,7 +41,76 @@
     "yijing-ai-backup.netlify.app"
    ],
    "cat": "程式／內部倉庫",
-   "updated": "2026-12-08",
+   "updated": "2026-12-09",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "peipei-ai-backup",
+   "name": "peipei-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
+   "repo": "peipei-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-ai-backup",
+    "event.bymyway.com/curated/peipei-ai-backup",
+    "event.bymyway.com/peipei-ai-backup",
+    "peipei-ai-backup.bymyway.com",
+    "peipei-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-09",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "dan-koe-life-reset",
+   "name": "一天，重啟人生｜Dan Koe 互動式教學",
+   "desc": "把 Dan Koe 的文章變成可以動手做的互動教學：七個觀念、九個心智階段、控制迴圈模擬器、一日重啟清單與人生遊戲卡產生器。",
+   "url": "https://event.bymyway.com/curated/dan-koe-life-reset/",
+   "repoUrl": "https://github.com/Coach1973/dan-koe-life-reset",
+   "repo": "dan-koe-life-reset",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dan-koe-life-reset",
+    "dan-koe-life-reset.bymyway.com",
+    "dan-koe-life-reset.netlify.app",
+    "event.bymyway.com/curated/dan-koe-life-reset",
+    "event.bymyway.com/dan-koe-life-reset"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-09",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "coach888",
+   "name": "大樹AI作品總覽（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/coach888/",
+   "repoUrl": "https://github.com/Coach1973/coach888",
+   "repo": "coach888",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coach888",
+    "coach888.bymyway.com",
+    "coach888.netlify.app",
+    "event.bymyway.com/coach888",
+    "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-09",
    "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
@@ -85,29 +154,6 @@
     "event.bymyway.com/peipei-pc-ai",
     "peipei-pc-ai.bymyway.com",
     "peipei-pc-ai.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-08",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "peipei-ai-backup",
-   "name": "peipei-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
-   "repo": "peipei-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-ai-backup",
-    "event.bymyway.com/curated/peipei-ai-backup",
-    "event.bymyway.com/peipei-ai-backup",
-    "peipei-ai-backup.bymyway.com",
-    "peipei-ai-backup.netlify.app"
    ],
    "cat": "程式／內部倉庫",
    "updated": "2026-12-08",
@@ -181,29 +227,6 @@
     "event.bymyway.com/dashu-coach-ai-lessons"
    ],
    "cat": "程式／內部倉庫",
-   "updated": "2026-12-08",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "coach888",
-   "name": "大樹AI作品總覽（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/coach888/",
-   "repoUrl": "https://github.com/Coach1973/coach888",
-   "repo": "coach888",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/coach888",
-    "coach888.bymyway.com",
-    "coach888.netlify.app",
-    "event.bymyway.com/coach888",
-    "event.bymyway.com/curated/coach888"
-   ],
-   "cat": "GitHub 網頁",
    "updated": "2026-12-08",
    "inRegistry": false,
    "delisted": false,
@@ -9165,5 +9188,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-08T16:07:33Z"
+ "generated": "2026-12-09T02:44:18Z"
 }
