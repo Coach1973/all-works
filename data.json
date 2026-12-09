@@ -48,6 +48,75 @@
    "aliases": []
   },
   {
+   "id": "taipeiema1017",
+   "name": "10/17 台北・一支手機的魔法夜｜中華網紅協會 × 大樹教育",
+   "desc": "10/17 台北零基礎學 AI 課全紀錄：現場一人一句寫成的歌、歌詞、提示詞、影片、簡報與海鮮鍋之夜。",
+   "url": "https://event.bymyway.com/curated/taipeiema1017/",
+   "repoUrl": "https://github.com/Coach1973/taipeiema1017",
+   "repo": "taipeiema1017",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/taipeiema1017",
+    "event.bymyway.com/curated/taipeiema1017",
+    "event.bymyway.com/taipeiema1017",
+    "taipeiema1017.bymyway.com",
+    "taipeiema1017.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-09",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "rongtree",
+   "name": "榮樹下｜邱裕榮與吳大樹談古論今聊家常",
+   "desc": "榮樹下 Podcast——邱裕榮與吳大樹在榕樹下專訪企業家與發明家。做對的事，自然把事做對；商業即公益，利他即商業。",
+   "url": "https://event.bymyway.com/curated/rongtree/",
+   "repoUrl": "https://github.com/Coach1973/rongtree",
+   "repo": "rongtree",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/rongtree",
+    "event.bymyway.com/curated/rongtree",
+    "event.bymyway.com/rongtree",
+    "rongtree.bymyway.com",
+    "rongtree.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-09",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "peipei-pc-ai",
+   "name": "peipei-pc-ai",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-pc-ai",
+   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
+   "repo": "peipei-pc-ai",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-pc-ai",
+    "event.bymyway.com/curated/peipei-pc-ai",
+    "event.bymyway.com/peipei-pc-ai",
+    "peipei-pc-ai.bymyway.com",
+    "peipei-pc-ai.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-09",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -62,6 +131,194 @@
     "event.bymyway.com/peipei-ai-backup",
     "peipei-ai-backup.bymyway.com",
     "peipei-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-09",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "my-tools",
+   "name": "大樹的常用查詢網站（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/my-tools/",
+   "repoUrl": "https://github.com/Coach1973/my-tools",
+   "repo": "my-tools",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/my-tools",
+    "event.bymyway.com/curated/my-tools",
+    "event.bymyway.com/my-tools",
+    "my-tools.bymyway.com",
+    "my-tools.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-09",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "mac-openclaw-workflows",
+   "name": "mac-openclaw-workflows",
+   "desc": "",
+   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repo": "mac-openclaw-workflows",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/mac-openclaw-workflows",
+    "event.bymyway.com/curated/mac-openclaw-workflows",
+    "event.bymyway.com/mac-openclaw-workflows",
+    "mac-openclaw-workflows.bymyway.com",
+    "mac-openclaw-workflows.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-09",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "kong-ai-backup",
+   "name": "kong-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/kong-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/kong-ai-backup",
+   "repo": "kong-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/kong-ai-backup",
+    "event.bymyway.com/curated/kong-ai-backup",
+    "event.bymyway.com/kong-ai-backup",
+    "kong-ai-backup.bymyway.com",
+    "kong-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-09",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "jarvis-planet",
+   "name": "賈維斯星球升級版",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/jarvis-planet/",
+   "repoUrl": "https://github.com/Coach1973/jarvis-planet",
+   "repo": "jarvis-planet",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/jarvis-planet",
+    "event.bymyway.com/curated/jarvis-planet",
+    "event.bymyway.com/jarvis-planet",
+    "jarvis-planet.bymyway.com",
+    "jarvis-planet.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-09",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "jarvis-orb",
+   "name": "賈維斯星球",
+   "desc": "大樹教練的 AI 分身、工作系統與人脈，串成一顆可轉動、可點選的 3D 星球。",
+   "url": "https://event.bymyway.com/curated/jarvis-orb/",
+   "repoUrl": "https://github.com/Coach1973/jarvis-orb",
+   "repo": "jarvis-orb",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/jarvis-orb",
+    "event.bymyway.com/curated/jarvis-orb",
+    "event.bymyway.com/jarvis-orb",
+    "jarvis-orb.bymyway.com",
+    "jarvis-orb.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-09",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "go",
+   "name": "大樹入口",
+   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
+   "url": "https://event.bymyway.com/curated/go/",
+   "repoUrl": "https://github.com/Coach1973/go",
+   "repo": "go",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/go",
+    "event.bymyway.com/curated/go",
+    "event.bymyway.com/go",
+    "go.bymyway.com",
+    "go.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-09",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "fan-yiteng",
+   "name": "范奕騰 Ian Fan｜政府資源煉金師",
+   "desc": "范奕騰，財務金融博士、商業創新顧問。資金、政府資源、商業模式，一次看懂，一路陪到成果。",
+   "url": "https://event.bymyway.com/curated/fan-yiteng/",
+   "repoUrl": "https://github.com/Coach1973/fan-yiteng",
+   "repo": "fan-yiteng",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/fan-yiteng",
+    "event.bymyway.com/curated/fan-yiteng",
+    "event.bymyway.com/fan-yiteng",
+    "fan-yiteng.bymyway.com",
+    "fan-yiteng.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-09",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "dashu-coach-ai-lessons",
+   "name": "dashu-coach-ai-lessons",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repo": "dashu-coach-ai-lessons",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-coach-ai-lessons",
+    "dashu-coach-ai-lessons.bymyway.com",
+    "dashu-coach-ai-lessons.netlify.app",
+    "event.bymyway.com/curated/dashu-coach-ai-lessons",
+    "event.bymyway.com/dashu-coach-ai-lessons"
    ],
    "cat": "程式／內部倉庫",
    "updated": "2026-12-09",
@@ -117,6 +374,53 @@
    "aliases": []
   },
   {
+   "id": "bni-chapters",
+   "name": "BNI大台南南區・分會列表",
+   "desc": "",
+   "url": "https://chapters.bymyway.com/",
+   "repoUrl": "https://github.com/Coach1973/bni-chapters",
+   "repo": "bni-chapters",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "bni-chapters.bymyway.com",
+    "bni-chapters.netlify.app",
+    "chapters.bymyway.com",
+    "coach1973.github.io/bni-chapters",
+    "event.bymyway.com/bni-chapters",
+    "event.bymyway.com/curated/bni-chapters"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-09",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "all-works",
+   "name": "完整作品一覽（教練自用清單，noindex）",
+   "desc": "完整作品一覽（教練自用清單，noindex）",
+   "url": "https://coach1973.github.io/all-works/",
+   "repoUrl": "https://github.com/Coach1973/all-works",
+   "repo": "all-works",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "all-works.bymyway.com",
+    "all-works.netlify.app",
+    "coach1973.github.io/all-works",
+    "event.bymyway.com/all-works",
+    "event.bymyway.com/curated/all-works"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-09",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "tainan-calender",
    "name": "2026 全年度行事曆",
    "desc": "",
@@ -133,100 +437,6 @@
     "tainan-calender.netlify.app"
    ],
    "cat": "GitHub 網頁",
-   "updated": "2026-12-08",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "peipei-pc-ai",
-   "name": "peipei-pc-ai",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-pc-ai",
-   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
-   "repo": "peipei-pc-ai",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-pc-ai",
-    "event.bymyway.com/curated/peipei-pc-ai",
-    "event.bymyway.com/peipei-pc-ai",
-    "peipei-pc-ai.bymyway.com",
-    "peipei-pc-ai.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-08",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "mac-openclaw-workflows",
-   "name": "mac-openclaw-workflows",
-   "desc": "",
-   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repo": "mac-openclaw-workflows",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/mac-openclaw-workflows",
-    "event.bymyway.com/curated/mac-openclaw-workflows",
-    "event.bymyway.com/mac-openclaw-workflows",
-    "mac-openclaw-workflows.bymyway.com",
-    "mac-openclaw-workflows.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-08",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "go",
-   "name": "大樹入口",
-   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
-   "url": "https://event.bymyway.com/curated/go/",
-   "repoUrl": "https://github.com/Coach1973/go",
-   "repo": "go",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/go",
-    "event.bymyway.com/curated/go",
-    "event.bymyway.com/go",
-    "go.bymyway.com",
-    "go.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-08",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
-   "id": "dashu-coach-ai-lessons",
-   "name": "dashu-coach-ai-lessons",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repo": "dashu-coach-ai-lessons",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-coach-ai-lessons",
-    "dashu-coach-ai-lessons.bymyway.com",
-    "dashu-coach-ai-lessons.netlify.app",
-    "event.bymyway.com/curated/dashu-coach-ai-lessons",
-    "event.bymyway.com/dashu-coach-ai-lessons"
-   ],
-   "cat": "程式／內部倉庫",
    "updated": "2026-12-08",
    "inRegistry": false,
    "delisted": false,
@@ -275,29 +485,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-08",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "all-works",
-   "name": "完整作品一覽（教練自用清單，noindex）",
-   "desc": "完整作品一覽（教練自用清單，noindex）",
-   "url": "https://coach1973.github.io/all-works/",
-   "repoUrl": "https://github.com/Coach1973/all-works",
-   "repo": "all-works",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "all-works.bymyway.com",
-    "all-works.netlify.app",
-    "coach1973.github.io/all-works",
-    "event.bymyway.com/all-works",
-    "event.bymyway.com/curated/all-works"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-08",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -514,30 +701,6 @@
    ]
   },
   {
-   "id": "bni-chapters",
-   "name": "BNI大台南南區・分會列表",
-   "desc": "",
-   "url": "https://chapters.bymyway.com/",
-   "repoUrl": "https://github.com/Coach1973/bni-chapters",
-   "repo": "bni-chapters",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "bni-chapters.bymyway.com",
-    "bni-chapters.netlify.app",
-    "chapters.bymyway.com",
-    "coach1973.github.io/bni-chapters",
-    "event.bymyway.com/bni-chapters",
-    "event.bymyway.com/curated/bni-chapters"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-07",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "zhang-hanyuan-muse",
    "name": "張瀚元｜艾琳諾實業前董事長・大臺南生命線協會第23屆理事長",
    "desc": "張瀚元，台南新營企業家。曾任艾琳諾實業有限公司董事長、大臺南生命線協會第23屆理事長、南瀛IMC第17屆社長。",
@@ -677,54 +840,6 @@
    "aliases": []
   },
   {
-   "id": "jarvis-planet",
-   "name": "賈維斯星球升級版",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/jarvis-planet/",
-   "repoUrl": "https://github.com/Coach1973/jarvis-planet",
-   "repo": "jarvis-planet",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/jarvis-planet",
-    "event.bymyway.com/curated/jarvis-planet",
-    "event.bymyway.com/jarvis-planet",
-    "jarvis-planet.bymyway.com",
-    "jarvis-planet.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-06",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "jarvis-orb",
-   "name": "賈維斯星球",
-   "desc": "大樹教練的 AI 分身、工作系統與人脈，串成一顆可轉動、可點選的 3D 星球。",
-   "url": "https://event.bymyway.com/curated/jarvis-orb/",
-   "repoUrl": "https://github.com/Coach1973/jarvis-orb",
-   "repo": "jarvis-orb",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/jarvis-orb",
-    "event.bymyway.com/curated/jarvis-orb",
-    "event.bymyway.com/jarvis-orb",
-    "jarvis-orb.bymyway.com",
-    "jarvis-orb.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-06",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "yang-shang-ru-muse",
    "name": "楊尚儒｜從首席的椅子，走向指揮台．小提琴・中提琴 D.M.A.",
    "desc": "楊尚儒 Shang-Ju Yang, D.M.A.｜美國亞利桑那大學音樂藝術博士、藝曲愛樂管弦樂團首席（2012–2019）、中信金融管理學院專任助理教授。在台南帶弦樂團、教小提琴與中提琴，下一步是成立自己的樂團、走上指揮台。",
@@ -772,29 +887,6 @@
     "大教練",
     "陳老師"
    ]
-  },
-  {
-   "id": "kong-ai-backup",
-   "name": "kong-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/kong-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/kong-ai-backup",
-   "repo": "kong-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/kong-ai-backup",
-    "event.bymyway.com/curated/kong-ai-backup",
-    "event.bymyway.com/kong-ai-backup",
-    "kong-ai-backup.bymyway.com",
-    "kong-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-04",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "chen-long-ai-1204",
@@ -1923,29 +2015,6 @@
    "aliases": []
   },
   {
-   "id": "taipeiema1017",
-   "name": "10/17 台北・一支手機的魔法夜｜中華網紅協會 × 大樹教育",
-   "desc": "10/17 台北零基礎學 AI 課全紀錄：現場一人一句寫成的歌、歌詞、提示詞、影片、簡報與海鮮鍋之夜。",
-   "url": "https://event.bymyway.com/curated/taipeiema1017/",
-   "repoUrl": "https://github.com/Coach1973/taipeiema1017",
-   "repo": "taipeiema1017",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/taipeiema1017",
-    "event.bymyway.com/curated/taipeiema1017",
-    "event.bymyway.com/taipeiema1017",
-    "taipeiema1017.bymyway.com",
-    "taipeiema1017.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-30",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "social-good",
    "name": "真公益｜公益，是有足跡的",
    "desc": "真公益企業家俱樂部：不靠口號，憑足跡。發起人大樹教練的公益足跡、媒體報導與照片，以及首批 100 席的加入方式。",
@@ -1993,52 +2062,6 @@
    "aliases": [
     "企教練"
    ]
-  },
-  {
-   "id": "rongtree",
-   "name": "榮樹下｜邱裕榮與吳大樹談古論今聊家常",
-   "desc": "榮樹下 Podcast——邱裕榮與吳大樹在榕樹下專訪企業家與發明家。做對的事，自然把事做對；商業即公益，利他即商業。",
-   "url": "https://event.bymyway.com/curated/rongtree/",
-   "repoUrl": "https://github.com/Coach1973/rongtree",
-   "repo": "rongtree",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/rongtree",
-    "event.bymyway.com/curated/rongtree",
-    "event.bymyway.com/rongtree",
-    "rongtree.bymyway.com",
-    "rongtree.netlify.app"
-   ],
-   "cat": "策展・樂",
-   "updated": "2026-11-30",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "my-tools",
-   "name": "大樹的常用查詢網站（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/my-tools/",
-   "repoUrl": "https://github.com/Coach1973/my-tools",
-   "repo": "my-tools",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/my-tools",
-    "event.bymyway.com/curated/my-tools",
-    "event.bymyway.com/my-tools",
-    "my-tools.bymyway.com",
-    "my-tools.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-30",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "liu-weihua",
@@ -9188,5 +9211,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-09T02:44:18Z"
+ "generated": "2026-12-09T05:18:04Z"
 }
