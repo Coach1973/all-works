@@ -94,6 +94,31 @@
    "aliases": []
   },
   {
+   "id": "song-lyric-sync-sop",
+   "name": "歌曲歌詞精準同步 SOP｜大樹教練",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/song-lyric-sync-sop/",
+   "repoUrl": "https://github.com/Coach1973/song-lyric-sync-sop",
+   "repo": "song-lyric-sync-sop",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/song-lyric-sync-sop",
+    "event.bymyway.com/curated/song-lyric-sync-sop",
+    "event.bymyway.com/song-lyric-sync-sop",
+    "song-lyric-sync-sop.bymyway.com",
+    "song-lyric-sync-sop.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-10",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "reverse-skill",
    "name": "反向操作技能書｜看到喜歡的網頁，拆解後換成你的產品重做",
    "desc": "大樹教練的反向操作技能書：把別人網站上的特效拆開、看懂，再換成自己的產品與服務重做。附開工指令、技法庫、製作經驗與交付檢查表。",
@@ -9397,5 +9422,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-10T04:50:34Z"
+ "generated": "2026-12-10T05:11:22Z"
 }
