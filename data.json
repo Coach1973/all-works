@@ -167,6 +167,29 @@
    "aliases": []
   },
   {
+   "id": "li-minghuang-muse",
+   "name": "李明皇 Boss Lee｜管樂工房負責人・樂器維修職人",
+   "desc": "李明皇，台南永康管樂工房負責人。管樂、國樂、弦樂、打擊、電子樂器維修與批發零售，樂器保固三年，到府服務。",
+   "url": "https://event.bymyway.com/curated/li-minghuang-muse/",
+   "repoUrl": "https://github.com/Coach1973/li-minghuang-muse",
+   "repo": "li-minghuang-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/li-minghuang-muse",
+    "event.bymyway.com/curated/li-minghuang-muse",
+    "event.bymyway.com/li-minghuang-muse",
+    "li-minghuang-muse.bymyway.com",
+    "li-minghuang-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-10",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "kong-ai-backup",
    "name": "kong-ai-backup",
    "desc": "",
@@ -233,6 +256,29 @@
    "cat": "GitHub 網頁",
    "updated": "2026-12-10",
    "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "chen-junhong-muse",
+   "name": "陳俊宏｜大臺南生命線協會理事長",
+   "desc": "陳俊宏，社團法人臺南市大臺南生命線協會理事長（第24、25屆）。帶領協會推展24小時「1995」生命線自殺防治、心理支持與生命關懷服務。",
+   "url": "https://event.bymyway.com/curated/chen-junhong-muse/",
+   "repoUrl": "https://github.com/Coach1973/chen-junhong-muse",
+   "repo": "chen-junhong-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "chen-junhong-muse.bymyway.com",
+    "chen-junhong-muse.netlify.app",
+    "coach1973.github.io/chen-junhong-muse",
+    "event.bymyway.com/chen-junhong-muse",
+    "event.bymyway.com/curated/chen-junhong-muse"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-10",
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -560,29 +606,6 @@
    "cat": "GitHub 網頁",
    "updated": "2026-12-08",
    "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "chen-junhong-muse",
-   "name": "陳俊宏｜大臺南生命線協會理事長",
-   "desc": "陳俊宏，社團法人臺南市大臺南生命線協會理事長（第24、25屆）。帶領協會推展24小時「1995」生命線自殺防治、心理支持與生命關懷服務。",
-   "url": "https://event.bymyway.com/curated/chen-junhong-muse/",
-   "repoUrl": "https://github.com/Coach1973/chen-junhong-muse",
-   "repo": "chen-junhong-muse",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "chen-junhong-muse.bymyway.com",
-    "chen-junhong-muse.netlify.app",
-    "coach1973.github.io/chen-junhong-muse",
-    "event.bymyway.com/chen-junhong-muse",
-    "event.bymyway.com/curated/chen-junhong-muse"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-08",
-   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -9282,5 +9305,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-10T03:29:41Z"
+ "generated": "2026-12-10T04:02:23Z"
 }
