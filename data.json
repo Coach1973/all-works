@@ -493,6 +493,29 @@
    "aliases": []
   },
   {
+   "id": "bymyway-upload-sop",
+   "name": "網頁上線 SOP：從做好的網頁到 event.bymyway.com/curated 自動上架",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/bymyway-upload-sop/",
+   "repoUrl": "https://github.com/Coach1973/bymyway-upload-sop",
+   "repo": "bymyway-upload-sop",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "bymyway-upload-sop.bymyway.com",
+    "bymyway-upload-sop.netlify.app",
+    "coach1973.github.io/bymyway-upload-sop",
+    "event.bymyway.com/bymyway-upload-sop",
+    "event.bymyway.com/curated/bymyway-upload-sop"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-10",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "bigtree-web-guide",
    "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
    "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
@@ -9445,5 +9468,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-10T13:48:27Z"
+ "generated": "2026-12-10T14:36:14Z"
 }
