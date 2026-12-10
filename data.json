@@ -98,6 +98,29 @@
    ]
   },
   {
+   "id": "muse-handover",
+   "name": "給新 Muse 的完整交接（一鍵複製）",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/muse-handover/",
+   "repoUrl": "https://github.com/Coach1973/muse-handover",
+   "repo": "muse-handover",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/muse-handover",
+    "event.bymyway.com/curated/muse-handover",
+    "event.bymyway.com/muse-handover",
+    "muse-handover.bymyway.com",
+    "muse-handover.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-10",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "mac-openclaw-workflows",
    "name": "mac-openclaw-workflows",
    "desc": "",
@@ -213,6 +236,31 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "bigtree-web-guide",
+   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "url": "https://coach1973.github.io/bigtree-web-guide/",
+   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
+   "repo": "bigtree-web-guide",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "bigtree-web-guide.bymyway.com",
+    "bigtree-web-guide.netlify.app",
+    "coach1973.github.io/bigtree-web-guide",
+    "event.bymyway.com/bigtree-web-guide",
+    "event.bymyway.com/curated/bigtree-web-guide"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-10",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
   },
   {
    "id": "all-works",
@@ -1175,31 +1223,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "bigtree-web-guide",
-   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "url": "https://coach1973.github.io/bigtree-web-guide/",
-   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
-   "repo": "bigtree-web-guide",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "bigtree-web-guide.bymyway.com",
-    "bigtree-web-guide.netlify.app",
-    "coach1973.github.io/bigtree-web-guide",
-    "event.bymyway.com/bigtree-web-guide",
-    "event.bymyway.com/curated/bigtree-web-guide"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-03",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "aiagentbox-why-muse",
@@ -9259,5 +9282,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-10T02:28:47Z"
+ "generated": "2026-12-10T03:29:41Z"
 }
