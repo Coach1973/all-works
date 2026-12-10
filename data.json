@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zhenzuan-guests-4",
+   "name": "BNI真鑽分會 來賓問卷總表（可搜尋）",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/zhenzuan-guests-4/",
+   "repoUrl": "https://github.com/Coach1973/zhenzuan-guests-4",
+   "repo": "zhenzuan-guests-4",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhenzuan-guests-4",
+    "event.bymyway.com/curated/zhenzuan-guests-4",
+    "event.bymyway.com/zhenzuan-guests-4",
+    "zhenzuan-guests-4.bymyway.com",
+    "zhenzuan-guests-4.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-10",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zhenzuan-guests-3",
    "name": "BNI真鑽分會 來賓問卷總表（可搜尋）",
    "desc": "",
@@ -254,6 +277,29 @@
    "cat": "程式／內部倉庫",
    "updated": "2026-12-10",
    "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "hey-mingli",
+   "name": "嘿！明麗｜一首寫給明麗的歌｜Suno 創作",
+   "desc": "一首寫給明麗的歌：以前我們問 Siri，現在只要輕輕喊一聲嘿！明麗。蠟筆插畫像 KTV 螢幕一樣輪播，歌詞在底下跟著唱。",
+   "url": "https://event.bymyway.com/curated/hey-mingli/",
+   "repoUrl": "https://github.com/Coach1973/hey-mingli",
+   "repo": "hey-mingli",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/hey-mingli",
+    "event.bymyway.com/curated/hey-mingli",
+    "event.bymyway.com/hey-mingli",
+    "hey-mingli.bymyway.com",
+    "hey-mingli.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-10",
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -9351,5 +9397,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-10T04:37:39Z"
+ "generated": "2026-12-10T04:50:34Z"
 }
