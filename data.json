@@ -261,6 +261,29 @@
    ]
   },
   {
+   "id": "muse-ideas",
+   "name": "Muse 構想一覽 — 51 個可以直接交辦的用法",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/muse-ideas/",
+   "repoUrl": "https://github.com/Coach1973/muse-ideas",
+   "repo": "muse-ideas",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/muse-ideas",
+    "event.bymyway.com/curated/muse-ideas",
+    "event.bymyway.com/muse-ideas",
+    "muse-ideas.bymyway.com",
+    "muse-ideas.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-10",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "muse-handover",
    "name": "給新 Muse 的完整交接（一鍵複製）",
    "desc": "",
@@ -9468,5 +9491,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-10T14:36:14Z"
+ "generated": "2026-12-10T14:42:46Z"
 }
