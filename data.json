@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zhenzuan-guests-3",
+   "name": "BNI真鑽分會 來賓問卷總表（可搜尋）",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/zhenzuan-guests-3/",
+   "repoUrl": "https://github.com/Coach1973/zhenzuan-guests-3",
+   "repo": "zhenzuan-guests-3",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhenzuan-guests-3",
+    "event.bymyway.com/curated/zhenzuan-guests-3",
+    "event.bymyway.com/zhenzuan-guests-3",
+    "zhenzuan-guests-3.bymyway.com",
+    "zhenzuan-guests-3.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-10",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zhenzuan-guests-2",
    "name": "BNI真鑽分會 來賓問卷總表（可搜尋）",
    "desc": "",
@@ -9328,5 +9351,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-10T04:34:22Z"
+ "generated": "2026-12-10T04:37:39Z"
 }
