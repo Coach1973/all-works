@@ -2,6 +2,217 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "online-seminar",
+   "name": "世界級打法線上座談會｜每週二、四晚上 8 點線上見",
+   "desc": "每週二、四晚上 8 點，線上座談會。跟大樹教練用一套世界級的遊戲規則、世界級的打法，快速連結各領域優秀的人，壯大你的事業。免費參加。",
+   "url": "https://event.bymyway.com/curated/online-seminar/",
+   "repoUrl": "https://github.com/Coach1973/online-seminar",
+   "repo": "online-seminar",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/online-seminar",
+    "event.bymyway.com/curated/online-seminar",
+    "event.bymyway.com/online-seminar",
+    "online-seminar.bymyway.com",
+    "online-seminar.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-12",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "yijing-ai-backup",
+   "name": "yijing-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/yijing-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/yijing-ai-backup",
+   "repo": "yijing-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/yijing-ai-backup",
+    "event.bymyway.com/curated/yijing-ai-backup",
+    "event.bymyway.com/yijing-ai-backup",
+    "yijing-ai-backup.bymyway.com",
+    "yijing-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-11",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "peipei-ai-backup",
+   "name": "peipei-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
+   "repo": "peipei-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-ai-backup",
+    "event.bymyway.com/curated/peipei-ai-backup",
+    "event.bymyway.com/peipei-ai-backup",
+    "peipei-ai-backup.bymyway.com",
+    "peipei-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-11",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "mac-openclaw-workflows",
+   "name": "mac-openclaw-workflows",
+   "desc": "",
+   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repo": "mac-openclaw-workflows",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/mac-openclaw-workflows",
+    "event.bymyway.com/curated/mac-openclaw-workflows",
+    "event.bymyway.com/mac-openclaw-workflows",
+    "mac-openclaw-workflows.bymyway.com",
+    "mac-openclaw-workflows.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-11",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "kong-ai-backup",
+   "name": "kong-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/kong-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/kong-ai-backup",
+   "repo": "kong-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/kong-ai-backup",
+    "event.bymyway.com/curated/kong-ai-backup",
+    "event.bymyway.com/kong-ai-backup",
+    "kong-ai-backup.bymyway.com",
+    "kong-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-11",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "jarvis-blueprint",
+   "name": "大樹教練・賈維斯聯動系統藍圖與互動體驗原型",
+   "desc": "大樹教練・賈維斯聯動系統藍圖與互動體驗原型",
+   "url": "https://coach1973.github.io/jarvis-blueprint/",
+   "repoUrl": "https://github.com/Coach1973/jarvis-blueprint",
+   "repo": "jarvis-blueprint",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/jarvis-blueprint",
+    "event.bymyway.com/curated/jarvis-blueprint",
+    "event.bymyway.com/jarvis-blueprint",
+    "jarvis-blueprint.bymyway.com",
+    "jarvis-blueprint.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-11",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "dashu-coach-ai-lessons",
+   "name": "dashu-coach-ai-lessons",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repo": "dashu-coach-ai-lessons",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-coach-ai-lessons",
+    "dashu-coach-ai-lessons.bymyway.com",
+    "dashu-coach-ai-lessons.netlify.app",
+    "event.bymyway.com/curated/dashu-coach-ai-lessons",
+    "event.bymyway.com/dashu-coach-ai-lessons"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-11",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "dashu-birthday",
+   "name": "吳大樹生日快樂！｜大樹教練生日感謝｜Suno 創作",
+   "desc": "大樹教練的生日感謝頁：謝謝約 100 位朋友的生日祝福，這首〈吳大樹生日快樂〉是回禮。照片像 KTV 螢幕一樣輪播，歌詞在底下跟著唱。",
+   "url": "https://event.bymyway.com/curated/dashu-birthday/",
+   "repoUrl": "https://github.com/Coach1973/dashu-birthday",
+   "repo": "dashu-birthday",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-birthday",
+    "dashu-birthday.bymyway.com",
+    "dashu-birthday.netlify.app",
+    "event.bymyway.com/curated/dashu-birthday",
+    "event.bymyway.com/dashu-birthday"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-11",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "coach888",
+   "name": "大樹AI作品總覽（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/coach888/",
+   "repoUrl": "https://github.com/Coach1973/coach888",
+   "repo": "coach888",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coach888",
+    "coach888.bymyway.com",
+    "coach888.netlify.app",
+    "event.bymyway.com/coach888",
+    "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-11",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zhi-ming-cai-neng-zhang-yun",
    "name": "知命才能掌運｜姓名學 Rap｜Suno 創作",
    "desc": "一首姓名學 Rap：不用改名換姓，只要正知正見，知命才能掌運。水墨竹林插畫像 KTV 螢幕一樣輪播，歌詞在底下跟著唱。",
@@ -94,24 +305,24 @@
    "aliases": []
   },
   {
-   "id": "yijing-ai-backup",
-   "name": "yijing-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/yijing-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/yijing-ai-backup",
-   "repo": "yijing-ai-backup",
-   "private": true,
+   "id": "zhang-qiongwen",
+   "name": "張瓊文｜把台灣的好，端上桌",
+   "desc": "張瓊文，新唐人電視台《廚娘香Q秀》節目製作人、《美麗心台灣》企劃。從三台時代的導播、製作人，到新唐人影視製作與講座。",
+   "url": "https://event.bymyway.com/curated/zhang-qiongwen/",
+   "repoUrl": "https://github.com/Coach1973/zhang-qiongwen",
+   "repo": "zhang-qiongwen",
+   "private": false,
    "archived": false,
    "keys": [
-    "coach1973.github.io/yijing-ai-backup",
-    "event.bymyway.com/curated/yijing-ai-backup",
-    "event.bymyway.com/yijing-ai-backup",
-    "yijing-ai-backup.bymyway.com",
-    "yijing-ai-backup.netlify.app"
+    "coach1973.github.io/zhang-qiongwen",
+    "event.bymyway.com/curated/zhang-qiongwen",
+    "event.bymyway.com/zhang-qiongwen",
+    "zhang-qiongwen.bymyway.com",
+    "zhang-qiongwen.netlify.app"
    ],
-   "cat": "程式／內部倉庫",
+   "cat": "策展・育",
    "updated": "2026-12-10",
-   "inRegistry": false,
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -213,29 +424,6 @@
    "aliases": []
   },
   {
-   "id": "peipei-ai-backup",
-   "name": "peipei-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
-   "repo": "peipei-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-ai-backup",
-    "event.bymyway.com/curated/peipei-ai-backup",
-    "event.bymyway.com/peipei-ai-backup",
-    "peipei-ai-backup.bymyway.com",
-    "peipei-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-10",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "muse-onboarding",
    "name": "給新 Muse 的交接單｜大樹教練",
    "desc": "",
@@ -307,29 +495,6 @@
    "aliases": []
   },
   {
-   "id": "mac-openclaw-workflows",
-   "name": "mac-openclaw-workflows",
-   "desc": "",
-   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repo": "mac-openclaw-workflows",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/mac-openclaw-workflows",
-    "event.bymyway.com/curated/mac-openclaw-workflows",
-    "event.bymyway.com/mac-openclaw-workflows",
-    "mac-openclaw-workflows.bymyway.com",
-    "mac-openclaw-workflows.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-10",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "liu-guoyuan",
    "name": "劉國元｜安欣理賠顧問團隊代表人——理賠找安欣 有老劉最放心",
    "desc": "劉國元，安欣顧問有限公司代表人、安欣理賠顧問團隊代表人。車禍調解、保險理賠、職災失能、強制險後遺症，幫你把錢算清楚。理賠找安欣，有老劉最放心。",
@@ -371,29 +536,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-10",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "kong-ai-backup",
-   "name": "kong-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/kong-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/kong-ai-backup",
-   "repo": "kong-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/kong-ai-backup",
-    "event.bymyway.com/curated/kong-ai-backup",
-    "event.bymyway.com/kong-ai-backup",
-    "kong-ai-backup.bymyway.com",
-    "kong-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-10",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -445,52 +587,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "dashu-coach-ai-lessons",
-   "name": "dashu-coach-ai-lessons",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repo": "dashu-coach-ai-lessons",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-coach-ai-lessons",
-    "dashu-coach-ai-lessons.bymyway.com",
-    "dashu-coach-ai-lessons.netlify.app",
-    "event.bymyway.com/curated/dashu-coach-ai-lessons",
-    "event.bymyway.com/dashu-coach-ai-lessons"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-10",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "coach888",
-   "name": "大樹AI作品總覽（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/coach888/",
-   "repoUrl": "https://github.com/Coach1973/coach888",
-   "repo": "coach888",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/coach888",
-    "coach888.bymyway.com",
-    "coach888.netlify.app",
-    "event.bymyway.com/coach888",
-    "event.bymyway.com/curated/coach888"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-10",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "chen-junhong-muse",
@@ -1027,31 +1123,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "dashu-birthday",
-   "name": "吳大樹生日快樂！｜大樹教練生日感謝｜Suno 創作",
-   "desc": "大樹教練的生日感謝頁：謝謝約 100 位朋友的生日祝福，這首〈吳大樹生日快樂〉是回禮。照片像 KTV 螢幕一樣輪播，歌詞在底下跟著唱。",
-   "url": "https://event.bymyway.com/curated/dashu-birthday/",
-   "repoUrl": "https://github.com/Coach1973/dashu-birthday",
-   "repo": "dashu-birthday",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-birthday",
-    "dashu-birthday.bymyway.com",
-    "dashu-birthday.netlify.app",
-    "event.bymyway.com/curated/dashu-birthday",
-    "event.bymyway.com/dashu-birthday"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-07",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "zhang-hanyuan-muse",
@@ -4058,29 +4129,6 @@
    "inRegistry": true,
    "delisted": true,
    "unlistedAt": "2026-11-14 19:46",
-   "aliases": []
-  },
-  {
-   "id": "zhang-qiongwen",
-   "name": "張瓊文｜把台灣的好，端上桌",
-   "desc": "張瓊文，新唐人電視台《廚娘香Q秀》節目製作人、《美麗心台灣》企劃。從三台時代的導播、製作人，到新唐人影視製作與講座。",
-   "url": "https://event.bymyway.com/curated/zhang-qiongwen/",
-   "repoUrl": "https://github.com/Coach1973/zhang-qiongwen",
-   "repo": "zhang-qiongwen",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/zhang-qiongwen",
-    "event.bymyway.com/curated/zhang-qiongwen",
-    "event.bymyway.com/zhang-qiongwen",
-    "zhang-qiongwen.bymyway.com",
-    "zhang-qiongwen.netlify.app"
-   ],
-   "cat": "策展・育",
-   "updated": "2026-11-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
    "aliases": []
   },
   {
@@ -9491,5 +9539,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-10T14:42:46Z"
+ "generated": "2026-12-11T20:46:03Z"
 }
