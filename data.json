@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zhenhaisheng-guests",
+   "name": "真海盛分會・每週出席與一對一登記",
+   "desc": "真海盛分會每週三（12/2 起）出席、一對一、咖啡會議開放登記，人人可填、公開透明",
+   "url": "https://github.com/Coach1973/zhenhaisheng-guests",
+   "repoUrl": "https://github.com/Coach1973/zhenhaisheng-guests",
+   "repo": "zhenhaisheng-guests",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhenhaisheng-guests",
+    "event.bymyway.com/curated/zhenhaisheng-guests",
+    "event.bymyway.com/zhenhaisheng-guests",
+    "zhenhaisheng-guests.bymyway.com",
+    "zhenhaisheng-guests.netlify.app"
+   ],
+   "cat": "策展・BNI",
+   "updated": "2026-12-12",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "yijing-ai-backup",
    "name": "yijing-ai-backup",
    "desc": "",
@@ -66,6 +89,54 @@
    "cat": "教練個人創作",
    "updated": "2026-12-12",
    "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reverse-skill",
+   "name": "反向操作技能書｜看到喜歡的網頁，拆解後換成你的產品重做",
+   "desc": "大樹教練的反向操作技能書：把別人網站上的特效拆開、看懂，再換成自己的產品與服務重做。附開工指令、技法庫、製作經驗與交付檢查表。",
+   "url": "https://event.bymyway.com/curated/reverse-skill/",
+   "repoUrl": "https://github.com/Coach1973/reverse-skill",
+   "repo": "reverse-skill",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/reverse-skill",
+    "event.bymyway.com/curated/reverse-skill",
+    "event.bymyway.com/reverse-skill",
+    "reverse-skill.bymyway.com",
+    "reverse-skill.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-12",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "peipei-pc-ai",
+   "name": "peipei-pc-ai",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-pc-ai",
+   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
+   "repo": "peipei-pc-ai",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-pc-ai",
+    "event.bymyway.com/curated/peipei-pc-ai",
+    "event.bymyway.com/peipei-pc-ai",
+    "peipei-pc-ai.bymyway.com",
+    "peipei-pc-ai.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-12",
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -211,6 +282,29 @@
    "aliases": [
     "大教練"
    ]
+  },
+  {
+   "id": "dou-shi-hao-shi-la",
+   "name": "都是好事啦｜兒童合唱｜Suno 創作",
+   "desc": "一首兒童合唱：遇到好事、遇到難事，都是好事。童趣插畫像 KTV 螢幕一樣輪播，歌詞在底下跟著唱。",
+   "url": "https://event.bymyway.com/curated/dou-shi-hao-shi-la/",
+   "repoUrl": "https://github.com/Coach1973/dou-shi-hao-shi-la",
+   "repo": "dou-shi-hao-shi-la",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dou-shi-hao-shi-la",
+    "dou-shi-hao-shi-la.bymyway.com",
+    "dou-shi-hao-shi-la.netlify.app",
+    "event.bymyway.com/curated/dou-shi-hao-shi-la",
+    "event.bymyway.com/dou-shi-hao-shi-la"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-12",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "dashu-coach-ai-lessons",
@@ -465,54 +559,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-10",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "reverse-skill",
-   "name": "反向操作技能書｜看到喜歡的網頁，拆解後換成你的產品重做",
-   "desc": "大樹教練的反向操作技能書：把別人網站上的特效拆開、看懂，再換成自己的產品與服務重做。附開工指令、技法庫、製作經驗與交付檢查表。",
-   "url": "https://event.bymyway.com/curated/reverse-skill/",
-   "repoUrl": "https://github.com/Coach1973/reverse-skill",
-   "repo": "reverse-skill",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/reverse-skill",
-    "event.bymyway.com/curated/reverse-skill",
-    "event.bymyway.com/reverse-skill",
-    "reverse-skill.bymyway.com",
-    "reverse-skill.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-10",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
-   "id": "peipei-pc-ai",
-   "name": "peipei-pc-ai",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-pc-ai",
-   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
-   "repo": "peipei-pc-ai",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-pc-ai",
-    "event.bymyway.com/curated/peipei-pc-ai",
-    "event.bymyway.com/peipei-pc-ai",
-    "peipei-pc-ai.bymyway.com",
-    "peipei-pc-ai.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-10",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -9583,30 +9629,7 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "reg:zhenhaisheng-guests",
-   "name": "真海盛分會・每週出席與一對一登記",
-   "desc": "真海盛分會每週三（12/2 起）出席、一對一、咖啡會議開放登記，人人可填、公開透明",
-   "url": "",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/zhenhaisheng-guests",
-    "event.bymyway.com/curated/zhenhaisheng-guests",
-    "event.bymyway.com/zhenhaisheng-guests",
-    "zhenhaisheng-guests.bymyway.com",
-    "zhenhaisheng-guests.netlify.app"
-   ],
-   "cat": "策展・BNI",
-   "updated": "",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   }
  ],
- "generated": "2026-12-12T05:19:04Z"
+ "generated": "2026-12-12T11:52:05Z"
 }
