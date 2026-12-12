@@ -164,8 +164,8 @@
   },
   {
    "id": "jarvis-blueprint",
-   "name": "大樹教練・賈維斯聯動系統藍圖與互動體驗原型",
-   "desc": "大樹教練・賈維斯聯動系統藍圖與互動體驗原型",
+   "name": "大樹教練・賈維斯聯動系統計劃書（計畫書）與互動藍圖",
+   "desc": "大樹教練・賈維斯聯動系統計劃書（計畫書）與互動藍圖",
    "url": "https://coach1973.github.io/jarvis-blueprint/",
    "repoUrl": "https://github.com/Coach1973/jarvis-blueprint",
    "repo": "jarvis-blueprint",
@@ -9583,7 +9583,30 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "reg:zhenhaisheng-guests",
+   "name": "真海盛分會・每週出席與一對一登記",
+   "desc": "真海盛分會每週三（12/2 起）出席、一對一、咖啡會議開放登記，人人可填、公開透明",
+   "url": "",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhenhaisheng-guests",
+    "event.bymyway.com/curated/zhenhaisheng-guests",
+    "event.bymyway.com/zhenhaisheng-guests",
+    "zhenhaisheng-guests.bymyway.com",
+    "zhenhaisheng-guests.netlify.app"
+   ],
+   "cat": "策展・BNI",
+   "updated": "",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   }
  ],
- "generated": "2026-12-12T04:39:31Z"
+ "generated": "2026-12-12T05:19:04Z"
 }
