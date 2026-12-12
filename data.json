@@ -94,6 +94,29 @@
    "aliases": []
   },
   {
+   "id": "tainan-shangquan",
+   "name": "大臺南商圈整合計劃 · 大台南策展中心",
+   "desc": "",
+   "url": "https://event.bymyway.com/tainan-shangquan/",
+   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
+   "repo": "tainan-shangquan",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tainan-shangquan",
+    "event.bymyway.com/curated/tainan-shangquan",
+    "event.bymyway.com/tainan-shangquan",
+    "tainan-shangquan.bymyway.com",
+    "tainan-shangquan.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-12",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "reverse-skill",
    "name": "反向操作技能書｜看到喜歡的網頁，拆解後換成你的產品重做",
    "desc": "大樹教練的反向操作技能書：把別人網站上的特效拆開、看懂，再換成自己的產品與服務重做。附開工指令、技法庫、製作經驗與交付檢查表。",
@@ -206,6 +229,29 @@
    "cat": "程式／內部倉庫",
    "updated": "2026-12-12",
    "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "liujing-shop",
+   "name": "六淨山房・知事官邸｜線上選購與預約",
+   "desc": "六淨山房・知事官邸：在台南市定古蹟裡品茶、用餐、預約古蹟茶席。線上選購茶品、甜點與超級萃萃茶設備，預約早午餐、下午茶、官邸東宮宴與品牌會客廳。",
+   "url": "https://event.bymyway.com/curated/liujing-shop/",
+   "repoUrl": "https://github.com/Coach1973/liujing-shop",
+   "repo": "liujing-shop",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/liujing-shop",
+    "event.bymyway.com/curated/liujing-shop",
+    "event.bymyway.com/liujing-shop",
+    "liujing-shop.bymyway.com",
+    "liujing-shop.netlify.app"
+   ],
+   "cat": "策展・食",
+   "updated": "2026-12-12",
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -1097,29 +1143,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-07",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "tainan-shangquan",
-   "name": "大臺南商圈整合計劃 · 大台南策展中心",
-   "desc": "",
-   "url": "https://event.bymyway.com/tainan-shangquan/",
-   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
-   "repo": "tainan-shangquan",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tainan-shangquan",
-    "event.bymyway.com/curated/tainan-shangquan",
-    "event.bymyway.com/tainan-shangquan",
-    "tainan-shangquan.bymyway.com",
-    "tainan-shangquan.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-07",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -9631,5 +9654,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-12T11:52:05Z"
+ "generated": "2026-12-12T13:49:22Z"
 }
