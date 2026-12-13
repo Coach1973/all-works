@@ -2,29 +2,6 @@
  "owner": "Coach1973",
  "items": [
   {
-   "id": "zhenhaisheng-guests",
-   "name": "真海盛分會・每週出席與一對一登記",
-   "desc": "真海盛分會每週三（12/2 起）出席、一對一、咖啡會議開放登記，人人可填、公開透明",
-   "url": "https://github.com/Coach1973/zhenhaisheng-guests",
-   "repoUrl": "https://github.com/Coach1973/zhenhaisheng-guests",
-   "repo": "zhenhaisheng-guests",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/zhenhaisheng-guests",
-    "event.bymyway.com/curated/zhenhaisheng-guests",
-    "event.bymyway.com/zhenhaisheng-guests",
-    "zhenhaisheng-guests.bymyway.com",
-    "zhenhaisheng-guests.netlify.app"
-   ],
-   "cat": "策展・BNI",
-   "updated": "2026-12-12",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "yijing-ai-backup",
    "name": "yijing-ai-backup",
    "desc": "",
@@ -41,7 +18,7 @@
     "yijing-ai-backup.netlify.app"
    ],
    "cat": "程式／內部倉庫",
-   "updated": "2026-12-12",
+   "updated": "2026-12-13",
    "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
@@ -64,6 +41,169 @@
     "xmas-gift-live.netlify.app"
    ],
    "cat": "教練個人創作",
+   "updated": "2026-12-13",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "top-assistant-ai",
+   "name": "零基礎養出頂級 AI 特助｜大樹教練《特助心法 21 守則》線上實戰課",
+   "desc": "專為零基礎企業主與職場人設計：不必懂程式，30 秒免費領取《特助心法 21 守則》植入 Muse、小龍蝦與赫米斯，90 分鐘線上實戰課帶你讓 AI 聽懂人話、自動把事辦好。",
+   "url": "https://event.bymyway.com/curated/top-assistant-ai/",
+   "repoUrl": "https://github.com/Coach1973/top-assistant-ai",
+   "repo": "top-assistant-ai",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/top-assistant-ai",
+    "event.bymyway.com/curated/top-assistant-ai",
+    "event.bymyway.com/top-assistant-ai",
+    "top-assistant-ai.bymyway.com",
+    "top-assistant-ai.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-13",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "peipei-ai-backup",
+   "name": "peipei-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
+   "repo": "peipei-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-ai-backup",
+    "event.bymyway.com/curated/peipei-ai-backup",
+    "event.bymyway.com/peipei-ai-backup",
+    "peipei-ai-backup.bymyway.com",
+    "peipei-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-13",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "mac-openclaw-workflows",
+   "name": "mac-openclaw-workflows",
+   "desc": "",
+   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repo": "mac-openclaw-workflows",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/mac-openclaw-workflows",
+    "event.bymyway.com/curated/mac-openclaw-workflows",
+    "event.bymyway.com/mac-openclaw-workflows",
+    "mac-openclaw-workflows.bymyway.com",
+    "mac-openclaw-workflows.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-13",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "kong-ai-backup",
+   "name": "kong-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/kong-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/kong-ai-backup",
+   "repo": "kong-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/kong-ai-backup",
+    "event.bymyway.com/curated/kong-ai-backup",
+    "event.bymyway.com/kong-ai-backup",
+    "kong-ai-backup.bymyway.com",
+    "kong-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-13",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "dashu-coach-ai-lessons",
+   "name": "dashu-coach-ai-lessons",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repo": "dashu-coach-ai-lessons",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-coach-ai-lessons",
+    "dashu-coach-ai-lessons.bymyway.com",
+    "dashu-coach-ai-lessons.netlify.app",
+    "event.bymyway.com/curated/dashu-coach-ai-lessons",
+    "event.bymyway.com/dashu-coach-ai-lessons"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-13",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "coach888",
+   "name": "大樹AI作品總覽（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/coach888/",
+   "repoUrl": "https://github.com/Coach1973/coach888",
+   "repo": "coach888",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coach888",
+    "coach888.bymyway.com",
+    "coach888.netlify.app",
+    "event.bymyway.com/coach888",
+    "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-13",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "zhenhaisheng-guests",
+   "name": "真海盛分會・每週出席與一對一登記",
+   "desc": "真海盛分會每週三（12/2 起）出席、一對一、咖啡會議開放登記，人人可填、公開透明",
+   "url": "https://github.com/Coach1973/zhenhaisheng-guests",
+   "repoUrl": "https://github.com/Coach1973/zhenhaisheng-guests",
+   "repo": "zhenhaisheng-guests",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhenhaisheng-guests",
+    "event.bymyway.com/curated/zhenhaisheng-guests",
+    "event.bymyway.com/zhenhaisheng-guests",
+    "zhenhaisheng-guests.bymyway.com",
+    "zhenhaisheng-guests.netlify.app"
+   ],
+   "cat": "策展・BNI",
    "updated": "2026-12-12",
    "inRegistry": true,
    "delisted": false,
@@ -165,29 +305,6 @@
    "aliases": []
   },
   {
-   "id": "peipei-ai-backup",
-   "name": "peipei-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
-   "repo": "peipei-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-ai-backup",
-    "event.bymyway.com/curated/peipei-ai-backup",
-    "event.bymyway.com/peipei-ai-backup",
-    "peipei-ai-backup.bymyway.com",
-    "peipei-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-12",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "online-seminar",
    "name": "世界級打法線上座談會｜每週二、四晚上 8 點線上見",
    "desc": "每週二、四晚上 8 點，線上座談會。跟大樹教練用一套世界級的遊戲規則、世界級的打法，快速連結各領域優秀的人，壯大你的事業。免費參加。",
@@ -211,29 +328,6 @@
    "aliases": []
   },
   {
-   "id": "mac-openclaw-workflows",
-   "name": "mac-openclaw-workflows",
-   "desc": "",
-   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repo": "mac-openclaw-workflows",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/mac-openclaw-workflows",
-    "event.bymyway.com/curated/mac-openclaw-workflows",
-    "event.bymyway.com/mac-openclaw-workflows",
-    "mac-openclaw-workflows.bymyway.com",
-    "mac-openclaw-workflows.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-12",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "liujing-shop",
    "name": "六淨山房・知事官邸｜線上選購與預約",
    "desc": "六淨山房・知事官邸：在台南市定古蹟裡品茶、用餐、預約古蹟茶席。線上選購茶品、甜點與超級萃萃茶設備，預約早午餐、下午茶、官邸東宮宴與品牌會客廳。",
@@ -252,29 +346,6 @@
    "cat": "策展・食",
    "updated": "2026-12-12",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "kong-ai-backup",
-   "name": "kong-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/kong-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/kong-ai-backup",
-   "repo": "kong-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/kong-ai-backup",
-    "event.bymyway.com/curated/kong-ai-backup",
-    "event.bymyway.com/kong-ai-backup",
-    "kong-ai-backup.bymyway.com",
-    "kong-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-12",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -348,52 +419,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-12",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "dashu-coach-ai-lessons",
-   "name": "dashu-coach-ai-lessons",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repo": "dashu-coach-ai-lessons",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-coach-ai-lessons",
-    "dashu-coach-ai-lessons.bymyway.com",
-    "dashu-coach-ai-lessons.netlify.app",
-    "event.bymyway.com/curated/dashu-coach-ai-lessons",
-    "event.bymyway.com/dashu-coach-ai-lessons"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-12",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "coach888",
-   "name": "大樹AI作品總覽（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/coach888/",
-   "repoUrl": "https://github.com/Coach1973/coach888",
-   "repo": "coach888",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/coach888",
-    "coach888.bymyway.com",
-    "coach888.netlify.app",
-    "event.bymyway.com/coach888",
-    "event.bymyway.com/curated/coach888"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-12",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -9654,5 +9679,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-12T13:49:22Z"
+ "generated": "2026-12-13T04:32:16Z"
 }
