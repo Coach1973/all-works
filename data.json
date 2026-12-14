@@ -2,6 +2,31 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "dashu-quotes-dec",
+   "name": "大樹教練十二月語錄",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/dashu-quotes-dec/",
+   "repoUrl": "https://github.com/Coach1973/dashu-quotes-dec",
+   "repo": "dashu-quotes-dec",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-quotes-dec",
+    "dashu-quotes-dec.bymyway.com",
+    "dashu-quotes-dec.netlify.app",
+    "event.bymyway.com/curated/dashu-quotes-dec",
+    "event.bymyway.com/dashu-quotes-dec"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-15",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "yijing-ai-backup",
    "name": "yijing-ai-backup",
    "desc": "",
@@ -48,6 +73,75 @@
    "aliases": [
     "大教練"
    ]
+  },
+  {
+   "id": "tainan-shangquan",
+   "name": "大臺南商圈整合計劃 · 大台南策展中心",
+   "desc": "",
+   "url": "https://event.bymyway.com/tainan-shangquan/",
+   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
+   "repo": "tainan-shangquan",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tainan-shangquan",
+    "event.bymyway.com/curated/tainan-shangquan",
+    "event.bymyway.com/tainan-shangquan",
+    "tainan-shangquan.bymyway.com",
+    "tainan-shangquan.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-14",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "tainan-calender",
+   "name": "2026 全年度行事曆",
+   "desc": "",
+   "url": "https://event.bymyway.com/tainan-calender/",
+   "repoUrl": "https://github.com/Coach1973/tainan-calender",
+   "repo": "tainan-calender",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tainan-calender",
+    "event.bymyway.com/curated/tainan-calender",
+    "event.bymyway.com/tainan-calender",
+    "tainan-calender.bymyway.com",
+    "tainan-calender.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-14",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "rs-demo",
+   "name": "反向技能書 14 招示範",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/rs-demo/",
+   "repoUrl": "https://github.com/Coach1973/rs-demo",
+   "repo": "rs-demo",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/rs-demo",
+    "event.bymyway.com/curated/rs-demo",
+    "event.bymyway.com/rs-demo",
+    "rs-demo.bymyway.com",
+    "rs-demo.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-14",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "peipei-ai-backup",
@@ -110,6 +204,79 @@
     "event.bymyway.com/kong-ai-backup",
     "kong-ai-backup.bymyway.com",
     "kong-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-14",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "jarvis-orb",
+   "name": "賈維斯星球",
+   "desc": "大樹教練的 AI 分身、工作系統與人脈，串成一顆可轉動、可點選的 3D 星球。",
+   "url": "https://event.bymyway.com/curated/jarvis-orb/",
+   "repoUrl": "https://github.com/Coach1973/jarvis-orb",
+   "repo": "jarvis-orb",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/jarvis-orb",
+    "event.bymyway.com/curated/jarvis-orb",
+    "event.bymyway.com/jarvis-orb",
+    "jarvis-orb.bymyway.com",
+    "jarvis-orb.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-14",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "jarvis-blueprint",
+   "name": "大樹教練・賈維斯聯動系統計劃書（計畫書）與互動藍圖",
+   "desc": "大樹教練・賈維斯聯動系統計劃書（計畫書）與互動藍圖",
+   "url": "https://coach1973.github.io/jarvis-blueprint/",
+   "repoUrl": "https://github.com/Coach1973/jarvis-blueprint",
+   "repo": "jarvis-blueprint",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/jarvis-blueprint",
+    "event.bymyway.com/curated/jarvis-blueprint",
+    "event.bymyway.com/jarvis-blueprint",
+    "jarvis-blueprint.bymyway.com",
+    "jarvis-blueprint.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-14",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "hermes-h-workspace",
+   "name": "hermes-h-workspace",
+   "desc": "",
+   "url": "https://github.com/Coach1973/hermes-h-workspace",
+   "repoUrl": "https://github.com/Coach1973/hermes-h-workspace",
+   "repo": "hermes-h-workspace",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/hermes-h-workspace",
+    "event.bymyway.com/curated/hermes-h-workspace",
+    "event.bymyway.com/hermes-h-workspace",
+    "hermes-h-workspace.bymyway.com",
+    "hermes-h-workspace.netlify.app"
    ],
    "cat": "程式／內部倉庫",
    "updated": "2026-12-14",
@@ -190,6 +357,29 @@
    "aliases": []
   },
   {
+   "id": "bni-dna",
+   "name": "大台南南區 DnA 團隊戰情儀表板",
+   "desc": "",
+   "url": "https://coach1973.github.io/bni-dna/",
+   "repoUrl": "https://github.com/Coach1973/bni-dna",
+   "repo": "bni-dna",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "bni-dna.bymyway.com",
+    "bni-dna.netlify.app",
+    "coach1973.github.io/bni-dna",
+    "event.bymyway.com/bni-dna",
+    "event.bymyway.com/curated/bni-dna"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-14",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "bni-ai-plan",
    "name": "大樹教練 BNI 事業規劃與真 AI 線上團隊作戰室",
    "desc": "大樹教練 BNI 事業規劃與真 AI 線上團隊作戰室",
@@ -204,6 +394,79 @@
     "coach1973.github.io/bni-ai-plan",
     "event.bymyway.com/bni-ai-plan",
     "event.bymyway.com/curated/bni-ai-plan"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-14",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "bigtree-web-guide",
+   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "url": "https://coach1973.github.io/bigtree-web-guide/",
+   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
+   "repo": "bigtree-web-guide",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "bigtree-web-guide.bymyway.com",
+    "bigtree-web-guide.netlify.app",
+    "coach1973.github.io/bigtree-web-guide",
+    "event.bymyway.com/bigtree-web-guide",
+    "event.bymyway.com/curated/bigtree-web-guide"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-14",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "all-works",
+   "name": "完整作品一覽（教練自用清單，noindex）",
+   "desc": "完整作品一覽（教練自用清單，noindex）",
+   "url": "https://coach1973.github.io/all-works/",
+   "repoUrl": "https://github.com/Coach1973/all-works",
+   "repo": "all-works",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "all-works.bymyway.com",
+    "all-works.netlify.app",
+    "coach1973.github.io/all-works",
+    "event.bymyway.com/all-works",
+    "event.bymyway.com/curated/all-works"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-14",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "ai-go",
+   "name": "🌳 大樹教練 AI 特助心法 — 一鍵注入任何 AI（Claude/ChatGPT/Gemini/Grok）",
+   "desc": "🌳 大樹教練 AI 特助心法 — 一鍵注入任何 AI（Claude/ChatGPT/Gemini/Grok）",
+   "url": "https://coach1973.github.io/ai-go/",
+   "repoUrl": "https://github.com/Coach1973/ai-go",
+   "repo": "ai-go",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "ai-go.bymyway.com",
+    "ai-go.netlify.app",
+    "coach1973.github.io/ai-go",
+    "event.bymyway.com/ai-go",
+    "event.bymyway.com/curated/ai-go"
    ],
    "cat": "GitHub 網頁",
    "updated": "2026-12-14",
@@ -288,29 +551,6 @@
    ]
   },
   {
-   "id": "all-works",
-   "name": "完整作品一覽（教練自用清單，noindex）",
-   "desc": "完整作品一覽（教練自用清單，noindex）",
-   "url": "https://coach1973.github.io/all-works/",
-   "repoUrl": "https://github.com/Coach1973/all-works",
-   "repo": "all-works",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "all-works.bymyway.com",
-    "all-works.netlify.app",
-    "coach1973.github.io/all-works",
-    "event.bymyway.com/all-works",
-    "event.bymyway.com/curated/all-works"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-13",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "zhenhaisheng-guests",
    "name": "真海盛分會・每週出席與一對一登記",
    "desc": "真海盛分會每週三（12/2 起）出席、一對一、咖啡會議開放登記，人人可填、公開透明",
@@ -352,29 +592,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-12",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "tainan-shangquan",
-   "name": "大臺南商圈整合計劃 · 大台南策展中心",
-   "desc": "",
-   "url": "https://event.bymyway.com/tainan-shangquan/",
-   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
-   "repo": "tainan-shangquan",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tainan-shangquan",
-    "event.bymyway.com/curated/tainan-shangquan",
-    "event.bymyway.com/tainan-shangquan",
-    "tainan-shangquan.bymyway.com",
-    "tainan-shangquan.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-12",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -472,31 +689,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "jarvis-blueprint",
-   "name": "大樹教練・賈維斯聯動系統計劃書（計畫書）與互動藍圖",
-   "desc": "大樹教練・賈維斯聯動系統計劃書（計畫書）與互動藍圖",
-   "url": "https://coach1973.github.io/jarvis-blueprint/",
-   "repoUrl": "https://github.com/Coach1973/jarvis-blueprint",
-   "repo": "jarvis-blueprint",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/jarvis-blueprint",
-    "event.bymyway.com/curated/jarvis-blueprint",
-    "event.bymyway.com/jarvis-blueprint",
-    "jarvis-blueprint.bymyway.com",
-    "jarvis-blueprint.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-12",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "dou-shi-hao-shi-la",
@@ -896,31 +1088,6 @@
    "aliases": []
   },
   {
-   "id": "bigtree-web-guide",
-   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "url": "https://coach1973.github.io/bigtree-web-guide/",
-   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
-   "repo": "bigtree-web-guide",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "bigtree-web-guide.bymyway.com",
-    "bigtree-web-guide.netlify.app",
-    "coach1973.github.io/bigtree-web-guide",
-    "event.bymyway.com/bigtree-web-guide",
-    "event.bymyway.com/curated/bigtree-web-guide"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-10",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "zoom-beginner-guide",
    "name": "第一次用 Zoom？三分鐘就上手｜新手說明書",
    "desc": "第一次用 Zoom 的新手說明書：Zoom 是什麼、怎麼下載、怎麼加入會議、會議中六個按鈕怎麼用，全部用白話講清楚。",
@@ -1036,31 +1203,6 @@
    "aliases": []
   },
   {
-   "id": "jarvis-orb",
-   "name": "賈維斯星球",
-   "desc": "大樹教練的 AI 分身、工作系統與人脈，串成一顆可轉動、可點選的 3D 星球。",
-   "url": "https://event.bymyway.com/curated/jarvis-orb/",
-   "repoUrl": "https://github.com/Coach1973/jarvis-orb",
-   "repo": "jarvis-orb",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/jarvis-orb",
-    "event.bymyway.com/curated/jarvis-orb",
-    "event.bymyway.com/jarvis-orb",
-    "jarvis-orb.bymyway.com",
-    "jarvis-orb.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-09",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "fan-yiteng",
    "name": "范奕騰 Ian Fan｜政府資源煉金師",
    "desc": "范奕騰，財務金融博士、商業創新顧問。資金、政府資源、商業模式，一次看懂，一路陪到成果。",
@@ -1131,29 +1273,6 @@
    "aliases": []
   },
   {
-   "id": "tainan-calender",
-   "name": "2026 全年度行事曆",
-   "desc": "",
-   "url": "https://event.bymyway.com/tainan-calender/",
-   "repoUrl": "https://github.com/Coach1973/tainan-calender",
-   "repo": "tainan-calender",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tainan-calender",
-    "event.bymyway.com/curated/tainan-calender",
-    "event.bymyway.com/tainan-calender",
-    "tainan-calender.bymyway.com",
-    "tainan-calender.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-08",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "bni-feedback",
    "name": "BNI 分會・來賓回饋分享表",
    "desc": "感謝您今天來到 BNI 分會。用手機點一點，約 2 分鐘，就能留下您的回饋，也看見您想去的 B 點。",
@@ -1175,31 +1294,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "ai-go",
-   "name": "🌳 大樹教練 AI 特助心法 — 一鍵注入任何 AI（Claude/ChatGPT/Gemini/Grok）",
-   "desc": "🌳 大樹教練 AI 特助心法 — 一鍵注入任何 AI（Claude/ChatGPT/Gemini/Grok）",
-   "url": "https://coach1973.github.io/ai-go/",
-   "repoUrl": "https://github.com/Coach1973/ai-go",
-   "repo": "ai-go",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "ai-go.bymyway.com",
-    "ai-go.netlify.app",
-    "coach1973.github.io/ai-go",
-    "event.bymyway.com/ai-go",
-    "event.bymyway.com/curated/ai-go"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-08",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "_archived_bni-feedback-2",
@@ -2156,29 +2250,6 @@
    "cat": "GitHub 網頁",
    "updated": "2026-12-01",
    "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "rs-demo",
-   "name": "反向技能書 14 招示範",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/rs-demo/",
-   "repoUrl": "https://github.com/Coach1973/rs-demo",
-   "repo": "rs-demo",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/rs-demo",
-    "event.bymyway.com/curated/rs-demo",
-    "event.bymyway.com/rs-demo",
-    "rs-demo.bymyway.com",
-    "rs-demo.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-01",
-   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -5731,29 +5802,6 @@
    "aliases": []
   },
   {
-   "id": "bni-dna",
-   "name": "大台南南區 DnA 團隊戰情儀表板",
-   "desc": "",
-   "url": "https://coach1973.github.io/bni-dna/",
-   "repoUrl": "https://github.com/Coach1973/bni-dna",
-   "repo": "bni-dna",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "bni-dna.bymyway.com",
-    "bni-dna.netlify.app",
-    "coach1973.github.io/bni-dna",
-    "event.bymyway.com/bni-dna",
-    "event.bymyway.com/curated/bni-dna"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-11-11",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "salina-hong",
    "name": "洪繡巒老師 Salina Hong｜歐遊女王・國際管理與禮儀專家",
    "desc": "洪繡巒老師（Salina Hong）：國際管理專家、國際禮儀形象專家、旅遊美食作家，足跡遍及全球 90 國，著作 60 餘本，首屆 Skålité 國際獎「旅遊故事敘事與數位影響力獎」得主。",
@@ -8019,29 +8067,6 @@
    "aliases": []
   },
   {
-   "id": "hermes-h-workspace",
-   "name": "hermes-h-workspace",
-   "desc": "",
-   "url": "https://github.com/Coach1973/hermes-h-workspace",
-   "repoUrl": "https://github.com/Coach1973/hermes-h-workspace",
-   "repo": "hermes-h-workspace",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/hermes-h-workspace",
-    "event.bymyway.com/curated/hermes-h-workspace",
-    "event.bymyway.com/hermes-h-workspace",
-    "hermes-h-workspace.bymyway.com",
-    "hermes-h-workspace.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-09-26",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "ai-application-submission-package-20260923",
    "name": "模型推論類申請完整送件包｜統編 42924069",
    "desc": "",
@@ -9729,5 +9754,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-14T05:07:39Z"
+ "generated": "2026-12-14T18:01:25Z"
 }
