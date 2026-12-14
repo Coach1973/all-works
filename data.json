@@ -2,6 +2,31 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "dec-2026-distill-antigravity",
+   "name": "2026年12月・大樹教練真實原話深度提煉報告｜Antigravity 盲測成績單",
+   "desc": "2026年12月1日至15日大樹教練436則真實原話深度提煉：六大核心思維一字不改金句、反推AI十大盲點、八大演講比喻金礦與真實數據圖表。",
+   "url": "https://event.bymyway.com/curated/dec-2026-distill-antigravity/",
+   "repoUrl": "https://github.com/Coach1973/dec-2026-distill-antigravity",
+   "repo": "dec-2026-distill-antigravity",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dec-2026-distill-antigravity",
+    "dec-2026-distill-antigravity.bymyway.com",
+    "dec-2026-distill-antigravity.netlify.app",
+    "event.bymyway.com/curated/dec-2026-distill-antigravity",
+    "event.bymyway.com/dec-2026-distill-antigravity"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-15",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "dashu-quotes-dec",
    "name": "大樹教練十二月語錄",
    "desc": "",
@@ -9754,5 +9779,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-14T18:01:25Z"
+ "generated": "2026-12-14T18:13:22Z"
 }
