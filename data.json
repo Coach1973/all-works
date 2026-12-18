@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zhen-ai-summit",
+   "name": "真 AI 線上峰會 — 真 AI 線上團隊．商業導師席",
+   "desc": "真 AI 線上峰會：十六位顧問，一整套團隊技能。這裡沒有競爭，卻能讓您擁有無與倫比的商務競爭力。點進去，就能認識每一位顧問。",
+   "url": "https://event.bymyway.com/curated/zhen-ai-summit/",
+   "repoUrl": "https://github.com/Coach1973/zhen-ai-summit",
+   "repo": "zhen-ai-summit",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhen-ai-summit",
+    "event.bymyway.com/curated/zhen-ai-summit",
+    "event.bymyway.com/zhen-ai-summit",
+    "zhen-ai-summit.bymyway.com",
+    "zhen-ai-summit.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-18",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "yijing-ai-backup",
    "name": "yijing-ai-backup",
    "desc": "",
@@ -48,6 +71,29 @@
    "aliases": [
     "大教練"
    ]
+  },
+  {
+   "id": "tainan-shangquan",
+   "name": "大臺南商圈整合計劃 · 大台南策展中心",
+   "desc": "",
+   "url": "https://event.bymyway.com/tainan-shangquan/",
+   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
+   "repo": "tainan-shangquan",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tainan-shangquan",
+    "event.bymyway.com/curated/tainan-shangquan",
+    "event.bymyway.com/tainan-shangquan",
+    "tainan-shangquan.bymyway.com",
+    "tainan-shangquan.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-18",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "peipei-ai-backup",
@@ -144,6 +190,54 @@
    "aliases": []
   },
   {
+   "id": "jiayang-info",
+   "name": "嘉陽資訊｜社區寬頻・在地 26 年的社區網路管家",
+   "desc": "嘉陽資訊社區寬頻，服務雲林、嘉義、台南、彰化、台中。住戶省錢、管委會省事、尖峰穩定有人負責。",
+   "url": "https://event.bymyway.com/curated/jiayang-info/",
+   "repoUrl": "https://github.com/Coach1973/jiayang-info",
+   "repo": "jiayang-info",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/jiayang-info",
+    "event.bymyway.com/curated/jiayang-info",
+    "event.bymyway.com/jiayang-info",
+    "jiayang-info.bymyway.com",
+    "jiayang-info.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-18",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "go",
+   "name": "大樹入口",
+   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
+   "url": "https://event.bymyway.com/curated/go/",
+   "repoUrl": "https://github.com/Coach1973/go",
+   "repo": "go",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/go",
+    "event.bymyway.com/curated/go",
+    "event.bymyway.com/go",
+    "go.bymyway.com",
+    "go.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-18",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "dashu-coach-ai-lessons",
    "name": "dashu-coach-ai-lessons",
    "desc": "",
@@ -236,6 +330,29 @@
    "aliases": [
     "大教練"
    ]
+  },
+  {
+   "id": "all-works",
+   "name": "完整作品一覽（教練自用清單，noindex）",
+   "desc": "完整作品一覽（教練自用清單，noindex）",
+   "url": "https://coach1973.github.io/all-works/",
+   "repoUrl": "https://github.com/Coach1973/all-works",
+   "repo": "all-works",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "all-works.bymyway.com",
+    "all-works.netlify.app",
+    "coach1973.github.io/all-works",
+    "event.bymyway.com/all-works",
+    "event.bymyway.com/curated/all-works"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-18",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "zhenhaisheng-guests",
@@ -380,31 +497,6 @@
    "aliases": []
   },
   {
-   "id": "go",
-   "name": "大樹入口",
-   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
-   "url": "https://event.bymyway.com/curated/go/",
-   "repoUrl": "https://github.com/Coach1973/go",
-   "repo": "go",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/go",
-    "event.bymyway.com/curated/go",
-    "event.bymyway.com/go",
-    "go.bymyway.com",
-    "go.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-16",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "dashu-quotes-dec",
    "name": "大樹教練十二月語錄",
    "desc": "",
@@ -428,29 +520,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "all-works",
-   "name": "完整作品一覽（教練自用清單，noindex）",
-   "desc": "完整作品一覽（教練自用清單，noindex）",
-   "url": "https://coach1973.github.io/all-works/",
-   "repoUrl": "https://github.com/Coach1973/all-works",
-   "repo": "all-works",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "all-works.bymyway.com",
-    "all-works.netlify.app",
-    "coach1973.github.io/all-works",
-    "event.bymyway.com/all-works",
-    "event.bymyway.com/curated/all-works"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-16",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "skyteam",
@@ -524,29 +593,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "tainan-shangquan",
-   "name": "大臺南商圈整合計劃 · 大台南策展中心",
-   "desc": "",
-   "url": "https://event.bymyway.com/tainan-shangquan/",
-   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
-   "repo": "tainan-shangquan",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tainan-shangquan",
-    "event.bymyway.com/curated/tainan-shangquan",
-    "event.bymyway.com/tainan-shangquan",
-    "tainan-shangquan.bymyway.com",
-    "tainan-shangquan.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-14",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "tainan-calender",
@@ -3425,29 +3471,6 @@
    ],
    "cat": "策展・樂",
    "updated": "2026-11-25",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "zhen-ai-summit",
-   "name": "真 AI 線上峰會 — 真 AI 線上團隊．商業導師席",
-   "desc": "真 AI 線上峰會：十六位顧問，一整套團隊技能。這裡沒有競爭，卻能讓您擁有無與倫比的商務競爭力。點進去，就能認識每一位顧問。",
-   "url": "https://event.bymyway.com/curated/zhen-ai-summit/",
-   "repoUrl": "https://github.com/Coach1973/zhen-ai-summit",
-   "repo": "zhen-ai-summit",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/zhen-ai-summit",
-    "event.bymyway.com/curated/zhen-ai-summit",
-    "event.bymyway.com/zhen-ai-summit",
-    "zhen-ai-summit.bymyway.com",
-    "zhen-ai-summit.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-23",
    "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
@@ -9825,5 +9848,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-18T06:26:40Z"
+ "generated": "2026-12-18T09:33:35Z"
 }
