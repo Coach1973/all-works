@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zhan-xiangqin-muse",
+   "name": "詹翔欽 虎克船長｜逆風也能啟航",
+   "desc": "詹翔欽，外號虎克船長，新竹新埔人。翔琪檸檬茶（虎克茶）創辦人、生命教育講師、自媒體創作者。演講逾千場的生命教育講師。",
+   "url": "https://event.bymyway.com/curated/zhan-xiangqin-muse/",
+   "repoUrl": "https://github.com/Coach1973/zhan-xiangqin-muse",
+   "repo": "zhan-xiangqin-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhan-xiangqin-muse",
+    "event.bymyway.com/curated/zhan-xiangqin-muse",
+    "event.bymyway.com/zhan-xiangqin-muse",
+    "zhan-xiangqin-muse.bymyway.com",
+    "zhan-xiangqin-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "dppa-assets",
    "name": "DPPA 圖片庫",
    "desc": "",
@@ -9894,5 +9917,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-18T17:43:26Z"
+ "generated": "2026-12-18T18:05:25Z"
 }
