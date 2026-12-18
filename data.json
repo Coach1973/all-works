@@ -238,6 +238,29 @@
    ]
   },
   {
+   "id": "dppa-assoc",
+   "name": "數位產品護照管理協會 DPPA Taiwan｜連結台灣與歐盟，接軌 DPP 新時代",
+   "desc": "數位產品護照管理協會（DPPA Taiwan）：連結台灣與歐盟，接軌 DPP 新時代。協助台灣供應鏈因應歐盟 ESPR、電池護照與 DPP 標準，把合規變成競爭力。",
+   "url": "https://event.bymyway.com/curated/dppa-assoc/",
+   "repoUrl": "https://github.com/Coach1973/dppa-assoc",
+   "repo": "dppa-assoc",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dppa-assoc",
+    "dppa-assoc.bymyway.com",
+    "dppa-assoc.netlify.app",
+    "event.bymyway.com/curated/dppa-assoc",
+    "event.bymyway.com/dppa-assoc"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-18",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "dashu-coach-ai-lessons",
    "name": "dashu-coach-ai-lessons",
    "desc": "",
@@ -9848,5 +9871,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-18T09:33:35Z"
+ "generated": "2026-12-18T15:57:16Z"
 }
