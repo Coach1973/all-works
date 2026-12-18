@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "dppa-assets",
+   "name": "DPPA 圖片庫",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/dppa-assets/",
+   "repoUrl": "https://github.com/Coach1973/dppa-assets",
+   "repo": "dppa-assets",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dppa-assets",
+    "dppa-assets.bymyway.com",
+    "dppa-assets.netlify.app",
+    "event.bymyway.com/curated/dppa-assets",
+    "event.bymyway.com/dppa-assets"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zhen-ai-summit",
    "name": "真 AI 線上峰會 — 真 AI 線上團隊．商業導師席",
    "desc": "真 AI 線上峰會：十六位顧問，一整套團隊技能。這裡沒有競爭，卻能讓您擁有無與倫比的商務競爭力。點進去，就能認識每一位顧問。",
@@ -9871,5 +9894,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-18T15:57:16Z"
+ "generated": "2026-12-18T17:43:26Z"
 }
