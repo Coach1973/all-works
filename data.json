@@ -209,6 +209,29 @@
    "aliases": []
   },
   {
+   "id": "reg:li-mengzhe-muse",
+   "name": "李孟哲｜歐格睡眠館・佳里客製化床墊",
+   "desc": "李孟哲，BNI 真鑽分會床墊業代表，台南佳里歐格睡眠館。乳膠、泡棉、記憶膠床墊訂做，嬰兒床墊到露營床墊量身客製，門市試躺、全台配送、舊床回收。",
+   "url": "https://event.bymyway.com/curated/li-mengzhe-muse/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/li-mengzhe-muse",
+    "event.bymyway.com/curated/li-mengzhe-muse",
+    "event.bymyway.com/li-mengzhe-muse",
+    "li-mengzhe-muse.bymyway.com",
+    "li-mengzhe-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "reg:kang-wenbin-muse",
    "name": "康文彬律師｜企業顧問・加盟合約・強制執行",
    "desc": "台南康文彬律師：民事執行處出身，專長企業常年法律顧問、加盟合約、強制執行、家事與消費糾紛。",
@@ -10404,5 +10427,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:36:53Z"
+ "generated": "2026-12-19T03:43:11Z"
 }
