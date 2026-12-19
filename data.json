@@ -418,6 +418,29 @@
    ]
   },
   {
+   "id": "reg:huang-zhaochen-muse-4",
+   "name": "黃兆臣｜一一空間製造所主理人",
+   "desc": "黃兆臣，原名黃一恭，一一空間製造所主理人。從騎樓研究、365合日旅所到老屋與商業空間，設計同時製造，讓空間成為一種溝通。",
+   "url": "https://event.bymyway.com/curated/huang-zhaochen-muse-4/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/huang-zhaochen-muse-4",
+    "event.bymyway.com/curated/huang-zhaochen-muse-4",
+    "event.bymyway.com/huang-zhaochen-muse-4",
+    "huang-zhaochen-muse-4.bymyway.com",
+    "huang-zhaochen-muse-4.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "reg:huang-zhaochen-muse-3",
    "name": "黃兆臣｜一一空間製造所主理人",
    "desc": "黃兆臣，原名黃一恭，一一空間製造所主理人。從騎樓研究、365合日旅所到老屋與商業空間，設計同時製造，讓空間成為一種溝通。",
@@ -501,6 +524,29 @@
     "event.bymyway.com/hong-jiahong-muse",
     "hong-jiahong-muse.bymyway.com",
     "hong-jiahong-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reg:guo-fengzhi-muse",
+   "name": "郭峯志｜峯億車業 FENGYI AUTO・嚴選中古車與高價收購",
+   "desc": "郭峯志，台南峯億車業。嚴選中古車、高價收購、汽車貸款、保修保養，在庫以 BMW、Mercedes-Benz 歐系豪華車為主。台南市南區永成路三段 440 號，0909-307-683。",
+   "url": "https://event.bymyway.com/curated/guo-fengzhi-muse/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/guo-fengzhi-muse",
+    "event.bymyway.com/curated/guo-fengzhi-muse",
+    "event.bymyway.com/guo-fengzhi-muse",
+    "guo-fengzhi-muse.bymyway.com",
+    "guo-fengzhi-muse.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-19",
@@ -10751,5 +10797,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:56:35Z"
+ "generated": "2026-12-19T04:03:41Z"
 }
