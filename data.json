@@ -186,6 +186,29 @@
    "aliases": []
   },
   {
+   "id": "wu-sangui-muse",
+   "name": "吳三貴｜買車找我就對了",
+   "desc": "吳三貴，南都汽車 TOYOTA 西台南營業所銷售課長。新車販售、試駕預約、購車優惠諮詢與車輛相關服務。",
+   "url": "https://event.bymyway.com/curated/wu-sangui-muse/",
+   "repoUrl": "https://github.com/Coach1973/wu-sangui-muse",
+   "repo": "wu-sangui-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-sangui-muse",
+    "event.bymyway.com/curated/wu-sangui-muse",
+    "event.bymyway.com/wu-sangui-muse",
+    "wu-sangui-muse.bymyway.com",
+    "wu-sangui-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "tainan-shangquan",
    "name": "大臺南商圈整合計劃 · 大台南策展中心",
    "desc": "",
@@ -10705,5 +10728,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:54:04Z"
+ "generated": "2026-12-19T03:56:06Z"
 }
