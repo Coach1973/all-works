@@ -372,6 +372,29 @@
    "aliases": []
   },
   {
+   "id": "reg:chen-jianqing-muse",
+   "name": "陳建清｜亞諾系統科技・電信系統整合與智能弱電",
+   "desc": "陳建清，亞諾系統科技。從電信系統整合出發，擴展到智能弱電：監視錄影系統、傳統總機升級 IP 總機、弱電設備維護合約與新建專案。深耕台灣，服務延伸越南、菲律賓、印尼。",
+   "url": "https://event.bymyway.com/curated/chen-jianqing-muse/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "chen-jianqing-muse.bymyway.com",
+    "chen-jianqing-muse.netlify.app",
+    "coach1973.github.io/chen-jianqing-muse",
+    "event.bymyway.com/chen-jianqing-muse",
+    "event.bymyway.com/curated/chen-jianqing-muse"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -10427,5 +10450,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:43:11Z"
+ "generated": "2026-12-19T03:44:16Z"
 }
