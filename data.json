@@ -209,6 +209,29 @@
    "aliases": []
   },
   {
+   "id": "wu-fenqun-muse",
+   "name": "伍芬群｜朽木室內裝修・木工裝潢",
+   "desc": "伍芬群，朽木室內裝修負責人，BNI 大台南真鑽鈦金分會木工裝潢專業別。",
+   "url": "https://event.bymyway.com/curated/wu-fenqun-muse/",
+   "repoUrl": "https://github.com/Coach1973/wu-fenqun-muse",
+   "repo": "wu-fenqun-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-fenqun-muse",
+    "event.bymyway.com/curated/wu-fenqun-muse",
+    "event.bymyway.com/wu-fenqun-muse",
+    "wu-fenqun-muse.bymyway.com",
+    "wu-fenqun-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "tainan-shangquan",
    "name": "大臺南商圈整合計劃 · 大台南策展中心",
    "desc": "",
@@ -439,98 +462,6 @@
    "aliases": [
     "康律師"
    ]
-  },
-  {
-   "id": "reg:huang-zhihong-muse-2",
-   "name": "黃智宏 Ryan Huang｜台新新光金控・紅利點數整合與信用卡商戶服務",
-   "desc": "黃智宏 Ryan Huang，台新新光金控，BNI 大台南南區真鑽分會會員。專業：數字營銷、紅利點數整合、信用卡商戶服務、台新 Richart 晶緻卡方案。",
-   "url": "https://event.bymyway.com/curated/huang-zhihong-muse-2/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/huang-zhihong-muse-2",
-    "event.bymyway.com/curated/huang-zhihong-muse-2",
-    "event.bymyway.com/huang-zhihong-muse-2",
-    "huang-zhihong-muse-2.bymyway.com",
-    "huang-zhihong-muse-2.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "reg:huang-zhaochen-muse-4",
-   "name": "黃兆臣｜一一空間製造所主理人",
-   "desc": "黃兆臣，原名黃一恭，一一空間製造所主理人。從騎樓研究、365合日旅所到老屋與商業空間，設計同時製造，讓空間成為一種溝通。",
-   "url": "https://event.bymyway.com/curated/huang-zhaochen-muse-4/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/huang-zhaochen-muse-4",
-    "event.bymyway.com/curated/huang-zhaochen-muse-4",
-    "event.bymyway.com/huang-zhaochen-muse-4",
-    "huang-zhaochen-muse-4.bymyway.com",
-    "huang-zhaochen-muse-4.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "reg:huang-zhaochen-muse-3",
-   "name": "黃兆臣｜一一空間製造所主理人",
-   "desc": "黃兆臣，原名黃一恭，一一空間製造所主理人。從騎樓研究、365合日旅所到老屋與商業空間，設計同時製造，讓空間成為一種溝通。",
-   "url": "https://event.bymyway.com/curated/huang-zhaochen-muse-3/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/huang-zhaochen-muse-3",
-    "event.bymyway.com/curated/huang-zhaochen-muse-3",
-    "event.bymyway.com/huang-zhaochen-muse-3",
-    "huang-zhaochen-muse-3.bymyway.com",
-    "huang-zhaochen-muse-3.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "reg:huang-zhaochen-muse-2",
-   "name": "黃兆臣｜一一空間製造所主理人",
-   "desc": "黃兆臣，原名黃一恭，一一空間製造所主理人。從騎樓研究、365合日旅所到老屋與商業空間，設計同時製造，讓空間成為一種溝通。",
-   "url": "https://event.bymyway.com/curated/huang-zhaochen-muse-2/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/huang-zhaochen-muse-2",
-    "event.bymyway.com/curated/huang-zhaochen-muse-2",
-    "event.bymyway.com/huang-zhaochen-muse-2",
-    "huang-zhaochen-muse-2.bymyway.com",
-    "huang-zhaochen-muse-2.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "reg:hong-jiayun-muse",
@@ -813,6 +744,57 @@
    "aliases": []
   },
   {
+   "id": "huang-zhihong-muse",
+   "name": "黃智宏 Ryan Huang｜台新新光金控・紅利點數整合與信用卡商戶服務",
+   "desc": "黃智宏 Ryan Huang，台新新光金控，BNI 大台南南區真鑽分會會員。專業：數字營銷、紅利點數整合、信用卡商戶服務、台新 Richart 晶緻卡方案。",
+   "url": "https://event.bymyway.com/curated/huang-zhihong-muse/",
+   "repoUrl": "https://github.com/Coach1973/huang-zhihong-muse",
+   "repo": "huang-zhihong-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/huang-zhihong-muse",
+    "event.bymyway.com/curated/huang-zhihong-muse",
+    "event.bymyway.com/curated/huang-zhihong-muse-2",
+    "event.bymyway.com/curated/huang-zhihong-muse-3",
+    "event.bymyway.com/huang-zhihong-muse",
+    "huang-zhihong-muse.bymyway.com",
+    "huang-zhihong-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "huang-zhaochen-muse",
+   "name": "黃兆臣｜一一空間製造所主理人",
+   "desc": "黃兆臣，原名黃一恭，一一空間製造所主理人。從騎樓研究、365合日旅所到老屋與商業空間，設計同時製造，讓空間成為一種溝通。",
+   "url": "https://event.bymyway.com/curated/huang-zhaochen-muse/",
+   "repoUrl": "https://github.com/Coach1973/huang-zhaochen-muse",
+   "repo": "huang-zhaochen-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/huang-zhaochen-muse",
+    "event.bymyway.com/curated/huang-zhaochen-muse",
+    "event.bymyway.com/curated/huang-zhaochen-muse-2",
+    "event.bymyway.com/curated/huang-zhaochen-muse-3",
+    "event.bymyway.com/curated/huang-zhaochen-muse-4",
+    "event.bymyway.com/huang-zhaochen-muse",
+    "huang-zhaochen-muse.bymyway.com",
+    "huang-zhaochen-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "huang-jieying-muse",
    "name": "黃玠瑛｜舞台燈光音控總監・昇億嚮度國際有限公司負責人",
    "desc": "黃玠瑛，專業舞台燈光音控總監，昇億嚮度國際有限公司負責人。2008 年入行，專為明星、劇團與各大單位提供展演燈光音響與活動企劃整合。",
@@ -994,6 +976,29 @@
    "cat": "教練個人創作",
    "updated": "2026-12-19",
    "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "dashu-coach-ai-lessons",
+   "name": "dashu-coach-ai-lessons",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repo": "dashu-coach-ai-lessons",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-coach-ai-lessons",
+    "dashu-coach-ai-lessons.bymyway.com",
+    "dashu-coach-ai-lessons.netlify.app",
+    "event.bymyway.com/curated/dashu-coach-ai-lessons",
+    "event.bymyway.com/dashu-coach-ai-lessons"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-19",
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -1297,29 +1302,6 @@
    "cat": "策展・樂",
    "updated": "2026-12-18",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "dashu-coach-ai-lessons",
-   "name": "dashu-coach-ai-lessons",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repo": "dashu-coach-ai-lessons",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-coach-ai-lessons",
-    "dashu-coach-ai-lessons.bymyway.com",
-    "dashu-coach-ai-lessons.netlify.app",
-    "event.bymyway.com/curated/dashu-coach-ai-lessons",
-    "event.bymyway.com/dashu-coach-ai-lessons"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-18",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -10843,5 +10825,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T04:10:36Z"
+ "generated": "2026-12-19T04:32:46Z"
 }
