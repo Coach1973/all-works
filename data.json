@@ -163,6 +163,29 @@
    "aliases": []
   },
   {
+   "id": "huang-jieying-muse",
+   "name": "黃玠瑛｜舞台燈光音控總監・昇億嚮度國際有限公司負責人",
+   "desc": "黃玠瑛，專業舞台燈光音控總監，昇億嚮度國際有限公司負責人。2008 年入行，專為明星、劇團與各大單位提供展演燈光音響與活動企劃整合。",
+   "url": "https://event.bymyway.com/curated/huang-jieying-muse/",
+   "repoUrl": "https://github.com/Coach1973/huang-jieying-muse",
+   "repo": "huang-jieying-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/huang-jieying-muse",
+    "event.bymyway.com/curated/huang-jieying-muse",
+    "event.bymyway.com/huang-jieying-muse",
+    "huang-jieying-muse.bymyway.com",
+    "huang-jieying-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "go",
    "name": "大樹入口",
    "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
@@ -9986,5 +10009,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T02:39:50Z"
+ "generated": "2026-12-19T02:45:03Z"
 }
