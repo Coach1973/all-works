@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "mai-jia-li",
+   "name": "嘪佳莉｜真誠守護，陪你走過人生階段",
+   "desc": "嘪佳莉（嘪嘪恩）：23歲開始做保險，從台東北漂，曾任三商美邦人壽業務主任，現於金融理財業／保險經紀人領域。真誠待人，不讓保單變孤兒。",
+   "url": "https://event.bymyway.com/curated/mai-jia-li/",
+   "repoUrl": "https://github.com/Coach1973/mai-jia-li",
+   "repo": "mai-jia-li",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/mai-jia-li",
+    "event.bymyway.com/curated/mai-jia-li",
+    "event.bymyway.com/mai-jia-li",
+    "mai-jia-li.bymyway.com",
+    "mai-jia-li.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zhou-yuwei-muse",
    "name": "周語薇｜惟爾莉媒體設計工作室・台南品牌設計",
    "desc": "周語薇，台南平面與品牌設計師，惟爾莉媒體設計工作室。平面設計、品牌設計、短影音剪輯、似顏繪與喜帖繪製，讓品牌有態度。",
@@ -188,8 +211,8 @@
   {
    "id": "yan-chunfeng-muse-2",
    "name": "顏淳峯｜沐森實木地板・台南木地板工程",
-   "desc": "顏淳峯，沐森實木地板，台南實木地板、海島型木地板、超耐磨地板與實木樓梯板工程。",
-   "url": "https://event.bymyway.com/curated/yan-chunfeng-muse-2/",
+   "desc": "",
+   "url": "https://coach1973.github.io/yan-chunfeng-muse-2/",
    "repoUrl": "https://github.com/Coach1973/yan-chunfeng-muse-2",
    "repo": "yan-chunfeng-muse-2",
    "private": false,
@@ -201,9 +224,9 @@
     "yan-chunfeng-muse-2.bymyway.com",
     "yan-chunfeng-muse-2.netlify.app"
    ],
-   "cat": "策展・樂",
+   "cat": "GitHub 網頁",
    "updated": "2026-12-19",
-   "inRegistry": true,
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -434,6 +457,52 @@
    "cat": "策展・樂",
    "updated": "2026-12-19",
    "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "rpl-diy",
+   "name": "傘繩 DIY-4｜三款鑰匙圈・半天手作教室 | 光線尺顧問有限公司",
+   "desc": "半天（約 3～3.5 小時）專業教室實作，親手完成並帶回 3 款質感傘繩鑰匙圈吊飾。個人標準 NT$1,280／人，三人同行 NT$3,000。",
+   "url": "https://event.bymyway.com/curated/rpl-diy/",
+   "repoUrl": "https://github.com/Coach1973/rpl-diy",
+   "repo": "rpl-diy",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/rpl-diy",
+    "event.bymyway.com/curated/rpl-diy",
+    "event.bymyway.com/rpl-diy",
+    "rpl-diy.bymyway.com",
+    "rpl-diy.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "peipei-pc-ai",
+   "name": "peipei-pc-ai",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-pc-ai",
+   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
+   "repo": "peipei-pc-ai",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-pc-ai",
+    "event.bymyway.com/curated/peipei-pc-ai",
+    "event.bymyway.com/peipei-pc-ai",
+    "peipei-pc-ai.bymyway.com",
+    "peipei-pc-ai.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-19",
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -840,9 +909,9 @@
   },
   {
    "id": "guo-xinwen-muse-2",
-   "name": "郭馨文｜萬臨聯合記帳士事務所・輔導 IPO 前整帳服務",
-   "desc": "郭馨文記帳士，萬臨聯合記帳士事務所。稅務規劃、帳務服務、公司設立、財稅務簽證、ESG 專案服務，輔導 IPO 前整帳。",
-   "url": "https://event.bymyway.com/curated/guo-xinwen-muse-2/",
+   "name": "guo-xinwen-muse-2",
+   "desc": "",
+   "url": "https://github.com/Coach1973/guo-xinwen-muse-2",
    "repoUrl": "https://github.com/Coach1973/guo-xinwen-muse-2",
    "repo": "guo-xinwen-muse-2",
    "private": true,
@@ -854,9 +923,9 @@
     "guo-xinwen-muse-2.bymyway.com",
     "guo-xinwen-muse-2.netlify.app"
    ],
-   "cat": "教練個人創作",
+   "cat": "程式／內部倉庫",
    "updated": "2026-12-19",
-   "inRegistry": true,
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -1257,6 +1326,30 @@
    "aliases": []
   },
   {
+   "id": "bni-chapters",
+   "name": "BNI大台南南區・分會列表",
+   "desc": "",
+   "url": "https://chapters.bymyway.com/",
+   "repoUrl": "https://github.com/Coach1973/bni-chapters",
+   "repo": "bni-chapters",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "bni-chapters.bymyway.com",
+    "bni-chapters.netlify.app",
+    "chapters.bymyway.com",
+    "coach1973.github.io/bni-chapters",
+    "event.bymyway.com/bni-chapters",
+    "event.bymyway.com/curated/bni-chapters"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-19",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "all-works",
    "name": "完整作品一覽（教練自用清單，noindex）",
    "desc": "完整作品一覽（教練自用清單，noindex）",
@@ -1494,30 +1587,6 @@
    "aliases": []
   },
   {
-   "id": "bni-chapters",
-   "name": "BNI大台南南區・分會列表",
-   "desc": "",
-   "url": "https://chapters.bymyway.com/",
-   "repoUrl": "https://github.com/Coach1973/bni-chapters",
-   "repo": "bni-chapters",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "bni-chapters.bymyway.com",
-    "bni-chapters.netlify.app",
-    "chapters.bymyway.com",
-    "coach1973.github.io/bni-chapters",
-    "event.bymyway.com/bni-chapters",
-    "event.bymyway.com/curated/bni-chapters"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-17",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "top-assistant-ai",
    "name": "零基礎養出頂級 AI 特助｜大樹教練《特助心法 21 守則》線上實戰課",
    "desc": "專為零基礎企業主與職場人設計：不必懂程式，30 秒免費領取《特助心法 21 守則》植入 Muse、小龍蝦與赫米斯，90 分鐘線上實戰課帶你讓 AI 聽懂人話、自動把事辦好。",
@@ -1541,29 +1610,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "peipei-pc-ai",
-   "name": "peipei-pc-ai",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-pc-ai",
-   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
-   "repo": "peipei-pc-ai",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-pc-ai",
-    "event.bymyway.com/curated/peipei-pc-ai",
-    "event.bymyway.com/peipei-pc-ai",
-    "peipei-pc-ai.bymyway.com",
-    "peipei-pc-ai.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-16",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "dashu-quotes-dec",
@@ -2757,29 +2803,6 @@
    "cat": "GitHub 網頁",
    "updated": "2026-12-06",
    "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "rpl-diy",
-   "name": "傘繩 DIY-4｜三款鑰匙圈・半天手作教室 | 光線尺顧問有限公司",
-   "desc": "半天（約 3～3.5 小時）專業教室實作，親手完成並帶回 3 款質感傘繩鑰匙圈吊飾。個人標準 NT$1,280／人，三人同行 NT$3,000。",
-   "url": "https://event.bymyway.com/curated/rpl-diy/",
-   "repoUrl": "https://github.com/Coach1973/rpl-diy",
-   "repo": "rpl-diy",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/rpl-diy",
-    "event.bymyway.com/curated/rpl-diy",
-    "event.bymyway.com/rpl-diy",
-    "rpl-diy.bymyway.com",
-    "rpl-diy.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-06",
-   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -10894,5 +10917,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T10:49:47Z"
+ "generated": "2026-12-19T17:32:56Z"
 }
