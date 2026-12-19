@@ -186,6 +186,29 @@
    "aliases": []
   },
   {
+   "id": "reg:wang-jingwen-muse",
+   "name": "王靖雯｜鉑點品牌整合行銷 BODIAN 設計總監",
+   "desc": "王靖雯，平面廣告設計師與品牌規劃主理人，鉑點品牌整合行銷（BODIAN）設計總監。幫品牌從 CIS、包裝到 LINE OA 一條龍整合，為品牌找出關鍵的點。",
+   "url": "https://event.bymyway.com/curated/wang-jingwen-muse/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wang-jingwen-muse",
+    "event.bymyway.com/curated/wang-jingwen-muse",
+    "event.bymyway.com/wang-jingwen-muse",
+    "wang-jingwen-muse.bymyway.com",
+    "wang-jingwen-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "reg:song-yingxuan-muse",
    "name": "宋映璇｜昇陽資產管理董事長・永義房屋運河安平加盟店負責人",
    "desc": "宋映璇，昇陽資產管理董事長、永義房屋運河安平加盟店負責人／店東。從成交服務走向以人為本的在地資產決策，專注家庭房產盤點與傳承規劃。",
@@ -10498,5 +10521,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:46:14Z"
+ "generated": "2026-12-19T03:47:22Z"
 }
