@@ -48,6 +48,29 @@
    "aliases": []
   },
   {
+   "id": "nanying-friends",
+   "name": "南應之友聯誼會｜南應人，回家了",
+   "desc": "南應之友聯誼會：加入會員一定免費。在校生、畢業生、老師、家長、顧問與好朋友，全台灣不分身分／地區，一起把散落各地的南應人聚回來。",
+   "url": "https://event.bymyway.com/curated/nanying-friends/",
+   "repoUrl": "https://github.com/Coach1973/nanying-friends",
+   "repo": "nanying-friends",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/nanying-friends",
+    "event.bymyway.com/curated/nanying-friends",
+    "event.bymyway.com/nanying-friends",
+    "nanying-friends.bymyway.com",
+    "nanying-friends.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "mai-jia-li",
    "name": "嘪佳莉｜真誠守護，陪你走過人生階段",
    "desc": "嘪佳莉（嘪嘪恩）：23歲開始做保險，從台東北漂，曾任三商美邦人壽業務主任，現於金融理財業／保險經紀人領域。真誠待人，不讓保單變孤兒。",
@@ -11055,5 +11078,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T20:14:56Z"
+ "generated": "2026-12-19T21:03:42Z"
 }
