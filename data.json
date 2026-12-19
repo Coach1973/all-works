@@ -71,6 +71,29 @@
    "aliases": []
   },
   {
+   "id": "yang-zhifan-muse",
+   "name": "楊智帆｜感情語錄作家・網路行銷 @me26cc",
+   "desc": "楊智帆（@me26cc）感情語錄作家、心情語錄、KOL、商業拍攝、網路行銷。自娛娛人，只說一句就懂的話。",
+   "url": "https://event.bymyway.com/curated/yang-zhifan-muse/",
+   "repoUrl": "https://github.com/Coach1973/yang-zhifan-muse",
+   "repo": "yang-zhifan-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/yang-zhifan-muse",
+    "event.bymyway.com/curated/yang-zhifan-muse",
+    "event.bymyway.com/yang-zhifan-muse",
+    "yang-zhifan-muse.bymyway.com",
+    "yang-zhifan-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "skyteam",
    "name": "人才軍火庫顧問師天團",
    "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
@@ -10126,5 +10149,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:03:46Z"
+ "generated": "2026-12-19T03:06:06Z"
 }
