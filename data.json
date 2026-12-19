@@ -441,6 +441,29 @@
    ]
   },
   {
+   "id": "reg:huang-zhihong-muse-2",
+   "name": "黃智宏 Ryan Huang｜台新新光金控・紅利點數整合與信用卡商戶服務",
+   "desc": "黃智宏 Ryan Huang，台新新光金控，BNI 大台南南區真鑽分會會員。專業：數字營銷、紅利點數整合、信用卡商戶服務、台新 Richart 晶緻卡方案。",
+   "url": "https://event.bymyway.com/curated/huang-zhihong-muse-2/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/huang-zhihong-muse-2",
+    "event.bymyway.com/curated/huang-zhihong-muse-2",
+    "event.bymyway.com/huang-zhihong-muse-2",
+    "huang-zhihong-muse-2.bymyway.com",
+    "huang-zhihong-muse-2.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "reg:huang-zhaochen-muse-4",
    "name": "黃兆臣｜一一空間製造所主理人",
    "desc": "黃兆臣，原名黃一恭，一一空間製造所主理人。從騎樓研究、365合日旅所到老屋與商業空間，設計同時製造，讓空間成為一種溝通。",
@@ -10820,5 +10843,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T04:08:29Z"
+ "generated": "2026-12-19T04:10:36Z"
 }
