@@ -163,6 +163,29 @@
    "aliases": []
   },
   {
+   "id": "reg:lin-yihong-muse",
+   "name": "林宜宏｜明林蕾絲第三代・讓蕾絲成為主角",
+   "desc": "林宜宏，明林蕾絲第三代，推動刺繡蕾絲客製化、生活搭配與教學推廣。",
+   "url": "https://event.bymyway.com/curated/lin-yihong-muse/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lin-yihong-muse",
+    "event.bymyway.com/curated/lin-yihong-muse",
+    "event.bymyway.com/lin-yihong-muse",
+    "lin-yihong-muse.bymyway.com",
+    "lin-yihong-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "reg:kang-wenbin-muse",
    "name": "康文彬律師｜企業顧問・加盟合約・強制執行",
    "desc": "台南康文彬律師：民事執行處出身，專長企業常年法律顧問、加盟合約、強制執行、家事與消費糾紛。",
@@ -10335,5 +10358,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:29:49Z"
+ "generated": "2026-12-19T03:32:40Z"
 }
