@@ -117,6 +117,31 @@
    "aliases": []
   },
   {
+   "id": "go",
+   "name": "大樹入口",
+   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
+   "url": "https://event.bymyway.com/curated/go/",
+   "repoUrl": "https://github.com/Coach1973/go",
+   "repo": "go",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/go",
+    "event.bymyway.com/curated/go",
+    "event.bymyway.com/go",
+    "go.bymyway.com",
+    "go.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "dppa-assoc",
    "name": "數位產品護照管理協會 DPPA Taiwan｜連結台灣與歐盟，接軌 DPP 新時代",
    "desc": "數位產品護照管理協會（DPPA Taiwan）：連結台灣與歐盟，接軌 DPP 新時代。協助台灣供應鏈因應歐盟 ESPR、電池護照與 DPP 標準，把合規變成競爭力。",
@@ -177,6 +202,52 @@
     "coach888.netlify.app",
     "event.bymyway.com/coach888",
     "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-19",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "cai-ruinong-muse",
+   "name": "蔡瑞穠｜台南命名專家・道家陰陽五術研究院",
+   "desc": "蔡瑞穠大師，台南命名專家，超過 30 年命理實戰經驗、論命數十萬人次。新生兒命名、改名、企業命名，融合八字、紫微斗數、節氣、筆劃數、梅花易數、五行格局、生肖、九宮十神，滿意保證無限續取，終身免費一對一諮詢。",
+   "url": "https://event.bymyway.com/curated/cai-ruinong-muse/",
+   "repoUrl": "https://github.com/Coach1973/cai-ruinong-muse",
+   "repo": "cai-ruinong-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "cai-ruinong-muse.bymyway.com",
+    "cai-ruinong-muse.netlify.app",
+    "coach1973.github.io/cai-ruinong-muse",
+    "event.bymyway.com/cai-ruinong-muse",
+    "event.bymyway.com/curated/cai-ruinong-muse"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "all-works",
+   "name": "完整作品一覽（教練自用清單，noindex）",
+   "desc": "完整作品一覽（教練自用清單，noindex）",
+   "url": "https://coach1973.github.io/all-works/",
+   "repoUrl": "https://github.com/Coach1973/all-works",
+   "repo": "all-works",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "all-works.bymyway.com",
+    "all-works.netlify.app",
+    "coach1973.github.io/all-works",
+    "event.bymyway.com/all-works",
+    "event.bymyway.com/curated/all-works"
    ],
    "cat": "GitHub 網頁",
    "updated": "2026-12-19",
@@ -328,31 +399,6 @@
    "aliases": []
   },
   {
-   "id": "go",
-   "name": "大樹入口",
-   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
-   "url": "https://event.bymyway.com/curated/go/",
-   "repoUrl": "https://github.com/Coach1973/go",
-   "repo": "go",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/go",
-    "event.bymyway.com/curated/go",
-    "event.bymyway.com/go",
-    "go.bymyway.com",
-    "go.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-18",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "dashu-coach-ai-lessons",
    "name": "dashu-coach-ai-lessons",
    "desc": "",
@@ -422,29 +468,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "all-works",
-   "name": "完整作品一覽（教練自用清單，noindex）",
-   "desc": "完整作品一覽（教練自用清單，noindex）",
-   "url": "https://coach1973.github.io/all-works/",
-   "repoUrl": "https://github.com/Coach1973/all-works",
-   "repo": "all-works",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "all-works.bymyway.com",
-    "all-works.netlify.app",
-    "coach1973.github.io/all-works",
-    "event.bymyway.com/all-works",
-    "event.bymyway.com/curated/all-works"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-18",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "zhenhaisheng-guests",
@@ -9940,5 +9963,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T00:53:11Z"
+ "generated": "2026-12-19T00:55:09Z"
 }
