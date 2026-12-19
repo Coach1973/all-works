@@ -305,6 +305,29 @@
    "aliases": []
   },
   {
+   "id": "chen-yifan-muse",
+   "name": "陳逸凡｜弈生圍棋負責人・四段圍棋講師",
+   "desc": "陳逸凡，四段圍棋講師，台南弈生圍棋負責人。2020 年在永康創立弈生圍棋，四個據點，兒童圍棋、校園社團與銀髮樂齡班。",
+   "url": "https://event.bymyway.com/curated/chen-yifan-muse/",
+   "repoUrl": "https://github.com/Coach1973/chen-yifan-muse",
+   "repo": "chen-yifan-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "chen-yifan-muse.bymyway.com",
+    "chen-yifan-muse.netlify.app",
+    "coach1973.github.io/chen-yifan-muse",
+    "event.bymyway.com/chen-yifan-muse",
+    "event.bymyway.com/curated/chen-yifan-muse"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "chen-kuncheng-muse",
    "name": "陳坤成｜從台積電工程師到石斑魚復仇者聯盟",
    "desc": "陳坤成，高雄永安新港社合執行長。2016年霸王寒流後辭去台積電工程師工作返鄉，與太太蘇郁暄打造蘇班長安心石斑品牌、建立電商平台，111年榮獲第三屆農村領航獎。",
@@ -10034,5 +10057,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T02:48:39Z"
+ "generated": "2026-12-19T02:51:16Z"
 }
