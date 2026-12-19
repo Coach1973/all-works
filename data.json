@@ -163,6 +163,29 @@
    "aliases": []
   },
   {
+   "id": "reg:huang-zhaochen-muse-3",
+   "name": "黃兆臣｜一一空間製造所主理人",
+   "desc": "黃兆臣，原名黃一恭，一一空間製造所主理人。從騎樓研究、365合日旅所到老屋與商業空間，設計同時製造，讓空間成為一種溝通。",
+   "url": "https://event.bymyway.com/curated/huang-zhaochen-muse-3/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/huang-zhaochen-muse-3",
+    "event.bymyway.com/curated/huang-zhaochen-muse-3",
+    "event.bymyway.com/huang-zhaochen-muse-3",
+    "huang-zhaochen-muse-3.bymyway.com",
+    "huang-zhaochen-muse-3.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "reg:huang-zhaochen-muse-2",
    "name": "黃兆臣｜一一空間製造所主理人",
    "desc": "黃兆臣，原名黃一恭，一一空間製造所主理人。從騎樓研究、365合日旅所到老屋與商業空間，設計同時製造，讓空間成為一種溝通。",
@@ -177,6 +200,29 @@
     "event.bymyway.com/huang-zhaochen-muse-2",
     "huang-zhaochen-muse-2.bymyway.com",
     "huang-zhaochen-muse-2.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reg:hong-jiayun-muse",
+   "name": "洪嘉妘｜凱順草本科技・女人支持女人",
+   "desc": "洪嘉妘，凱順草本科技有限公司代表人，臺南市國際蘭馨交流協會第25屆、第31屆會長。從美容教學到草本健康，女人支持女人。",
+   "url": "https://event.bymyway.com/curated/hong-jiayun-muse/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/hong-jiayun-muse",
+    "event.bymyway.com/curated/hong-jiayun-muse",
+    "event.bymyway.com/hong-jiayun-muse",
+    "hong-jiayun-muse.bymyway.com",
+    "hong-jiayun-muse.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-19",
@@ -10264,5 +10310,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:21:45Z"
+ "generated": "2026-12-19T03:25:23Z"
 }
