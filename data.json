@@ -163,6 +163,29 @@
    "aliases": []
   },
   {
+   "id": "reg:hong-jiahong-muse",
+   "name": "洪嘉鴻｜珠算九段、心算十段，高強珠心算數學創辦人",
+   "desc": "洪嘉鴻，台南高強珠心算數學補習班創辦人兼主任，珠算九段、心算十段、商業計算技術士乙級，台南市補習教育事業協會第十三屆理事長。小班制個別指導、家教式個性化教學，東區、南區兩分班，免費一堂課試聽。",
+   "url": "https://event.bymyway.com/curated/hong-jiahong-muse/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/hong-jiahong-muse",
+    "event.bymyway.com/curated/hong-jiahong-muse",
+    "event.bymyway.com/hong-jiahong-muse",
+    "hong-jiahong-muse.bymyway.com",
+    "hong-jiahong-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -10218,5 +10241,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:17:26Z"
+ "generated": "2026-12-19T03:20:03Z"
 }
