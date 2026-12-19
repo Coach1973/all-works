@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zhecheng-1on1",
+   "name": "許哲誠的一對一表格・語音訪談",
+   "desc": "用說話的方式，慢慢完成許哲誠的 BNI 一對一表格。說「下一題」才進下一題，不催促，可分多次完成。",
+   "url": "https://event.bymyway.com/curated/zhecheng-1on1/",
+   "repoUrl": "https://github.com/Coach1973/zhecheng-1on1",
+   "repo": "zhecheng-1on1",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhecheng-1on1",
+    "event.bymyway.com/curated/zhecheng-1on1",
+    "event.bymyway.com/zhecheng-1on1",
+    "zhecheng-1on1.bymyway.com",
+    "zhecheng-1on1.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "mai-jia-li",
    "name": "嘪佳莉｜真誠守護，陪你走過人生階段",
    "desc": "嘪佳莉（嘪嘪恩）：23歲開始做保險，從台東北漂，曾任三商美邦人壽業務主任，現於金融理財業／保險經紀人領域。真誠待人，不讓保單變孤兒。",
@@ -10940,5 +10963,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T18:42:53Z"
+ "generated": "2026-12-19T18:56:47Z"
 }
