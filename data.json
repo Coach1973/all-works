@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zheng-jianfeng-muse",
+   "name": "鄭樫峯・鐵皮小丸子｜古鎰統包工程有限公司負責人",
+   "desc": "台南鐵皮屋與統包工程師傅鄭樫峯，社群暱稱鐵皮小丸子，古鎰統包工程有限公司負責人。老舊鐵皮屋翻修、屋頂拆換、漏水修繕、採光罩、遮雨棚、外牆穿鐵衣、鋼構工程。",
+   "url": "https://event.bymyway.com/curated/zheng-jianfeng-muse/",
+   "repoUrl": "https://github.com/Coach1973/zheng-jianfeng-muse",
+   "repo": "zheng-jianfeng-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zheng-jianfeng-muse",
+    "event.bymyway.com/curated/zheng-jianfeng-muse",
+    "event.bymyway.com/zheng-jianfeng-muse",
+    "zheng-jianfeng-muse.bymyway.com",
+    "zheng-jianfeng-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zhan-xiangqin-muse",
    "name": "詹翔欽 虎克船長｜逆風也能啟航",
    "desc": "詹翔欽，外號虎克船長，新竹新埔人。翔琪檸檬茶（虎克茶）創辦人、生命教育講師、自媒體創作者。演講逾千場的生命教育講師。",
@@ -10080,5 +10103,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T02:56:43Z"
+ "generated": "2026-12-19T03:00:31Z"
 }
