@@ -48,6 +48,29 @@
    "aliases": []
   },
   {
+   "id": "qiu-huiting",
+   "name": "邱惠婷｜修好東西，也把人聚回來",
+   "desc": "邱惠婷，台南應用科技大學美術系畢業，熱帶魚康輔社指導老師 28 年，台南市台南應用科技大學校友會第九屆理事長，EXE.3C 數位維修中心專案經理。修好東西，也把人聚回來。",
+   "url": "https://event.bymyway.com/curated/qiu-huiting/",
+   "repoUrl": "https://github.com/Coach1973/qiu-huiting",
+   "repo": "qiu-huiting",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/qiu-huiting",
+    "event.bymyway.com/curated/qiu-huiting",
+    "event.bymyway.com/qiu-huiting",
+    "qiu-huiting.bymyway.com",
+    "qiu-huiting.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "nanying-friends",
    "name": "南應之友聯誼會｜南應人，回家了",
    "desc": "南應之友聯誼會：加入會員一定免費。在校生、畢業生、老師、家長、顧問與好朋友，全台灣不分身分／地區，一起把散落各地的南應人聚回來。",
@@ -531,6 +554,29 @@
    "aliases": []
   },
   {
+   "id": "tut-alumni-1213",
+   "name": "2026會員大會暨聖誕餐會｜藍白冬日・璀璨相聚｜臺南市台南應用科技大學校友會",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/tut-alumni-1213/",
+   "repoUrl": "https://github.com/Coach1973/tut-alumni-1213",
+   "repo": "tut-alumni-1213",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tut-alumni-1213",
+    "event.bymyway.com/curated/tut-alumni-1213",
+    "event.bymyway.com/tut-alumni-1213",
+    "tut-alumni-1213.bymyway.com",
+    "tut-alumni-1213.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "tainan-shangquan",
    "name": "大臺南商圈整合計劃 · 大台南策展中心",
    "desc": "",
@@ -570,6 +616,29 @@
     "song-yingxuan-muse.netlify.app"
    ],
    "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "social-club",
+   "name": "真公益・企業家俱樂部｜參與，就是公益",
+   "desc": "真公益企業家俱樂部：公益不一定要很花錢，參與就是公益。以順發電腦 17 年「消費做公益」為示範，邀請企業家一起把好事做大。",
+   "url": "https://event.bymyway.com/curated/social-club/",
+   "repoUrl": "https://github.com/Coach1973/social-club",
+   "repo": "social-club",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/social-club",
+    "event.bymyway.com/curated/social-club",
+    "event.bymyway.com/social-club",
+    "social-club.bymyway.com",
+    "social-club.netlify.app"
+   ],
+   "cat": "策展・樂",
    "updated": "2026-12-19",
    "inRegistry": true,
    "delisted": false,
@@ -2922,29 +2991,6 @@
    "aliases": []
   },
   {
-   "id": "tut-alumni-1213",
-   "name": "2026會員大會暨聖誕餐會｜藍白冬日・璀璨相聚｜臺南市台南應用科技大學校友會",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/tut-alumni-1213/",
-   "repoUrl": "https://github.com/Coach1973/tut-alumni-1213",
-   "repo": "tut-alumni-1213",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tut-alumni-1213",
-    "event.bymyway.com/curated/tut-alumni-1213",
-    "event.bymyway.com/tut-alumni-1213",
-    "tut-alumni-1213.bymyway.com",
-    "tut-alumni-1213.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-06",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "tut-alumni",
    "name": "台南應用科技大學校友會 召集令",
    "desc": "",
@@ -4682,29 +4728,6 @@
    "aliases": [
     "小老師"
    ]
-  },
-  {
-   "id": "social-club",
-   "name": "真公益・企業家俱樂部｜參與，就是公益",
-   "desc": "真公益企業家俱樂部：公益不一定要很花錢，參與就是公益。以順發電腦 17 年「消費做公益」為示範，邀請企業家一起把好事做大。",
-   "url": "https://event.bymyway.com/curated/social-club/",
-   "repoUrl": "https://github.com/Coach1973/social-club",
-   "repo": "social-club",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/social-club",
-    "event.bymyway.com/curated/social-club",
-    "event.bymyway.com/social-club",
-    "social-club.bymyway.com",
-    "social-club.netlify.app"
-   ],
-   "cat": "策展・樂",
-   "updated": "2026-11-25",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "team-invite-muse",
@@ -11078,5 +11101,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T21:03:42Z"
+ "generated": "2026-12-19T21:39:15Z"
 }
