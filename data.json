@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zhecheng-1on1-audio",
+   "name": "許哲誠訪談室・預錄語音檔",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/zhecheng-1on1-audio/",
+   "repoUrl": "https://github.com/Coach1973/zhecheng-1on1-audio",
+   "repo": "zhecheng-1on1-audio",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhecheng-1on1-audio",
+    "event.bymyway.com/curated/zhecheng-1on1-audio",
+    "event.bymyway.com/zhecheng-1on1-audio",
+    "zhecheng-1on1-audio.bymyway.com",
+    "zhecheng-1on1-audio.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zhecheng-1on1",
    "name": "許哲誠的一對一表格・語音訪談",
    "desc": "用說話的方式，慢慢完成許哲誠的 BNI 一對一表格。說「下一題」才進下一題，不催促，可分多次完成。",
@@ -10963,5 +10986,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T18:56:47Z"
+ "generated": "2026-12-19T19:43:24Z"
 }
