@@ -140,6 +140,29 @@
    "aliases": []
   },
   {
+   "id": "tainan-shangquan",
+   "name": "大臺南商圈整合計劃 · 大台南策展中心",
+   "desc": "",
+   "url": "https://event.bymyway.com/tainan-shangquan/",
+   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
+   "repo": "tainan-shangquan",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tainan-shangquan",
+    "event.bymyway.com/curated/tainan-shangquan",
+    "event.bymyway.com/tainan-shangquan",
+    "tainan-shangquan.bymyway.com",
+    "tainan-shangquan.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-19",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "skyteam",
    "name": "人才軍火庫顧問師天團",
    "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
@@ -861,6 +884,29 @@
    "aliases": []
   },
   {
+   "id": "chen-jialing-muse",
+   "name": "冷氣好媳婦 陳佳玲｜專業空調規劃，值得信賴的好夥伴",
+   "desc": "陳佳玲，冷凍空調相關經歷 26 年，億生多有限公司（萬力冷氣空調x排風扇），空調規劃設計、安裝、維修、深度保養清洗、排風工程。用看不見的力量，托起看得見的舒適。",
+   "url": "https://event.bymyway.com/curated/chen-jialing-muse/",
+   "repoUrl": "https://github.com/Coach1973/chen-jialing-muse",
+   "repo": "chen-jialing-muse",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "chen-jialing-muse.bymyway.com",
+    "chen-jialing-muse.netlify.app",
+    "coach1973.github.io/chen-jialing-muse",
+    "event.bymyway.com/chen-jialing-muse",
+    "event.bymyway.com/curated/chen-jialing-muse"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "cai-ruinong-muse",
    "name": "蔡瑞穠｜台南命名專家・道家陰陽五術研究院",
    "desc": "蔡瑞穠大師，台南命名專家，超過 30 年命理實戰經驗、論命數十萬人次。新生兒命名、改名、企業命名，融合八字、紫微斗數、節氣、筆劃數、梅花易數、五行格局、生肖、九宮十神，滿意保證無限續取，終身免費一對一諮詢。",
@@ -953,29 +999,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "tainan-shangquan",
-   "name": "大臺南商圈整合計劃 · 大台南策展中心",
-   "desc": "",
-   "url": "https://event.bymyway.com/tainan-shangquan/",
-   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
-   "repo": "tainan-shangquan",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tainan-shangquan",
-    "event.bymyway.com/curated/tainan-shangquan",
-    "event.bymyway.com/tainan-shangquan",
-    "tainan-shangquan.bymyway.com",
-    "tainan-shangquan.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-18",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "lianchiyu",
@@ -10567,5 +10590,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:49:56Z"
+ "generated": "2026-12-19T03:50:59Z"
 }
