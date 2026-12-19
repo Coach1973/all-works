@@ -140,6 +140,31 @@
    "aliases": []
   },
   {
+   "id": "li-ziyu-muse",
+   "name": "李紫妤｜南豐表演藝術團團長・古典民俗舞蹈",
+   "desc": "李紫妤老師，南豐表演藝術團團長、舞團總監。從舞快樂學習，舞出優雅自信。台南永康南豐舞蹈教室，民俗舞蹈、古典舞、兒童舞蹈。",
+   "url": "https://event.bymyway.com/curated/li-ziyu-muse/",
+   "repoUrl": "https://github.com/Coach1973/li-ziyu-muse",
+   "repo": "li-ziyu-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/li-ziyu-muse",
+    "event.bymyway.com/curated/li-ziyu-muse",
+    "event.bymyway.com/li-ziyu-muse",
+    "li-ziyu-muse.bymyway.com",
+    "li-ziyu-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "李老師"
+   ]
+  },
+  {
    "id": "kong-ai-backup",
    "name": "kong-ai-backup",
    "desc": "",
@@ -10009,5 +10034,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T02:45:03Z"
+ "generated": "2026-12-19T02:48:39Z"
 }
