@@ -326,6 +326,29 @@
    "aliases": []
   },
   {
+   "id": "reg:gu-yuze-muse",
+   "name": "古禹澤｜南方酒館創辦人・蘭花刀主唱 KU",
+   "desc": "古禹澤，15 年音樂人，南方酒館創辦人，蘭花刀 Orchid Sword 主唱 KU。在臺南留一個讓在地音樂人與客人有歸屬感的舞台。",
+   "url": "https://event.bymyway.com/curated/gu-yuze-muse/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/gu-yuze-muse",
+    "event.bymyway.com/curated/gu-yuze-muse",
+    "event.bymyway.com/gu-yuze-muse",
+    "gu-yuze-muse.bymyway.com",
+    "gu-yuze-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -10381,5 +10404,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:34:01Z"
+ "generated": "2026-12-19T03:36:53Z"
 }
