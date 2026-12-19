@@ -140,6 +140,29 @@
    "aliases": []
   },
   {
+   "id": "reg:yang-chaoqin-muse",
+   "name": "楊朝欽｜立野汽車服務中心・安南在地修護",
+   "desc": "楊朝欽，臺南安南區立野汽車服務中心店長。歐日系與小型車維修，引擎、電機、輪胎、底盤、鈑金烤漆、代客驗車、保養維修與精品改裝，安和路四段在地深耕。",
+   "url": "https://event.bymyway.com/curated/yang-chaoqin-muse/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/yang-chaoqin-muse",
+    "event.bymyway.com/curated/yang-chaoqin-muse",
+    "event.bymyway.com/yang-chaoqin-muse",
+    "yang-chaoqin-muse.bymyway.com",
+    "yang-chaoqin-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -10195,5 +10218,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:07:36Z"
+ "generated": "2026-12-19T03:17:26Z"
 }
