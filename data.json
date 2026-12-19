@@ -953,6 +953,29 @@
    "aliases": []
   },
   {
+   "id": "chen-suiqing-muse",
+   "name": "陳穗青｜財富傳承顧問・錠嵂保險經紀人襄理",
+   "desc": "陳穗青，錠嵂保險經紀人南二營業處襄理，BNI 真鑽鈦金分會財富傳承代表。把一輩子打拚的成果，穩穩交到下一代手上。",
+   "url": "https://event.bymyway.com/curated/chen-suiqing-muse/",
+   "repoUrl": "https://github.com/Coach1973/chen-suiqing-muse",
+   "repo": "chen-suiqing-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "chen-suiqing-muse.bymyway.com",
+    "chen-suiqing-muse.netlify.app",
+    "coach1973.github.io/chen-suiqing-muse",
+    "event.bymyway.com/chen-suiqing-muse",
+    "event.bymyway.com/curated/chen-suiqing-muse"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "chen-shuling-zhenghe-muse",
    "name": "陳淑玲｜正和地政士事務所・產權服務",
    "desc": "陳淑玲，正和地政士事務所負責人，台南安平在地產權服務：房屋土地買賣過戶、銀行貸款、遺產繼承、贈與結稅，LINE 免費諮詢。",
@@ -10728,5 +10751,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:56:06Z"
+ "generated": "2026-12-19T03:56:35Z"
 }
