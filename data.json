@@ -186,6 +186,29 @@
    "aliases": []
   },
   {
+   "id": "reg:song-yingxuan-muse",
+   "name": "宋映璇｜昇陽資產管理董事長・永義房屋運河安平加盟店負責人",
+   "desc": "宋映璇，昇陽資產管理董事長、永義房屋運河安平加盟店負責人／店東。從成交服務走向以人為本的在地資產決策，專注家庭房產盤點與傳承規劃。",
+   "url": "https://event.bymyway.com/curated/song-yingxuan-muse/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/song-yingxuan-muse",
+    "event.bymyway.com/curated/song-yingxuan-muse",
+    "event.bymyway.com/song-yingxuan-muse",
+    "song-yingxuan-muse.bymyway.com",
+    "song-yingxuan-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "reg:lin-yihong-muse",
    "name": "林宜宏｜明林蕾絲第三代・讓蕾絲成為主角",
    "desc": "林宜宏，明林蕾絲第三代，推動刺繡蕾絲客製化、生活搭配與教學推廣。",
@@ -370,6 +393,31 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "reg:du-yangjun-muse",
+   "name": "杜泱峻｜煦多甜點禮盒主理人・金城青商 2025 會長",
+   "desc": "杜泱峻，台南常溫甜點禮盒「煦多甜點 Nice &amp; Warm」主理人，2025 年台南市金城國際青年商會第 34 屆會長，帶領分會拿下全國壘球冠軍，承辦 2026 全國分會長當選人研習營。",
+   "url": "https://event.bymyway.com/curated/du-yangjun-muse/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/du-yangjun-muse",
+    "du-yangjun-muse.bymyway.com",
+    "du-yangjun-muse.netlify.app",
+    "event.bymyway.com/curated/du-yangjun-muse",
+    "event.bymyway.com/du-yangjun-muse"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "全會長"
+   ]
   },
   {
    "id": "reg:chen-jianqing-muse",
@@ -10450,5 +10498,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:44:16Z"
+ "generated": "2026-12-19T03:46:14Z"
 }
