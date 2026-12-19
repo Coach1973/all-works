@@ -370,6 +370,29 @@
    "aliases": []
   },
   {
+   "id": "reg:lin-xinhong-muse",
+   "name": "林信宏｜智匯保經行銷總監・真鑽鈦金分會產險代表",
+   "desc": "林信宏，BNI 大台南南區真鑽鈦金分會產物保險業代表，智匯保經行銷總監。協助企業與個人規劃車險、商業產險、財產與責任保障。",
+   "url": "https://event.bymyway.com/curated/lin-xinhong-muse/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lin-xinhong-muse",
+    "event.bymyway.com/curated/lin-xinhong-muse",
+    "event.bymyway.com/lin-xinhong-muse",
+    "lin-xinhong-muse.bymyway.com",
+    "lin-xinhong-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "reg:li-mengzhe-muse",
    "name": "李孟哲｜歐格睡眠館・佳里客製化床墊",
    "desc": "李孟哲，BNI 真鑽分會床墊業代表，台南佳里歐格睡眠館。乳膠、泡棉、記憶膠床墊訂做，嬰兒床墊到露營床墊量身客製，門市試躺、全台配送、舊床回收。",
@@ -10797,5 +10820,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T04:03:41Z"
+ "generated": "2026-12-19T04:08:29Z"
 }
