@@ -374,6 +374,29 @@
    "aliases": []
   },
   {
+   "id": "chen-shuling-zhenghe-muse",
+   "name": "陳淑玲｜正和地政士事務所・產權服務",
+   "desc": "陳淑玲，正和地政士事務所負責人，台南安平在地產權服務：房屋土地買賣過戶、銀行貸款、遺產繼承、贈與結稅，LINE 免費諮詢。",
+   "url": "https://event.bymyway.com/curated/chen-shuling-zhenghe-muse/",
+   "repoUrl": "https://github.com/Coach1973/chen-shuling-zhenghe-muse",
+   "repo": "chen-shuling-zhenghe-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "chen-shuling-zhenghe-muse.bymyway.com",
+    "chen-shuling-zhenghe-muse.netlify.app",
+    "coach1973.github.io/chen-shuling-zhenghe-muse",
+    "event.bymyway.com/chen-shuling-zhenghe-muse",
+    "event.bymyway.com/curated/chen-shuling-zhenghe-muse"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "chen-kuncheng-muse",
    "name": "陳坤成｜從台積電工程師到石斑魚復仇者聯盟",
    "desc": "陳坤成，高雄永安新港社合執行長。2016年霸王寒流後辭去台積電工程師工作返鄉，與太太蘇郁暄打造蘇班長安心石斑品牌、建立電商平台，111年榮獲第三屆農村領航獎。",
@@ -10103,5 +10126,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:00:31Z"
+ "generated": "2026-12-19T03:03:46Z"
 }
