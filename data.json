@@ -416,6 +416,29 @@
    "aliases": []
   },
   {
+   "id": "sara-tsai",
+   "name": "蔡佩靜 Sara Tsai｜蓋洛普認證全球優勢教練",
+   "desc": "蔡佩靜 Sara Tsai，愛賦真粹創辦人、蓋洛普認證全球優勢教練、《人生戰略方程式》作者。讓你的優勢，成為領導力與<span class=",
+   "url": "https://event.bymyway.com/curated/sara-tsai/",
+   "repoUrl": "https://github.com/Coach1973/sara-tsai",
+   "repo": "sara-tsai",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/sara-tsai",
+    "event.bymyway.com/curated/sara-tsai",
+    "event.bymyway.com/sara-tsai",
+    "sara-tsai.bymyway.com",
+    "sara-tsai.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -10871,5 +10894,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T07:27:03Z"
+ "generated": "2026-12-19T10:49:47Z"
 }
