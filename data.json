@@ -278,29 +278,6 @@
    "aliases": []
   },
   {
-   "id": "reg:lin-renchao-muse",
-   "name": "林仁超｜樂活繡創意刺繡創辦人・一件也繡的台南電腦刺繡",
-   "desc": "林仁超，台南樂活繡創意刺繡創辦人。平面設計師轉電腦刺繡、無師自通15年，少量客製一件也接，直接把圖案文字繡在成品上。BNI真鑽鈦金分會團體服代表。",
-   "url": "https://event.bymyway.com/curated/lin-renchao-muse/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/lin-renchao-muse",
-    "event.bymyway.com/curated/lin-renchao-muse",
-    "event.bymyway.com/lin-renchao-muse",
-    "lin-renchao-muse.bymyway.com",
-    "lin-renchao-muse.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "reg:li-mengzhe-muse",
    "name": "李孟哲｜歐格睡眠館・佳里客製化床墊",
    "desc": "李孟哲，BNI 真鑽分會床墊業代表，台南佳里歐格睡眠館。乳膠、泡棉、記憶膠床墊訂做，嬰兒床墊到露營床墊量身客製，門市試躺、全台配送、舊床回收。",
@@ -576,6 +553,29 @@
    "cat": "程式／內部倉庫",
    "updated": "2026-12-19",
    "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "lin-renchao-muse",
+   "name": "林仁超｜樂活繡創意刺繡創辦人・一件也繡的台南電腦刺繡",
+   "desc": "林仁超，台南樂活繡創意刺繡創辦人。平面設計師轉電腦刺繡、無師自通15年，少量客製一件也接，直接把圖案文字繡在成品上。BNI真鑽鈦金分會團體服代表。",
+   "url": "https://event.bymyway.com/curated/lin-renchao-muse/",
+   "repoUrl": "https://github.com/Coach1973/lin-renchao-muse",
+   "repo": "lin-renchao-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lin-renchao-muse",
+    "event.bymyway.com/curated/lin-renchao-muse",
+    "event.bymyway.com/lin-renchao-muse",
+    "lin-renchao-muse.bymyway.com",
+    "lin-renchao-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -10567,5 +10567,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:49:34Z"
+ "generated": "2026-12-19T03:49:56Z"
 }
