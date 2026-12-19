@@ -94,6 +94,29 @@
    "aliases": []
   },
   {
+   "id": "bni-1on1",
+   "name": "BNI AI 一對一訪談室｜用聊天，完成你的四表一卡",
+   "desc": "一位有耐心的 AI 記者，陪你用語音慢慢說出自己的故事，完成四表一卡。",
+   "url": "https://event.bymyway.com/curated/bni-1on1/",
+   "repoUrl": "https://github.com/Coach1973/bni-1on1",
+   "repo": "bni-1on1",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "bni-1on1.bymyway.com",
+    "bni-1on1.netlify.app",
+    "coach1973.github.io/bni-1on1",
+    "event.bymyway.com/bni-1on1",
+    "event.bymyway.com/curated/bni-1on1"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zhou-yuwei-muse",
    "name": "周語薇｜惟爾莉媒體設計工作室・台南品牌設計",
    "desc": "周語薇，台南平面與品牌設計師，惟爾莉媒體設計工作室。平面設計、品牌設計、短影音剪輯、似顏繪與喜帖繪製，讓品牌有態度。",
@@ -10986,5 +11009,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T19:43:24Z"
+ "generated": "2026-12-19T20:05:07Z"
 }
