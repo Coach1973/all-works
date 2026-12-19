@@ -140,6 +140,29 @@
    "aliases": []
   },
   {
+   "id": "reg:zhang-jingyong-muse",
+   "name": "張敬雍｜雍証豚畜產行負責人・萬頭豬隻的輕資產佈局者",
+   "desc": "張敬雍，雍証豚畜產行負責人。海軍陸戰隊營級醫務士出身，以人醫思維與生物安全管控養豬，輕資產代工飼養掌管 7 座牧場、10,000 頭豬隻。",
+   "url": "https://event.bymyway.com/curated/zhang-jingyong-muse/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhang-jingyong-muse",
+    "event.bymyway.com/curated/zhang-jingyong-muse",
+    "event.bymyway.com/zhang-jingyong-muse",
+    "zhang-jingyong-muse.bymyway.com",
+    "zhang-jingyong-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "reg:yang-chaoqin-muse",
    "name": "楊朝欽｜立野汽車服務中心・安南在地修護",
    "desc": "楊朝欽，臺南安南區立野汽車服務中心店長。歐日系與小型車維修，引擎、電機、輪胎、底盤、鈑金烤漆、代客驗車、保養維修與精品改裝，安和路四段在地深耕。",
@@ -10358,5 +10381,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:32:40Z"
+ "generated": "2026-12-19T03:34:01Z"
 }
