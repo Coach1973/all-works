@@ -117,6 +117,52 @@
    "aliases": []
   },
   {
+   "id": "yan-chunfeng-muse-2",
+   "name": "顏淳峯｜沐森實木地板・台南木地板工程",
+   "desc": "顏淳峯，沐森實木地板，台南實木地板、海島型木地板、超耐磨地板與實木樓梯板工程。",
+   "url": "https://event.bymyway.com/curated/yan-chunfeng-muse-2/",
+   "repoUrl": "https://github.com/Coach1973/yan-chunfeng-muse-2",
+   "repo": "yan-chunfeng-muse-2",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/yan-chunfeng-muse-2",
+    "event.bymyway.com/curated/yan-chunfeng-muse-2",
+    "event.bymyway.com/yan-chunfeng-muse-2",
+    "yan-chunfeng-muse-2.bymyway.com",
+    "yan-chunfeng-muse-2.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "yan-chunfeng-muse",
+   "name": "顏淳峯｜沐森實木地板・台南木地板工程",
+   "desc": "顏淳峯，沐森實木地板，台南實木地板、海島型木地板、超耐磨地板與實木樓梯板工程。",
+   "url": "https://event.bymyway.com/curated/yan-chunfeng-muse/",
+   "repoUrl": "https://github.com/Coach1973/yan-chunfeng-muse",
+   "repo": "yan-chunfeng-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/yan-chunfeng-muse",
+    "event.bymyway.com/curated/yan-chunfeng-muse",
+    "event.bymyway.com/yan-chunfeng-muse",
+    "yan-chunfeng-muse.bymyway.com",
+    "yan-chunfeng-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "xu-yiru-muse",
    "name": "許怡如｜鹿之心美學・臉部皮膚管理",
    "desc": "許怡如，鹿之心美學負責人，台南仁德太興路 97 號。臉部皮膚管理、半永久紋綉、美甲美睫、熱蠟除毛，無壓力服務，Google 評價 5.0 分。",
@@ -712,6 +758,52 @@
     "event.bymyway.com/guo-yuming-muse",
     "guo-yuming-muse.bymyway.com",
     "guo-yuming-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "guo-xinwen-muse-2",
+   "name": "郭馨文｜萬臨聯合記帳士事務所・輔導 IPO 前整帳服務",
+   "desc": "郭馨文記帳士，萬臨聯合記帳士事務所。稅務規劃、帳務服務、公司設立、財稅務簽證、ESG 專案服務，輔導 IPO 前整帳。",
+   "url": "https://event.bymyway.com/curated/guo-xinwen-muse-2/",
+   "repoUrl": "https://github.com/Coach1973/guo-xinwen-muse-2",
+   "repo": "guo-xinwen-muse-2",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/guo-xinwen-muse-2",
+    "event.bymyway.com/curated/guo-xinwen-muse-2",
+    "event.bymyway.com/guo-xinwen-muse-2",
+    "guo-xinwen-muse-2.bymyway.com",
+    "guo-xinwen-muse-2.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "guo-xinwen-muse",
+   "name": "郭馨文｜萬臨聯合記帳士事務所・輔導 IPO 前整帳服務",
+   "desc": "郭馨文記帳士，萬臨聯合記帳士事務所。稅務規劃、帳務服務、公司設立、財稅務簽證、ESG 專案服務，輔導 IPO 前整帳。",
+   "url": "https://event.bymyway.com/curated/guo-xinwen-muse/",
+   "repoUrl": "https://github.com/Coach1973/guo-xinwen-muse",
+   "repo": "guo-xinwen-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/guo-xinwen-muse",
+    "event.bymyway.com/curated/guo-xinwen-muse",
+    "event.bymyway.com/guo-xinwen-muse",
+    "guo-xinwen-muse.bymyway.com",
+    "guo-xinwen-muse.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-19",
@@ -10590,5 +10682,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:50:59Z"
+ "generated": "2026-12-19T03:53:13Z"
 }
