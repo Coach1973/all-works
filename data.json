@@ -94,6 +94,29 @@
    "aliases": []
   },
   {
+   "id": "bni-oneonone-audio",
+   "name": "BNI AI 一對一訪談室・通用版音檔專區",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/bni-oneonone-audio/",
+   "repoUrl": "https://github.com/Coach1973/bni-oneonone-audio",
+   "repo": "bni-oneonone-audio",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "bni-oneonone-audio.bymyway.com",
+    "bni-oneonone-audio.netlify.app",
+    "coach1973.github.io/bni-oneonone-audio",
+    "event.bymyway.com/bni-oneonone-audio",
+    "event.bymyway.com/curated/bni-oneonone-audio"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "bni-1on1",
    "name": "BNI AI 一對一訪談室｜用聊天，完成你的四表一卡",
    "desc": "一位有耐心的 AI 記者，陪你用語音慢慢說出自己的故事，完成四表一卡。",
@@ -11009,5 +11032,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T20:05:07Z"
+ "generated": "2026-12-19T20:11:08Z"
 }
