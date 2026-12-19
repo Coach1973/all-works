@@ -163,6 +163,29 @@
    "aliases": []
   },
   {
+   "id": "reg:huang-zhaochen-muse-2",
+   "name": "黃兆臣｜一一空間製造所主理人",
+   "desc": "黃兆臣，原名黃一恭，一一空間製造所主理人。從騎樓研究、365合日旅所到老屋與商業空間，設計同時製造，讓空間成為一種溝通。",
+   "url": "https://event.bymyway.com/curated/huang-zhaochen-muse-2/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/huang-zhaochen-muse-2",
+    "event.bymyway.com/curated/huang-zhaochen-muse-2",
+    "event.bymyway.com/huang-zhaochen-muse-2",
+    "huang-zhaochen-muse-2.bymyway.com",
+    "huang-zhaochen-muse-2.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "reg:hong-jiahong-muse",
    "name": "洪嘉鴻｜珠算九段、心算十段，高強珠心算數學創辦人",
    "desc": "洪嘉鴻，台南高強珠心算數學補習班創辦人兼主任，珠算九段、心算十段、商業計算技術士乙級，台南市補習教育事業協會第十三屆理事長。小班制個別指導、家教式個性化教學，東區、南區兩分班，免費一堂課試聽。",
@@ -10241,5 +10264,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:20:03Z"
+ "generated": "2026-12-19T03:21:45Z"
 }
