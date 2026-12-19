@@ -117,6 +117,29 @@
    "aliases": []
   },
   {
+   "id": "bni-oneonone",
+   "name": "BNI AI 一對一訪談室・通用版",
+   "desc": "BNI AI 一對一訪談室通用版：任何會員都能用，用聊天完成你的四表一卡。ChatGPT 真人語音對答為主力，這一頁聽寫訪談為備用，說「下一題」才進下一題，不催促。",
+   "url": "https://event.bymyway.com/curated/bni-oneonone/",
+   "repoUrl": "https://github.com/Coach1973/bni-oneonone",
+   "repo": "bni-oneonone",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "bni-oneonone.bymyway.com",
+    "bni-oneonone.netlify.app",
+    "coach1973.github.io/bni-oneonone",
+    "event.bymyway.com/bni-oneonone",
+    "event.bymyway.com/curated/bni-oneonone"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "bni-1on1",
    "name": "BNI AI 一對一訪談室｜用聊天，完成你的四表一卡",
    "desc": "一位有耐心的 AI 記者，陪你用語音慢慢說出自己的故事，完成四表一卡。",
@@ -11032,5 +11055,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T20:11:08Z"
+ "generated": "2026-12-19T20:14:56Z"
 }
