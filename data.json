@@ -117,6 +117,29 @@
    "aliases": []
   },
   {
+   "id": "xu-yiru-muse",
+   "name": "許怡如｜鹿之心美學・臉部皮膚管理",
+   "desc": "許怡如，鹿之心美學負責人，台南仁德太興路 97 號。臉部皮膚管理、半永久紋綉、美甲美睫、熱蠟除毛，無壓力服務，Google 評價 5.0 分。",
+   "url": "https://event.bymyway.com/curated/xu-yiru-muse/",
+   "repoUrl": "https://github.com/Coach1973/xu-yiru-muse",
+   "repo": "xu-yiru-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/xu-yiru-muse",
+    "event.bymyway.com/curated/xu-yiru-muse",
+    "event.bymyway.com/xu-yiru-muse",
+    "xu-yiru-muse.bymyway.com",
+    "xu-yiru-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "skyteam",
    "name": "人才軍火庫顧問師天團",
    "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
@@ -246,6 +269,29 @@
     "event.bymyway.com/lin-yihong-muse",
     "lin-yihong-muse.bymyway.com",
     "lin-yihong-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reg:lin-renchao-muse",
+   "name": "林仁超｜樂活繡創意刺繡創辦人・一件也繡的台南電腦刺繡",
+   "desc": "林仁超，台南樂活繡創意刺繡創辦人。平面設計師轉電腦刺繡、無師自通15年，少量客製一件也接，直接把圖案文字繡在成品上。BNI真鑽鈦金分會團體服代表。",
+   "url": "https://event.bymyway.com/curated/lin-renchao-muse/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lin-renchao-muse",
+    "event.bymyway.com/curated/lin-renchao-muse",
+    "event.bymyway.com/lin-renchao-muse",
+    "lin-renchao-muse.bymyway.com",
+    "lin-renchao-muse.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-19",
@@ -10521,5 +10567,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:47:22Z"
+ "generated": "2026-12-19T03:49:34Z"
 }
