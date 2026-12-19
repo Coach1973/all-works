@@ -1022,6 +1022,29 @@
    "aliases": []
   },
   {
+   "id": "cai-chenghong-muse",
+   "name": "蔡丞弘｜商用飲水設備・台品飲水設備有限公司",
+   "desc": "蔡丞弘，台品飲水設備有限公司負責人，專注商用飲水設備、淨水器、三溫飲水機、全戶過濾、軟水設備、濾心耗材更換與維修。",
+   "url": "https://event.bymyway.com/curated/cai-chenghong-muse/",
+   "repoUrl": "https://github.com/Coach1973/cai-chenghong-muse",
+   "repo": "cai-chenghong-muse",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "cai-chenghong-muse.bymyway.com",
+    "cai-chenghong-muse.netlify.app",
+    "coach1973.github.io/cai-chenghong-muse",
+    "event.bymyway.com/cai-chenghong-muse",
+    "event.bymyway.com/curated/cai-chenghong-muse"
+   ],
+   "cat": "策展・食",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "all-works",
    "name": "完整作品一覽（教練自用清單，noindex）",
    "desc": "完整作品一覽（教練自用清單，noindex）",
@@ -10682,5 +10705,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:53:13Z"
+ "generated": "2026-12-19T03:54:04Z"
 }
