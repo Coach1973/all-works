@@ -163,6 +163,31 @@
    "aliases": []
   },
   {
+   "id": "reg:kang-wenbin-muse",
+   "name": "康文彬律師｜企業顧問・加盟合約・強制執行",
+   "desc": "台南康文彬律師：民事執行處出身，專長企業常年法律顧問、加盟合約、強制執行、家事與消費糾紛。",
+   "url": "https://event.bymyway.com/curated/kang-wenbin-muse/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/kang-wenbin-muse",
+    "event.bymyway.com/curated/kang-wenbin-muse",
+    "event.bymyway.com/kang-wenbin-muse",
+    "kang-wenbin-muse.bymyway.com",
+    "kang-wenbin-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "康律師"
+   ]
+  },
+  {
    "id": "reg:huang-zhaochen-muse-3",
    "name": "黃兆臣｜一一空間製造所主理人",
    "desc": "黃兆臣，原名黃一恭，一一空間製造所主理人。從騎樓研究、365合日旅所到老屋與商業空間，設計同時製造，讓空間成為一種溝通。",
@@ -10310,5 +10335,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T03:25:23Z"
+ "generated": "2026-12-19T03:29:49Z"
 }
