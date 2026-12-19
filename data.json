@@ -48,6 +48,29 @@
    "aliases": []
   },
   {
+   "id": "skyteam",
+   "name": "人才軍火庫顧問師天團",
+   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
+   "url": "https://event.bymyway.com/curated/skyteam/",
+   "repoUrl": "https://github.com/Coach1973/skyteam",
+   "repo": "skyteam",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/skyteam",
+    "event.bymyway.com/curated/skyteam",
+    "event.bymyway.com/skyteam",
+    "skyteam.bymyway.com",
+    "skyteam.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -71,10 +94,33 @@
    "aliases": []
   },
   {
+   "id": "mac-openclaw-workflows",
+   "name": "mac-openclaw-workflows",
+   "desc": "",
+   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repo": "mac-openclaw-workflows",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/mac-openclaw-workflows",
+    "event.bymyway.com/curated/mac-openclaw-workflows",
+    "event.bymyway.com/mac-openclaw-workflows",
+    "mac-openclaw-workflows.bymyway.com",
+    "mac-openclaw-workflows.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-19",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "luo-zilin-muse",
-   "name": "羅姿麟｜自然醫學博士・達弘生物科技董事長",
-   "desc": "羅姿麟，媒體口中的羅醫師、自然醫學博士，達弘生物科技董事長。養生應從養肝開始——她把自然醫學的日常，活成了企業與人生的底氣。",
-   "url": "https://event.bymyway.com/curated/luo-zilin-muse/",
+   "name": "luo-zilin-muse",
+   "desc": "",
+   "url": "https://github.com/Coach1973/luo-zilin-muse",
    "repoUrl": "https://github.com/Coach1973/luo-zilin-muse",
    "repo": "luo-zilin-muse",
    "private": true,
@@ -86,9 +132,9 @@
     "luo-zilin-muse.bymyway.com",
     "luo-zilin-muse.netlify.app"
    ],
-   "cat": "教練個人創作",
+   "cat": "程式／內部倉庫",
    "updated": "2026-12-19",
-   "inRegistry": true,
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -211,6 +257,29 @@
    "aliases": []
   },
   {
+   "id": "chen-kuncheng-muse",
+   "name": "陳坤成｜從台積電工程師到石斑魚復仇者聯盟",
+   "desc": "陳坤成，高雄永安新港社合執行長。2016年霸王寒流後辭去台積電工程師工作返鄉，與太太蘇郁暄打造蘇班長安心石斑品牌、建立電商平台，111年榮獲第三屆農村領航獎。",
+   "url": "https://event.bymyway.com/curated/chen-kuncheng-muse/",
+   "repoUrl": "https://github.com/Coach1973/chen-kuncheng-muse",
+   "repo": "chen-kuncheng-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "chen-kuncheng-muse.bymyway.com",
+    "chen-kuncheng-muse.netlify.app",
+    "coach1973.github.io/chen-kuncheng-muse",
+    "event.bymyway.com/chen-kuncheng-muse",
+    "event.bymyway.com/curated/chen-kuncheng-muse"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "cai-ruinong-muse",
    "name": "蔡瑞穠｜台南命名專家・道家陰陽五術研究院",
    "desc": "蔡瑞穠大師，台南命名專家，超過 30 年命理實戰經驗、論命數十萬人次。新生兒命名、改名、企業命名，融合八字、紫微斗數、節氣、筆劃數、梅花易數、五行格局、生肖、九宮十神，滿意保證無限續取，終身免費一對一諮詢。",
@@ -321,29 +390,6 @@
     "tainan-shangquan.netlify.app"
    ],
    "cat": "GitHub 網頁",
-   "updated": "2026-12-18",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "mac-openclaw-workflows",
-   "name": "mac-openclaw-workflows",
-   "desc": "",
-   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repo": "mac-openclaw-workflows",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/mac-openclaw-workflows",
-    "event.bymyway.com/curated/mac-openclaw-workflows",
-    "event.bymyway.com/mac-openclaw-workflows",
-    "mac-openclaw-workflows.bymyway.com",
-    "mac-openclaw-workflows.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
    "updated": "2026-12-18",
    "inRegistry": false,
    "delisted": false,
@@ -635,29 +681,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "skyteam",
-   "name": "人才軍火庫顧問師天團",
-   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
-   "url": "https://event.bymyway.com/curated/skyteam/",
-   "repoUrl": "https://github.com/Coach1973/skyteam",
-   "repo": "skyteam",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/skyteam",
-    "event.bymyway.com/curated/skyteam",
-    "event.bymyway.com/skyteam",
-    "skyteam.bymyway.com",
-    "skyteam.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-15",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "jarvis-orb",
@@ -9963,5 +9986,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T00:55:09Z"
+ "generated": "2026-12-19T02:39:50Z"
 }
