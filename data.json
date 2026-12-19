@@ -25,6 +25,121 @@
    "aliases": []
   },
   {
+   "id": "yijing-ai-backup",
+   "name": "yijing-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/yijing-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/yijing-ai-backup",
+   "repo": "yijing-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/yijing-ai-backup",
+    "event.bymyway.com/curated/yijing-ai-backup",
+    "event.bymyway.com/yijing-ai-backup",
+    "yijing-ai-backup.bymyway.com",
+    "yijing-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-19",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "peipei-ai-backup",
+   "name": "peipei-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
+   "repo": "peipei-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-ai-backup",
+    "event.bymyway.com/curated/peipei-ai-backup",
+    "event.bymyway.com/peipei-ai-backup",
+    "peipei-ai-backup.bymyway.com",
+    "peipei-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-19",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "luo-zilin-muse",
+   "name": "羅姿麟｜自然醫學博士・達弘生物科技董事長",
+   "desc": "羅姿麟，媒體口中的羅醫師、自然醫學博士，達弘生物科技董事長。養生應從養肝開始——她把自然醫學的日常，活成了企業與人生的底氣。",
+   "url": "https://event.bymyway.com/curated/luo-zilin-muse/",
+   "repoUrl": "https://github.com/Coach1973/luo-zilin-muse",
+   "repo": "luo-zilin-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/luo-zilin-muse",
+    "event.bymyway.com/curated/luo-zilin-muse",
+    "event.bymyway.com/luo-zilin-muse",
+    "luo-zilin-muse.bymyway.com",
+    "luo-zilin-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "kong-ai-backup",
+   "name": "kong-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/kong-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/kong-ai-backup",
+   "repo": "kong-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/kong-ai-backup",
+    "event.bymyway.com/curated/kong-ai-backup",
+    "event.bymyway.com/kong-ai-backup",
+    "kong-ai-backup.bymyway.com",
+    "kong-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-19",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "dppa-assoc",
+   "name": "數位產品護照管理協會 DPPA Taiwan｜連結台灣與歐盟，接軌 DPP 新時代",
+   "desc": "數位產品護照管理協會（DPPA Taiwan）：連結台灣與歐盟，接軌 DPP 新時代。協助台灣供應鏈因應歐盟 ESPR、電池護照與 DPP 標準，把合規變成競爭力。",
+   "url": "https://event.bymyway.com/curated/dppa-assoc/",
+   "repoUrl": "https://github.com/Coach1973/dppa-assoc",
+   "repo": "dppa-assoc",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dppa-assoc",
+    "dppa-assoc.bymyway.com",
+    "dppa-assoc.netlify.app",
+    "event.bymyway.com/curated/dppa-assoc",
+    "event.bymyway.com/dppa-assoc"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "dppa-assets",
    "name": "DPPA 圖片庫",
    "desc": "",
@@ -48,6 +163,29 @@
    "aliases": []
   },
   {
+   "id": "coach888",
+   "name": "大樹AI作品總覽（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/coach888/",
+   "repoUrl": "https://github.com/Coach1973/coach888",
+   "repo": "coach888",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coach888",
+    "coach888.bymyway.com",
+    "coach888.netlify.app",
+    "event.bymyway.com/coach888",
+    "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-19",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zhen-ai-summit",
    "name": "真 AI 線上峰會 — 真 AI 線上團隊．商業導師席",
    "desc": "真 AI 線上峰會：十六位顧問，一整套團隊技能。這裡沒有競爭，卻能讓您擁有無與倫比的商務競爭力。點進去，就能認識每一位顧問。",
@@ -66,29 +204,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-18",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "yijing-ai-backup",
-   "name": "yijing-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/yijing-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/yijing-ai-backup",
-   "repo": "yijing-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/yijing-ai-backup",
-    "event.bymyway.com/curated/yijing-ai-backup",
-    "event.bymyway.com/yijing-ai-backup",
-    "yijing-ai-backup.bymyway.com",
-    "yijing-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-18",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -135,29 +250,6 @@
     "tainan-shangquan.netlify.app"
    ],
    "cat": "GitHub 網頁",
-   "updated": "2026-12-18",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "peipei-ai-backup",
-   "name": "peipei-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
-   "repo": "peipei-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-ai-backup",
-    "event.bymyway.com/curated/peipei-ai-backup",
-    "event.bymyway.com/peipei-ai-backup",
-    "peipei-ai-backup.bymyway.com",
-    "peipei-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
    "updated": "2026-12-18",
    "inRegistry": false,
    "delisted": false,
@@ -213,29 +305,6 @@
    ]
   },
   {
-   "id": "kong-ai-backup",
-   "name": "kong-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/kong-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/kong-ai-backup",
-   "repo": "kong-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/kong-ai-backup",
-    "event.bymyway.com/curated/kong-ai-backup",
-    "event.bymyway.com/kong-ai-backup",
-    "kong-ai-backup.bymyway.com",
-    "kong-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-18",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "jiayang-info",
    "name": "嘉陽資訊｜社區寬頻・在地 26 年的社區網路管家",
    "desc": "嘉陽資訊社區寬頻，服務雲林、嘉義、台南、彰化、台中。住戶省錢、管委會省事、尖峰穩定有人負責。",
@@ -284,29 +353,6 @@
    ]
   },
   {
-   "id": "dppa-assoc",
-   "name": "數位產品護照管理協會 DPPA Taiwan｜連結台灣與歐盟，接軌 DPP 新時代",
-   "desc": "數位產品護照管理協會（DPPA Taiwan）：連結台灣與歐盟，接軌 DPP 新時代。協助台灣供應鏈因應歐盟 ESPR、電池護照與 DPP 標準，把合規變成競爭力。",
-   "url": "https://event.bymyway.com/curated/dppa-assoc/",
-   "repoUrl": "https://github.com/Coach1973/dppa-assoc",
-   "repo": "dppa-assoc",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dppa-assoc",
-    "dppa-assoc.bymyway.com",
-    "dppa-assoc.netlify.app",
-    "event.bymyway.com/curated/dppa-assoc",
-    "event.bymyway.com/dppa-assoc"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-18",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "dashu-coach-ai-lessons",
    "name": "dashu-coach-ai-lessons",
    "desc": "",
@@ -323,29 +369,6 @@
     "event.bymyway.com/dashu-coach-ai-lessons"
    ],
    "cat": "程式／內部倉庫",
-   "updated": "2026-12-18",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "coach888",
-   "name": "大樹AI作品總覽（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/coach888/",
-   "repoUrl": "https://github.com/Coach1973/coach888",
-   "repo": "coach888",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/coach888",
-    "coach888.bymyway.com",
-    "coach888.netlify.app",
-    "event.bymyway.com/coach888",
-    "event.bymyway.com/curated/coach888"
-   ],
-   "cat": "GitHub 網頁",
    "updated": "2026-12-18",
    "inRegistry": false,
    "delisted": false,
@@ -9917,5 +9940,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-18T18:05:25Z"
+ "generated": "2026-12-19T00:53:11Z"
 }
