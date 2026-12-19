@@ -211,6 +211,29 @@
    "aliases": []
   },
   {
+   "id": "guo-zhenghui-muse",
+   "name": "郭政輝 Brian｜左手拿電鑽，右手做品牌",
+   "desc": "郭政輝 Brian：商業電工、布萊恩顧問有限公司代表人、品牌行銷顧問與講師。左手拿電鑽，右手做品牌，做生意就像談戀愛。",
+   "url": "https://event.bymyway.com/curated/guo-zhenghui-muse/",
+   "repoUrl": "https://github.com/Coach1973/guo-zhenghui-muse",
+   "repo": "guo-zhenghui-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/guo-zhenghui-muse",
+    "event.bymyway.com/curated/guo-zhenghui-muse",
+    "event.bymyway.com/guo-zhenghui-muse",
+    "guo-zhenghui-muse.bymyway.com",
+    "guo-zhenghui-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "go",
    "name": "大樹入口",
    "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
@@ -10057,5 +10080,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T02:51:16Z"
+ "generated": "2026-12-19T02:56:43Z"
 }
