@@ -117,6 +117,29 @@
    "aliases": []
   },
   {
+   "id": "yang-zhifang-muse",
+   "name": "楊志芳｜台南應用科技大學應用英語系副教授",
+   "desc": "楊志芳，台南應用科技大學應用英語系副教授。專長英語導覽解說、外語導遊領隊、國際交流計劃、海外實習。曾任崑山科技大學國際長、南應大應用英語系系主任、國際暨兩岸事務中心主任。",
+   "url": "https://event.bymyway.com/curated/yang-zhifang-muse/",
+   "repoUrl": "https://github.com/Coach1973/yang-zhifang-muse",
+   "repo": "yang-zhifang-muse",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/yang-zhifang-muse",
+    "event.bymyway.com/curated/yang-zhifang-muse",
+    "event.bymyway.com/yang-zhifang-muse",
+    "yang-zhifang-muse.bymyway.com",
+    "yang-zhifang-muse.netlify.app"
+   ],
+   "cat": "策展・行",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "yang-zhifan-muse",
    "name": "楊智帆｜感情語錄作家・網路行銷 @me26cc",
    "desc": "楊智帆（@me26cc）感情語錄作家、心情語錄、KOL、商業拍攝、網路行銷。自娛娛人，只說一句就懂的話。",
@@ -232,6 +255,29 @@
    "aliases": []
   },
   {
+   "id": "wu-tailiang-muse",
+   "name": "吳泰良｜南應大應英系助理教授・速意翻譯社顧問",
+   "desc": "吳泰良，台南應用科技大學應用英語系助理教授、高雄速意翻譯社顧問。英日語文口筆譯、文案專業翻譯、會展活動口筆譯，語言搭橋，溝通無界。",
+   "url": "https://event.bymyway.com/curated/wu-tailiang-muse/",
+   "repoUrl": "https://github.com/Coach1973/wu-tailiang-muse",
+   "repo": "wu-tailiang-muse",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-tailiang-muse",
+    "event.bymyway.com/curated/wu-tailiang-muse",
+    "event.bymyway.com/wu-tailiang-muse",
+    "wu-tailiang-muse.bymyway.com",
+    "wu-tailiang-muse.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "wu-sangui-muse",
    "name": "吳三貴｜買車找我就對了",
    "desc": "吳三貴，南都汽車 TOYOTA 西台南營業所銷售課長。新車販售、試駕預約、購車優惠諮詢與車輛相關服務。",
@@ -278,6 +324,29 @@
    "aliases": []
   },
   {
+   "id": "wang-jingwen-muse",
+   "name": "王靖雯｜鉑點品牌整合行銷 BODIAN 設計總監",
+   "desc": "王靖雯，平面廣告設計師與品牌規劃主理人，鉑點品牌整合行銷（BODIAN）設計總監。幫品牌從 CIS、包裝到 LINE OA 一條龍整合，為品牌找出關鍵的點。",
+   "url": "https://event.bymyway.com/curated/wang-jingwen-muse/",
+   "repoUrl": "https://github.com/Coach1973/wang-jingwen-muse",
+   "repo": "wang-jingwen-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wang-jingwen-muse",
+    "event.bymyway.com/curated/wang-jingwen-muse",
+    "event.bymyway.com/wang-jingwen-muse",
+    "wang-jingwen-muse.bymyway.com",
+    "wang-jingwen-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "tainan-shangquan",
    "name": "大臺南商圈整合計劃 · 大台南策展中心",
    "desc": "",
@@ -301,59 +370,13 @@
    "aliases": []
   },
   {
-   "id": "skyteam",
-   "name": "人才軍火庫顧問師天團",
-   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
-   "url": "https://event.bymyway.com/curated/skyteam/",
-   "repoUrl": "https://github.com/Coach1973/skyteam",
-   "repo": "skyteam",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/skyteam",
-    "event.bymyway.com/curated/skyteam",
-    "event.bymyway.com/skyteam",
-    "skyteam.bymyway.com",
-    "skyteam.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "reg:wang-jingwen-muse",
-   "name": "王靖雯｜鉑點品牌整合行銷 BODIAN 設計總監",
-   "desc": "王靖雯，平面廣告設計師與品牌規劃主理人，鉑點品牌整合行銷（BODIAN）設計總監。幫品牌從 CIS、包裝到 LINE OA 一條龍整合，為品牌找出關鍵的點。",
-   "url": "https://event.bymyway.com/curated/wang-jingwen-muse/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/wang-jingwen-muse",
-    "event.bymyway.com/curated/wang-jingwen-muse",
-    "event.bymyway.com/wang-jingwen-muse",
-    "wang-jingwen-muse.bymyway.com",
-    "wang-jingwen-muse.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "reg:song-yingxuan-muse",
+   "id": "song-yingxuan-muse",
    "name": "宋映璇｜昇陽資產管理董事長・永義房屋運河安平加盟店負責人",
    "desc": "宋映璇，昇陽資產管理董事長、永義房屋運河安平加盟店負責人／店東。從成交服務走向以人為本的在地資產決策，專注家庭房產盤點與傳承規劃。",
    "url": "https://event.bymyway.com/curated/song-yingxuan-muse/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
+   "repoUrl": "https://github.com/Coach1973/song-yingxuan-muse",
+   "repo": "song-yingxuan-muse",
+   "private": true,
    "archived": false,
    "keys": [
     "coach1973.github.io/song-yingxuan-muse",
@@ -370,114 +393,20 @@
    "aliases": []
   },
   {
-   "id": "reg:lin-xinhong-muse",
-   "name": "林信宏｜智匯保經行銷總監・真鑽鈦金分會產險代表",
-   "desc": "林信宏，BNI 大台南南區真鑽鈦金分會產物保險業代表，智匯保經行銷總監。協助企業與個人規劃車險、商業產險、財產與責任保障。",
-   "url": "https://event.bymyway.com/curated/lin-xinhong-muse/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
+   "id": "skyteam",
+   "name": "人才軍火庫顧問師天團",
+   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
+   "url": "https://event.bymyway.com/curated/skyteam/",
+   "repoUrl": "https://github.com/Coach1973/skyteam",
+   "repo": "skyteam",
+   "private": true,
    "archived": false,
    "keys": [
-    "coach1973.github.io/lin-xinhong-muse",
-    "event.bymyway.com/curated/lin-xinhong-muse",
-    "event.bymyway.com/lin-xinhong-muse",
-    "lin-xinhong-muse.bymyway.com",
-    "lin-xinhong-muse.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "reg:li-mengzhe-muse",
-   "name": "李孟哲｜歐格睡眠館・佳里客製化床墊",
-   "desc": "李孟哲，BNI 真鑽分會床墊業代表，台南佳里歐格睡眠館。乳膠、泡棉、記憶膠床墊訂做，嬰兒床墊到露營床墊量身客製，門市試躺、全台配送、舊床回收。",
-   "url": "https://event.bymyway.com/curated/li-mengzhe-muse/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/li-mengzhe-muse",
-    "event.bymyway.com/curated/li-mengzhe-muse",
-    "event.bymyway.com/li-mengzhe-muse",
-    "li-mengzhe-muse.bymyway.com",
-    "li-mengzhe-muse.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "reg:guo-fengzhi-muse",
-   "name": "郭峯志｜峯億車業 FENGYI AUTO・嚴選中古車與高價收購",
-   "desc": "郭峯志，台南峯億車業。嚴選中古車、高價收購、汽車貸款、保修保養，在庫以 BMW、Mercedes-Benz 歐系豪華車為主。台南市南區永成路三段 440 號，0909-307-683。",
-   "url": "https://event.bymyway.com/curated/guo-fengzhi-muse/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/guo-fengzhi-muse",
-    "event.bymyway.com/curated/guo-fengzhi-muse",
-    "event.bymyway.com/guo-fengzhi-muse",
-    "guo-fengzhi-muse.bymyway.com",
-    "guo-fengzhi-muse.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "reg:du-yangjun-muse",
-   "name": "杜泱峻｜煦多甜點禮盒主理人・金城青商 2025 會長",
-   "desc": "杜泱峻，台南常溫甜點禮盒「煦多甜點 Nice &amp; Warm」主理人，2025 年台南市金城國際青年商會第 34 屆會長，帶領分會拿下全國壘球冠軍，承辦 2026 全國分會長當選人研習營。",
-   "url": "https://event.bymyway.com/curated/du-yangjun-muse/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/du-yangjun-muse",
-    "du-yangjun-muse.bymyway.com",
-    "du-yangjun-muse.netlify.app",
-    "event.bymyway.com/curated/du-yangjun-muse",
-    "event.bymyway.com/du-yangjun-muse"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "全會長"
-   ]
-  },
-  {
-   "id": "reg:chen-jianqing-muse",
-   "name": "陳建清｜亞諾系統科技・電信系統整合與智能弱電",
-   "desc": "陳建清，亞諾系統科技。從電信系統整合出發，擴展到智能弱電：監視錄影系統、傳統總機升級 IP 總機、弱電設備維護合約與新建專案。深耕台灣，服務延伸越南、菲律賓、印尼。",
-   "url": "https://event.bymyway.com/curated/chen-jianqing-muse/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "chen-jianqing-muse.bymyway.com",
-    "chen-jianqing-muse.netlify.app",
-    "coach1973.github.io/chen-jianqing-muse",
-    "event.bymyway.com/chen-jianqing-muse",
-    "event.bymyway.com/curated/chen-jianqing-muse"
+    "coach1973.github.io/skyteam",
+    "event.bymyway.com/curated/skyteam",
+    "event.bymyway.com/skyteam",
+    "skyteam.bymyway.com",
+    "skyteam.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-19",
@@ -579,6 +508,29 @@
    "aliases": []
   },
   {
+   "id": "lin-xinhong-muse",
+   "name": "林信宏｜智匯保經行銷總監・真鑽鈦金分會產險代表",
+   "desc": "林信宏，BNI 大台南南區真鑽鈦金分會產物保險業代表，智匯保經行銷總監。協助企業與個人規劃車險、商業產險、財產與責任保障。",
+   "url": "https://event.bymyway.com/curated/lin-xinhong-muse/",
+   "repoUrl": "https://github.com/Coach1973/lin-xinhong-muse",
+   "repo": "lin-xinhong-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lin-xinhong-muse",
+    "event.bymyway.com/curated/lin-xinhong-muse",
+    "event.bymyway.com/lin-xinhong-muse",
+    "lin-xinhong-muse.bymyway.com",
+    "lin-xinhong-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "lin-renchao-muse",
    "name": "林仁超｜樂活繡創意刺繡創辦人・一件也繡的台南電腦刺繡",
    "desc": "林仁超，台南樂活繡創意刺繡創辦人。平面設計師轉電腦刺繡、無師自通15年，少量客製一件也接，直接把圖案文字繡在成品上。BNI真鑽鈦金分會團體服代表。",
@@ -625,6 +577,29 @@
    "aliases": [
     "李老師"
    ]
+  },
+  {
+   "id": "li-mengzhe-muse",
+   "name": "李孟哲｜歐格睡眠館・佳里客製化床墊",
+   "desc": "李孟哲，BNI 真鑽分會床墊業代表，台南佳里歐格睡眠館。乳膠、泡棉、記憶膠床墊訂做，嬰兒床墊到露營床墊量身客製，門市試躺、全台配送、舊床回收。",
+   "url": "https://event.bymyway.com/curated/li-mengzhe-muse/",
+   "repoUrl": "https://github.com/Coach1973/li-mengzhe-muse",
+   "repo": "li-mengzhe-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/li-mengzhe-muse",
+    "event.bymyway.com/curated/li-mengzhe-muse",
+    "event.bymyway.com/li-mengzhe-muse",
+    "li-mengzhe-muse.bymyway.com",
+    "li-mengzhe-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "kong-ai-backup",
@@ -887,6 +862,29 @@
    "aliases": []
   },
   {
+   "id": "guo-fengzhi-muse",
+   "name": "郭峯志｜峯億車業 FENGYI AUTO・嚴選中古車與高價收購",
+   "desc": "郭峯志，台南峯億車業。嚴選中古車、高價收購、汽車貸款、保修保養，在庫以 BMW、Mercedes-Benz 歐系豪華車為主。台南市南區永成路三段 440 號，0909-307-683。",
+   "url": "https://event.bymyway.com/curated/guo-fengzhi-muse/",
+   "repoUrl": "https://github.com/Coach1973/guo-fengzhi-muse",
+   "repo": "guo-fengzhi-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/guo-fengzhi-muse",
+    "event.bymyway.com/curated/guo-fengzhi-muse",
+    "event.bymyway.com/guo-fengzhi-muse",
+    "guo-fengzhi-muse.bymyway.com",
+    "guo-fengzhi-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "gu-yuze-muse",
    "name": "古禹澤｜南方酒館創辦人・蘭花刀主唱 KU",
    "desc": "古禹澤，15 年音樂人，南方酒館創辦人，蘭花刀 Orchid Sword 主唱 KU。在臺南留一個讓在地音樂人與客人有歸屬感的舞台。",
@@ -932,6 +930,31 @@
    "unlistedAt": "",
    "aliases": [
     "大教練"
+   ]
+  },
+  {
+   "id": "du-yangjun-muse",
+   "name": "杜泱峻｜煦多甜點禮盒主理人・金城青商 2025 會長",
+   "desc": "杜泱峻，台南常溫甜點禮盒「煦多甜點 Nice &amp; Warm」主理人，2025 年台南市金城國際青年商會第 34 屆會長，帶領分會拿下全國壘球冠軍，承辦 2026 全國分會長當選人研習營。",
+   "url": "https://event.bymyway.com/curated/du-yangjun-muse/",
+   "repoUrl": "https://github.com/Coach1973/du-yangjun-muse",
+   "repo": "du-yangjun-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/du-yangjun-muse",
+    "du-yangjun-muse.bymyway.com",
+    "du-yangjun-muse.netlify.app",
+    "event.bymyway.com/curated/du-yangjun-muse",
+    "event.bymyway.com/du-yangjun-muse"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "全會長"
    ]
   },
   {
@@ -1110,6 +1133,29 @@
     "coach1973.github.io/chen-kuncheng-muse",
     "event.bymyway.com/chen-kuncheng-muse",
     "event.bymyway.com/curated/chen-kuncheng-muse"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-19",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "chen-jianqing-muse",
+   "name": "陳建清｜亞諾系統科技・電信系統整合與智能弱電",
+   "desc": "陳建清，亞諾系統科技。從電信系統整合出發，擴展到智能弱電：監視錄影系統、傳統總機升級 IP 總機、弱電設備維護合約與新建專案。深耕台灣，服務延伸越南、菲律賓、印尼。",
+   "url": "https://event.bymyway.com/curated/chen-jianqing-muse/",
+   "repoUrl": "https://github.com/Coach1973/chen-jianqing-muse",
+   "repo": "chen-jianqing-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "chen-jianqing-muse.bymyway.com",
+    "chen-jianqing-muse.netlify.app",
+    "coach1973.github.io/chen-jianqing-muse",
+    "event.bymyway.com/chen-jianqing-muse",
+    "event.bymyway.com/curated/chen-jianqing-muse"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-19",
@@ -10825,5 +10871,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-19T04:45:54Z"
+ "generated": "2026-12-19T07:27:03Z"
 }
