@@ -188,6 +188,29 @@
    "aliases": []
   },
   {
+   "id": "rueihungma",
+   "name": "店面戰神小馬哥 馬瑞鴻｜33 年，我在街頭幫夢想找一個門牌",
+   "desc": "馬瑞鴻（Alain Ma），店面戰神小馬哥。33 年店面租賃買賣經驗，專營百貨商圈、連鎖品牌展店、醫美診所與黃金店面規劃。",
+   "url": "https://event.bymyway.com/curated/rueihungma/",
+   "repoUrl": "https://github.com/Coach1973/rueihungma",
+   "repo": "rueihungma",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/rueihungma",
+    "event.bymyway.com/curated/rueihungma",
+    "event.bymyway.com/rueihungma",
+    "rueihungma.bymyway.com",
+    "rueihungma.netlify.app"
+   ],
+   "cat": "策展・衣",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "qiu-huiting",
    "name": "邱惠婷｜修好東西，也把人聚回來",
    "desc": "邱惠婷，台南應用科技大學美術系畢業，熱帶魚康輔社指導老師 28 年，台南市台南應用科技大學校友會第九屆理事長，EXE.3C 數位維修中心專案經理。修好東西，也把人聚回來。",
@@ -371,6 +394,31 @@
    "unlistedAt": "",
    "aliases": [
     "千律師"
+   ]
+  },
+  {
+   "id": "lianchiyu",
+   "name": "連啓佑老師｜台灣搜尋產業先驅・SEO × GEO 搜尋行銷顧問",
+   "desc": "連啓佑，將能數位行銷創辦人暨執行長，27 年搜尋產業經驗，2002 年推出台灣最早的 SEO 服務。著有《AI 搜尋策略優化與實務》《人生演算法》《網站績效分析與管理》。",
+   "url": "https://event.bymyway.com/curated/lianchiyu/",
+   "repoUrl": "https://github.com/Coach1973/lianchiyu",
+   "repo": "lianchiyu",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lianchiyu",
+    "event.bymyway.com/curated/lianchiyu",
+    "event.bymyway.com/lianchiyu",
+    "lianchiyu.bymyway.com",
+    "lianchiyu.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": true,
+   "unlistedAt": "2026-11-14 19:46",
+   "aliases": [
+    "連老師"
    ]
   },
   {
@@ -1790,31 +1838,6 @@
    "unlistedAt": "",
    "aliases": [
     "大教練"
-   ]
-  },
-  {
-   "id": "lianchiyu",
-   "name": "連啓佑老師｜台灣搜尋產業先驅・SEO × GEO 搜尋行銷顧問",
-   "desc": "連啓佑，將能數位行銷創辦人暨執行長，27 年搜尋產業經驗，2002 年推出台灣最早的 SEO 服務。著有《AI 搜尋策略優化與實務》《人生演算法》《網站績效分析與管理》。",
-   "url": "https://event.bymyway.com/curated/lianchiyu/",
-   "repoUrl": "https://github.com/Coach1973/lianchiyu",
-   "repo": "lianchiyu",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/lianchiyu",
-    "event.bymyway.com/curated/lianchiyu",
-    "event.bymyway.com/lianchiyu",
-    "lianchiyu.bymyway.com",
-    "lianchiyu.netlify.app"
-   ],
-   "cat": "策展・樂",
-   "updated": "2026-12-18",
-   "inRegistry": true,
-   "delisted": true,
-   "unlistedAt": "2026-11-14 19:46",
-   "aliases": [
-    "連老師"
    ]
   },
   {
@@ -11147,5 +11170,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-20T12:03:52Z"
+ "generated": "2026-12-20T13:40:09Z"
 }
