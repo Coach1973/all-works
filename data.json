@@ -2,31 +2,6 @@
  "owner": "Coach1973",
  "items": [
   {
-   "id": "reg:ganjing-analysis",
-   "name": "乾淨世界頻道全盤分析｜大樹教練輕鬆聊",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/ganjing-analysis/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/ganjing-analysis",
-    "event.bymyway.com/curated/ganjing-analysis",
-    "event.bymyway.com/ganjing-analysis",
-    "ganjing-analysis.bymyway.com",
-    "ganjing-analysis.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-21",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "ganjing-monthly-plan",
    "name": "乾淨世界頻道每月四支錄製規劃",
    "desc": "",
@@ -48,6 +23,31 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "ganjing-analysis",
+   "name": "乾淨世界頻道全盤分析｜大樹教練輕鬆聊",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/ganjing-analysis/",
+   "repoUrl": "https://github.com/Coach1973/ganjing-analysis",
+   "repo": "ganjing-analysis",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/ganjing-analysis",
+    "event.bymyway.com/curated/ganjing-analysis",
+    "event.bymyway.com/ganjing-analysis",
+    "ganjing-analysis.bymyway.com",
+    "ganjing-analysis.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-21",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
   },
   {
    "id": "zhecheng-1on1-audio",
@@ -11243,5 +11243,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-20T17:31:45Z"
+ "generated": "2026-12-20T17:32:48Z"
 }
