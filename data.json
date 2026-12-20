@@ -48,6 +48,31 @@
    "aliases": []
   },
   {
+   "id": "yu-shang-en",
+   "name": "余尚恩博士｜AI 財商 × 騎走讀高雄",
+   "desc": "余尚恩博士，成功大學財務金融博士、經濟部雙中級 AI 應用規劃師、國立屏東科技大學助理教授。用 AI 讀懂財報，騎著單車讀懂高雄。",
+   "url": "https://event.bymyway.com/curated/yu-shang-en/",
+   "repoUrl": "https://github.com/Coach1973/yu-shang-en",
+   "repo": "yu-shang-en",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/yu-shang-en",
+    "event.bymyway.com/curated/yu-shang-en",
+    "event.bymyway.com/yu-shang-en",
+    "yu-shang-en.bymyway.com",
+    "yu-shang-en.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": true,
+   "unlistedAt": "2026-11-14 19:46",
+   "aliases": [
+    "余博士"
+   ]
+  },
+  {
    "id": "yijing-ai-backup",
    "name": "yijing-ai-backup",
    "desc": "",
@@ -64,6 +89,75 @@
     "yijing-ai-backup.netlify.app"
    ],
    "cat": "程式／內部倉庫",
+   "updated": "2026-12-20",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "yang-fengyi",
+   "name": "楊豐憶 Howard｜數位產品護照管理協會理事長",
+   "desc": "楊豐憶 Howard，數位產品護照管理協會（DPPA Taiwan）第一屆理事長、觸覺科技有限公司執行長。讓台灣產品，帶著護照走向世界。",
+   "url": "https://event.bymyway.com/curated/yang-fengyi/",
+   "repoUrl": "https://github.com/Coach1973/yang-fengyi",
+   "repo": "yang-fengyi",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/yang-fengyi",
+    "event.bymyway.com/curated/yang-fengyi",
+    "event.bymyway.com/yang-fengyi",
+    "yang-fengyi.bymyway.com",
+    "yang-fengyi.netlify.app"
+   ],
+   "cat": "策展・育",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "tut-song",
+   "name": "南應人，回家了！｜南應大校友之歌｜台南應用科技大學校友會",
+   "desc": "台南應用科技大學校友會主題曲《南應人，回家了》。兩個版本都能聽，歌詞像 KTV 一樣跟著唱，右邊是從 1964 年到現在的時光走廊照片輪播。",
+   "url": "https://event.bymyway.com/curated/tut-song/",
+   "repoUrl": "https://github.com/Coach1973/tut-song",
+   "repo": "tut-song",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tut-song",
+    "event.bymyway.com/curated/tut-song",
+    "event.bymyway.com/tut-song",
+    "tut-song.bymyway.com",
+    "tut-song.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "tava-to-claude",
+   "name": "手機做網頁｜TAVA 交給 Claude",
+   "desc": "",
+   "url": "https://coach1973.github.io/tava-to-claude/",
+   "repoUrl": "https://github.com/Coach1973/tava-to-claude",
+   "repo": "tava-to-claude",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tava-to-claude",
+    "event.bymyway.com/curated/tava-to-claude",
+    "event.bymyway.com/tava-to-claude",
+    "tava-to-claude.bymyway.com",
+    "tava-to-claude.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
    "updated": "2026-12-20",
    "inRegistry": false,
    "delisted": false,
@@ -255,6 +349,31 @@
    "aliases": []
   },
   {
+   "id": "lin-fulang-muse",
+   "name": "林富郎｜千山律師事務所主持律師",
+   "desc": "林富郎：前台灣高等法院台南分院、台南地方法院及嘉義地方法院法官，25 年審判經驗，民國 111 年底退休，於台南安平開設千山律師事務所。",
+   "url": "https://event.bymyway.com/curated/lin-fulang-muse/",
+   "repoUrl": "https://github.com/Coach1973/lin-fulang-muse",
+   "repo": "lin-fulang-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lin-fulang-muse",
+    "event.bymyway.com/curated/lin-fulang-muse",
+    "event.bymyway.com/lin-fulang-muse",
+    "lin-fulang-muse.bymyway.com",
+    "lin-fulang-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "千律師"
+   ]
+  },
+  {
    "id": "kong-ai-backup",
    "name": "kong-ai-backup",
    "desc": "",
@@ -276,6 +395,56 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "huang-zhihong-muse",
+   "name": "黃智宏 Ryan Huang｜台新新光金控・紅利點數整合與信用卡商戶服務",
+   "desc": "黃智宏 Ryan Huang，台新新光金控，BNI 大台南南區真鑽分會會員。專業：數字營銷、紅利點數整合、信用卡商戶服務、台新 Richart 晶緻卡方案。",
+   "url": "https://event.bymyway.com/curated/huang-zhihong-muse/",
+   "repoUrl": "https://github.com/Coach1973/huang-zhihong-muse",
+   "repo": "huang-zhihong-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/huang-zhihong-muse",
+    "event.bymyway.com/curated/huang-zhihong-muse",
+    "event.bymyway.com/curated/huang-zhihong-muse-2",
+    "event.bymyway.com/curated/huang-zhihong-muse-3",
+    "event.bymyway.com/huang-zhihong-muse",
+    "huang-zhihong-muse.bymyway.com",
+    "huang-zhihong-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "go",
+   "name": "大樹入口",
+   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
+   "url": "https://event.bymyway.com/curated/go/",
+   "repoUrl": "https://github.com/Coach1973/go",
+   "repo": "go",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/go",
+    "event.bymyway.com/curated/go",
+    "event.bymyway.com/go",
+    "go.bymyway.com",
+    "go.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
   },
   {
    "id": "dashu-coach-ai-lessons",
@@ -388,6 +557,29 @@
    "cat": "教練個人創作",
    "updated": "2026-12-20",
    "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "all-works",
+   "name": "完整作品一覽（教練自用清單，noindex）",
+   "desc": "完整作品一覽（教練自用清單，noindex）",
+   "url": "https://coach1973.github.io/all-works/",
+   "repoUrl": "https://github.com/Coach1973/all-works",
+   "repo": "all-works",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "all-works.bymyway.com",
+    "all-works.netlify.app",
+    "coach1973.github.io/all-works",
+    "event.bymyway.com/all-works",
+    "event.bymyway.com/curated/all-works"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-20",
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -706,29 +898,6 @@
     "event.bymyway.com/wang-jingwen-muse",
     "wang-jingwen-muse.bymyway.com",
     "wang-jingwen-muse.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "tut-song",
-   "name": "南應人，回家了！｜南應大校友之歌｜台南應用科技大學校友會",
-   "desc": "台南應用科技大學校友會主題曲《南應人，回家了》。兩個版本都能聽，歌詞像 KTV 一樣跟著唱，右邊是從 1964 年到現在的時光走廊照片輪播。",
-   "url": "https://event.bymyway.com/curated/tut-song/",
-   "repoUrl": "https://github.com/Coach1973/tut-song",
-   "repo": "tut-song",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tut-song",
-    "event.bymyway.com/curated/tut-song",
-    "event.bymyway.com/tut-song",
-    "tut-song.bymyway.com",
-    "tut-song.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-19",
@@ -1064,31 +1233,6 @@
    ]
   },
   {
-   "id": "huang-zhihong-muse",
-   "name": "黃智宏 Ryan Huang｜台新新光金控・紅利點數整合與信用卡商戶服務",
-   "desc": "黃智宏 Ryan Huang，台新新光金控，BNI 大台南南區真鑽分會會員。專業：數字營銷、紅利點數整合、信用卡商戶服務、台新 Richart 晶緻卡方案。",
-   "url": "https://event.bymyway.com/curated/huang-zhihong-muse/",
-   "repoUrl": "https://github.com/Coach1973/huang-zhihong-muse",
-   "repo": "huang-zhihong-muse",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/huang-zhihong-muse",
-    "event.bymyway.com/curated/huang-zhihong-muse",
-    "event.bymyway.com/curated/huang-zhihong-muse-2",
-    "event.bymyway.com/curated/huang-zhihong-muse-3",
-    "event.bymyway.com/huang-zhihong-muse",
-    "huang-zhihong-muse.bymyway.com",
-    "huang-zhihong-muse.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "huang-zhaochen-muse",
    "name": "黃兆臣｜一一空間製造所主理人",
    "desc": "黃兆臣，原名黃一恭，一一空間製造所主理人。從騎樓研究、365合日旅所到老屋與商業空間，設計同時製造，讓空間成為一種溝通。",
@@ -1320,31 +1464,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "go",
-   "name": "大樹入口",
-   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
-   "url": "https://event.bymyway.com/curated/go/",
-   "repoUrl": "https://github.com/Coach1973/go",
-   "repo": "go",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/go",
-    "event.bymyway.com/curated/go",
-    "event.bymyway.com/go",
-    "go.bymyway.com",
-    "go.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "du-yangjun-muse",
@@ -1617,29 +1736,6 @@
     "coach1973.github.io/bni-chapters",
     "event.bymyway.com/bni-chapters",
     "event.bymyway.com/curated/bni-chapters"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-19",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "all-works",
-   "name": "完整作品一覽（教練自用清單，noindex）",
-   "desc": "完整作品一覽（教練自用清單，noindex）",
-   "url": "https://coach1973.github.io/all-works/",
-   "repoUrl": "https://github.com/Coach1973/all-works",
-   "repo": "all-works",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "all-works.bymyway.com",
-    "all-works.netlify.app",
-    "coach1973.github.io/all-works",
-    "event.bymyway.com/all-works",
-    "event.bymyway.com/curated/all-works"
    ],
    "cat": "GitHub 網頁",
    "updated": "2026-12-19",
@@ -3697,29 +3793,6 @@
    ]
   },
   {
-   "id": "tava-to-claude",
-   "name": "手機做網頁｜TAVA 交給 Claude",
-   "desc": "",
-   "url": "https://coach1973.github.io/tava-to-claude/",
-   "repoUrl": "https://github.com/Coach1973/tava-to-claude",
-   "repo": "tava-to-claude",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tava-to-claude",
-    "event.bymyway.com/curated/tava-to-claude",
-    "event.bymyway.com/tava-to-claude",
-    "tava-to-claude.bymyway.com",
-    "tava-to-claude.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-01",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "course-signup-playbook",
    "name": "課程推廣報名網頁｜開工指令與製作經驗",
    "desc": "",
@@ -5501,31 +5574,6 @@
    "unlistedAt": "",
    "aliases": [
     "林老師"
-   ]
-  },
-  {
-   "id": "lin-fulang-muse",
-   "name": "林富郎｜千山律師事務所主持律師",
-   "desc": "林富郎：前台灣高等法院台南分院、台南地方法院及嘉義地方法院法官，25 年審判經驗，民國 111 年底退休，於台南安平開設千山律師事務所。",
-   "url": "https://event.bymyway.com/curated/lin-fulang-muse/",
-   "repoUrl": "https://github.com/Coach1973/lin-fulang-muse",
-   "repo": "lin-fulang-muse",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/lin-fulang-muse",
-    "event.bymyway.com/curated/lin-fulang-muse",
-    "event.bymyway.com/lin-fulang-muse",
-    "lin-fulang-muse.bymyway.com",
-    "lin-fulang-muse.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-20",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "千律師"
    ]
   },
   {
@@ -8024,31 +8072,6 @@
    "unlistedAt": "",
    "aliases": [
     "以創辦人"
-   ]
-  },
-  {
-   "id": "yu-shang-en",
-   "name": "余尚恩博士｜AI 財商 × 騎走讀高雄",
-   "desc": "余尚恩博士，成功大學財務金融博士、經濟部雙中級 AI 應用規劃師、國立屏東科技大學助理教授。用 AI 讀懂財報，騎著單車讀懂高雄。",
-   "url": "https://event.bymyway.com/curated/yu-shang-en/",
-   "repoUrl": "https://github.com/Coach1973/yu-shang-en",
-   "repo": "yu-shang-en",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/yu-shang-en",
-    "event.bymyway.com/curated/yu-shang-en",
-    "event.bymyway.com/yu-shang-en",
-    "yu-shang-en.bymyway.com",
-    "yu-shang-en.netlify.app"
-   ],
-   "cat": "策展・樂",
-   "updated": "2026-10-25",
-   "inRegistry": true,
-   "delisted": true,
-   "unlistedAt": "2026-11-14 19:46",
-   "aliases": [
-    "余博士"
    ]
   },
   {
@@ -11124,5 +11147,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-20T06:43:25Z"
+ "generated": "2026-12-20T12:03:52Z"
 }
