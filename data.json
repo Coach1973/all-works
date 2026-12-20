@@ -234,6 +234,29 @@
    "aliases": []
   },
   {
+   "id": "peipei-pc-ai",
+   "name": "peipei-pc-ai",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-pc-ai",
+   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
+   "repo": "peipei-pc-ai",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-pc-ai",
+    "event.bymyway.com/curated/peipei-pc-ai",
+    "event.bymyway.com/peipei-pc-ai",
+    "peipei-pc-ai.bymyway.com",
+    "peipei-pc-ai.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-20",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -278,6 +301,31 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "muse-comic",
+   "name": "用說話立規矩，把笨 AI 養成頂級特助｜大樹教練 AI 實戰漫畫",
+   "desc": "零基礎也能養成不重蹈覆轍的頂級 AI 特助！吳大樹教練 × 店面戰神小馬哥 12 頁實戰漫畫：靈魂檔案立規矩、對照守則自省修正、記憶檔留存經驗。",
+   "url": "https://event.bymyway.com/curated/muse-comic/",
+   "repoUrl": "https://github.com/Coach1973/muse-comic",
+   "repo": "muse-comic",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/muse-comic",
+    "event.bymyway.com/curated/muse-comic",
+    "event.bymyway.com/muse-comic",
+    "muse-comic.bymyway.com",
+    "muse-comic.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
   },
   {
    "id": "mai-jia-li-trust",
@@ -1088,29 +1136,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-19",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "peipei-pc-ai",
-   "name": "peipei-pc-ai",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-pc-ai",
-   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
-   "repo": "peipei-pc-ai",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-pc-ai",
-    "event.bymyway.com/curated/peipei-pc-ai",
-    "event.bymyway.com/peipei-pc-ai",
-    "peipei-pc-ai.bymyway.com",
-    "peipei-pc-ai.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-19",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -11170,5 +11195,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-20T13:40:09Z"
+ "generated": "2026-12-20T15:56:08Z"
 }
