@@ -1589,9 +1589,9 @@
   },
   {
    "id": "kang-wenbin-muse",
-   "name": "康文彬律師｜企業顧問・加盟合約・強制執行",
-   "desc": "台南康文彬律師：民事執行處出身，專長企業常年法律顧問、加盟合約、強制執行、家事與消費糾紛。",
-   "url": "https://event.bymyway.com/curated/kang-wenbin-muse/",
+   "name": "kang-wenbin-muse",
+   "desc": "",
+   "url": "https://github.com/Coach1973/kang-wenbin-muse",
    "repoUrl": "https://github.com/Coach1973/kang-wenbin-muse",
    "repo": "kang-wenbin-muse",
    "private": true,
@@ -1603,14 +1603,12 @@
     "kang-wenbin-muse.bymyway.com",
     "kang-wenbin-muse.netlify.app"
    ],
-   "cat": "教練個人創作",
+   "cat": "程式／內部倉庫",
    "updated": "2026-12-19",
-   "inRegistry": true,
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
-   "aliases": [
-    "康律師"
-   ]
+   "aliases": []
   },
   {
    "id": "huang-zhaochen-muse",
@@ -11406,5 +11404,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-21T09:46:00Z"
+ "generated": "2026-12-21T09:52:48Z"
 }
