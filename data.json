@@ -1334,9 +1334,9 @@
   },
   {
    "id": "wang-jingwen-muse",
-   "name": "王靖雯｜鉑點品牌整合行銷 BODIAN 設計總監",
-   "desc": "王靖雯，平面廣告設計師與品牌規劃主理人，鉑點品牌整合行銷（BODIAN）設計總監。幫品牌從 CIS、包裝到 LINE OA 一條龍整合，為品牌找出關鍵的點。",
-   "url": "https://event.bymyway.com/curated/wang-jingwen-muse/",
+   "name": "wang-jingwen-muse",
+   "desc": "",
+   "url": "https://github.com/Coach1973/wang-jingwen-muse",
    "repoUrl": "https://github.com/Coach1973/wang-jingwen-muse",
    "repo": "wang-jingwen-muse",
    "private": true,
@@ -1348,9 +1348,9 @@
     "wang-jingwen-muse.bymyway.com",
     "wang-jingwen-muse.netlify.app"
    ],
-   "cat": "教練個人創作",
+   "cat": "程式／內部倉庫",
    "updated": "2026-12-19",
-   "inRegistry": true,
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -11406,5 +11406,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-21T08:59:00Z"
+ "generated": "2026-12-21T09:46:00Z"
 }
