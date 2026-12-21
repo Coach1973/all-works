@@ -163,6 +163,31 @@
    "aliases": []
   },
   {
+   "id": "reemployment",
+   "name": "女性個人 IP 打造 × AI 製作網頁和主題曲｜婦女再就業課程 12/30 高雄・01/03 台南",
+   "desc": "婦女再就業課程，12/30（三）高雄場、01/03（日）台南場，9:00–18:00 一天學完：施正益教你個人 IP 定位與 Gemini 文案、作圖、影片、平台經營；大樹教練帶你只用手機做出自己的網頁和主題曲。符合資格者上完課可申請 2 萬元。",
+   "url": "https://event.bymyway.com/curated/reemployment/",
+   "repoUrl": "https://github.com/Coach1973/reemployment",
+   "repo": "reemployment",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/reemployment",
+    "event.bymyway.com/curated/reemployment",
+    "event.bymyway.com/reemployment",
+    "reemployment.bymyway.com",
+    "reemployment.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-21",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -227,6 +252,29 @@
    "cat": "程式／內部倉庫",
    "updated": "2026-12-21",
    "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "lin-jiekang",
+   "name": "林杰慷｜生涯 × 職涯 × 財務諮詢師",
+   "desc": "林杰慷，講師／生涯職涯諮詢師，人生理由管理顧問有限公司負責人。從生涯選擇，到財務規劃，陪你做出更完整的人生決策。",
+   "url": "https://event.bymyway.com/curated/lin-jiekang/",
+   "repoUrl": "https://github.com/Coach1973/lin-jiekang",
+   "repo": "lin-jiekang",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lin-jiekang",
+    "event.bymyway.com/curated/lin-jiekang",
+    "event.bymyway.com/lin-jiekang",
+    "lin-jiekang.bymyway.com",
+    "lin-jiekang.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-21",
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -7077,31 +7125,6 @@
    "aliases": []
   },
   {
-   "id": "reemployment",
-   "name": "女性個人 IP 打造 × AI 製作網頁和主題曲｜婦女再就業課程 12/30 高雄・01/03 台南",
-   "desc": "婦女再就業課程，12/30（三）高雄場、01/03（日）台南場，9:00–18:00 一天學完：施正益教你個人 IP 定位與 Gemini 文案、作圖、影片、平台經營；大樹教練帶你只用手機做出自己的網頁和主題曲。符合資格者上完課可申請 2 萬元。",
-   "url": "https://event.bymyway.com/curated/reemployment/",
-   "repoUrl": "https://github.com/Coach1973/reemployment",
-   "repo": "reemployment",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/reemployment",
-    "event.bymyway.com/curated/reemployment",
-    "event.bymyway.com/reemployment",
-    "reemployment.bymyway.com",
-    "reemployment.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-13",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "ohth-at-aj",
    "name": "莊哲昀 AJ｜把學 AI 變得像喝水一樣簡單",
    "desc": "莊哲昀（AJ），那個數位有限公司執行長、Google Gemini 官方認證講師、《欸那個AJ》YouTube 頻道主持人。十五年數位教學，陪伴上百家企業與公部門把生成式 AI 帶進日常工作。",
@@ -11383,5 +11406,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-21T08:41:31Z"
+ "generated": "2026-12-21T08:59:00Z"
 }
