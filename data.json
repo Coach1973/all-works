@@ -2,6 +2,169 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "ye-tongli",
+   "name": "葉彤黎｜敦品窗飾・窗簾設計與居家軟裝規劃",
+   "desc": "葉彤黎，BNI 真鑽分會會員，代表敦品窗飾提供窗簾設計、光線規劃與居家軟裝搭配，全台免費到府丈量。",
+   "url": "https://event.bymyway.com/curated/ye-tongli/",
+   "repoUrl": "https://github.com/Coach1973/ye-tongli",
+   "repo": "ye-tongli",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/ye-tongli",
+    "event.bymyway.com/curated/ye-tongli",
+    "event.bymyway.com/ye-tongli",
+    "ye-tongli.bymyway.com",
+    "ye-tongli.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-21",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "tainan-shangquan",
+   "name": "大臺南商圈整合計劃 · 大台南策展中心",
+   "desc": "",
+   "url": "https://event.bymyway.com/tainan-shangquan/",
+   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
+   "repo": "tainan-shangquan",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tainan-shangquan",
+    "event.bymyway.com/curated/tainan-shangquan",
+    "event.bymyway.com/tainan-shangquan",
+    "tainan-shangquan.bymyway.com",
+    "tainan-shangquan.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-21",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "skyteam",
+   "name": "人才軍火庫顧問師天團",
+   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
+   "url": "https://event.bymyway.com/curated/skyteam/",
+   "repoUrl": "https://github.com/Coach1973/skyteam",
+   "repo": "skyteam",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/skyteam",
+    "event.bymyway.com/curated/skyteam",
+    "event.bymyway.com/skyteam",
+    "skyteam.bymyway.com",
+    "skyteam.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-21",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "rueihungma",
+   "name": "店面戰神小馬哥 馬瑞鴻｜33 年，我在街頭幫夢想找一個門牌",
+   "desc": "馬瑞鴻（Alain Ma），店面戰神小馬哥。33 年店面租賃買賣經驗，專營百貨商圈、連鎖品牌展店、醫美診所與黃金店面規劃。",
+   "url": "https://event.bymyway.com/curated/rueihungma/",
+   "repoUrl": "https://github.com/Coach1973/rueihungma",
+   "repo": "rueihungma",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/rueihungma",
+    "event.bymyway.com/curated/rueihungma",
+    "event.bymyway.com/rueihungma",
+    "rueihungma.bymyway.com",
+    "rueihungma.netlify.app"
+   ],
+   "cat": "策展・衣",
+   "updated": "2026-12-21",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "peipei-ai-backup",
+   "name": "peipei-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
+   "repo": "peipei-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-ai-backup",
+    "event.bymyway.com/curated/peipei-ai-backup",
+    "event.bymyway.com/peipei-ai-backup",
+    "peipei-ai-backup.bymyway.com",
+    "peipei-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-21",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "mac-openclaw-workflows",
+   "name": "mac-openclaw-workflows",
+   "desc": "",
+   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repo": "mac-openclaw-workflows",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/mac-openclaw-workflows",
+    "event.bymyway.com/curated/mac-openclaw-workflows",
+    "event.bymyway.com/mac-openclaw-workflows",
+    "mac-openclaw-workflows.bymyway.com",
+    "mac-openclaw-workflows.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-21",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "go",
+   "name": "大樹入口",
+   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
+   "url": "https://event.bymyway.com/curated/go/",
+   "repoUrl": "https://github.com/Coach1973/go",
+   "repo": "go",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/go",
+    "event.bymyway.com/curated/go",
+    "event.bymyway.com/go",
+    "go.bymyway.com",
+    "go.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-21",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "ganjing-monthly-plan",
    "name": "乾淨世界頻道每月四支錄製規劃",
    "desc": "",
@@ -48,6 +211,75 @@
    "aliases": [
     "大教練"
    ]
+  },
+  {
+   "id": "dashu-coach-ai-lessons",
+   "name": "dashu-coach-ai-lessons",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repo": "dashu-coach-ai-lessons",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-coach-ai-lessons",
+    "dashu-coach-ai-lessons.bymyway.com",
+    "dashu-coach-ai-lessons.netlify.app",
+    "event.bymyway.com/curated/dashu-coach-ai-lessons",
+    "event.bymyway.com/dashu-coach-ai-lessons"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-21",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "coach888",
+   "name": "大樹AI作品總覽（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/coach888/",
+   "repoUrl": "https://github.com/Coach1973/coach888",
+   "repo": "coach888",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coach888",
+    "coach888.bymyway.com",
+    "coach888.netlify.app",
+    "event.bymyway.com/coach888",
+    "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-21",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "bni-1on1",
+   "name": "BNI AI 一對一訪談室｜用聊天，完成你的四表一卡",
+   "desc": "一位有耐心的 AI 記者，陪你用語音慢慢說出自己的故事，完成四表一卡。",
+   "url": "https://event.bymyway.com/curated/bni-1on1/",
+   "repoUrl": "https://github.com/Coach1973/bni-1on1",
+   "repo": "bni-1on1",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "bni-1on1.bymyway.com",
+    "bni-1on1.netlify.app",
+    "coach1973.github.io/bni-1on1",
+    "event.bymyway.com/bni-1on1",
+    "event.bymyway.com/curated/bni-1on1"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-21",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "zhecheng-1on1-audio",
@@ -213,52 +445,6 @@
    "aliases": []
   },
   {
-   "id": "tainan-shangquan",
-   "name": "大臺南商圈整合計劃 · 大台南策展中心",
-   "desc": "",
-   "url": "https://event.bymyway.com/tainan-shangquan/",
-   "repoUrl": "https://github.com/Coach1973/tainan-shangquan",
-   "repo": "tainan-shangquan",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tainan-shangquan",
-    "event.bymyway.com/curated/tainan-shangquan",
-    "event.bymyway.com/tainan-shangquan",
-    "tainan-shangquan.bymyway.com",
-    "tainan-shangquan.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-20",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "rueihungma",
-   "name": "店面戰神小馬哥 馬瑞鴻｜33 年，我在街頭幫夢想找一個門牌",
-   "desc": "馬瑞鴻（Alain Ma），店面戰神小馬哥。33 年店面租賃買賣經驗，專營百貨商圈、連鎖品牌展店、醫美診所與黃金店面規劃。",
-   "url": "https://event.bymyway.com/curated/rueihungma/",
-   "repoUrl": "https://github.com/Coach1973/rueihungma",
-   "repo": "rueihungma",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/rueihungma",
-    "event.bymyway.com/curated/rueihungma",
-    "event.bymyway.com/rueihungma",
-    "rueihungma.bymyway.com",
-    "rueihungma.netlify.app"
-   ],
-   "cat": "策展・衣",
-   "updated": "2026-12-20",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "qiu-huiting",
    "name": "邱惠婷｜修好東西，也把人聚回來",
    "desc": "邱惠婷，台南應用科技大學美術系畢業，熱帶魚康輔社指導老師 28 年，台南市台南應用科技大學校友會第九屆理事長，EXE.3C 數位維修中心專案經理。修好東西，也把人聚回來。",
@@ -305,29 +491,6 @@
    "aliases": []
   },
   {
-   "id": "peipei-ai-backup",
-   "name": "peipei-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
-   "repo": "peipei-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-ai-backup",
-    "event.bymyway.com/curated/peipei-ai-backup",
-    "event.bymyway.com/peipei-ai-backup",
-    "peipei-ai-backup.bymyway.com",
-    "peipei-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-20",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "nanying-friends",
    "name": "南應之友聯誼會｜南應人，回家了",
    "desc": "南應之友聯誼會：加入會員一定免費。在校生、畢業生、老師、家長、顧問與好朋友，全台灣不分身分／地區，一起把散落各地的南應人聚回來。",
@@ -344,6 +507,29 @@
     "nanying-friends.netlify.app"
    ],
    "cat": "策展・樂",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "muse-handover",
+   "name": "給新 Muse 的完整交接（一鍵複製）",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/muse-handover/",
+   "repoUrl": "https://github.com/Coach1973/muse-handover",
+   "repo": "muse-handover",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/muse-handover",
+    "event.bymyway.com/curated/muse-handover",
+    "event.bymyway.com/muse-handover",
+    "muse-handover.bymyway.com",
+    "muse-handover.netlify.app"
+   ],
+   "cat": "教練個人創作",
    "updated": "2026-12-20",
    "inRegistry": true,
    "delisted": false,
@@ -422,29 +608,6 @@
    "aliases": []
   },
   {
-   "id": "mac-openclaw-workflows",
-   "name": "mac-openclaw-workflows",
-   "desc": "",
-   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repo": "mac-openclaw-workflows",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/mac-openclaw-workflows",
-    "event.bymyway.com/curated/mac-openclaw-workflows",
-    "event.bymyway.com/mac-openclaw-workflows",
-    "mac-openclaw-workflows.bymyway.com",
-    "mac-openclaw-workflows.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-20",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "luo-lin",
    "name": "羅琳｜米蘭時尚髮型 A+ 設計師・區經理",
    "desc": "羅琳，台南米蘭時尚髮型 A+ 設計師與區經理，23 年資歷，專攻特殊色染髮、免漂色染與縮毛矯正燙，四店駐點、預約制。",
@@ -518,6 +681,29 @@
    ]
   },
   {
+   "id": "li-minghuang-muse",
+   "name": "李明皇 Boss Lee｜管樂工房負責人・樂器維修職人",
+   "desc": "李明皇，台南永康管樂工房負責人。管樂、國樂、弦樂、打擊、電子樂器維修與批發零售，樂器保固三年，到府服務。",
+   "url": "https://event.bymyway.com/curated/li-minghuang-muse/",
+   "repoUrl": "https://github.com/Coach1973/li-minghuang-muse",
+   "repo": "li-minghuang-muse",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/li-minghuang-muse",
+    "event.bymyway.com/curated/li-minghuang-muse",
+    "event.bymyway.com/li-minghuang-muse",
+    "li-minghuang-muse.bymyway.com",
+    "li-minghuang-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-20",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "kong-ai-backup",
    "name": "kong-ai-backup",
    "desc": "",
@@ -566,75 +752,29 @@
    "aliases": []
   },
   {
-   "id": "go",
-   "name": "大樹入口",
-   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
-   "url": "https://event.bymyway.com/curated/go/",
-   "repoUrl": "https://github.com/Coach1973/go",
-   "repo": "go",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/go",
-    "event.bymyway.com/curated/go",
-    "event.bymyway.com/go",
-    "go.bymyway.com",
-    "go.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-20",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
-   "id": "dashu-coach-ai-lessons",
-   "name": "dashu-coach-ai-lessons",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repo": "dashu-coach-ai-lessons",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-coach-ai-lessons",
-    "dashu-coach-ai-lessons.bymyway.com",
-    "dashu-coach-ai-lessons.netlify.app",
-    "event.bymyway.com/curated/dashu-coach-ai-lessons",
-    "event.bymyway.com/dashu-coach-ai-lessons"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-20",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "coach888",
-   "name": "大樹AI作品總覽（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/coach888/",
-   "repoUrl": "https://github.com/Coach1973/coach888",
-   "repo": "coach888",
+   "id": "ganjing-month01-scripts",
+   "name": "大樹教練輕鬆聊第1個月乾淨世界獨家拍攝計畫與隨性發揮腳本手冊",
+   "desc": "大樹教練輕鬆聊第1個月乾淨世界獨家拍攝計畫與隨性發揮腳本手冊",
+   "url": "https://coach1973.github.io/ganjing-month01-scripts/",
+   "repoUrl": "https://github.com/Coach1973/ganjing-month01-scripts",
+   "repo": "ganjing-month01-scripts",
    "private": false,
    "archived": false,
    "keys": [
-    "coach1973.github.io/coach888",
-    "coach888.bymyway.com",
-    "coach888.netlify.app",
-    "event.bymyway.com/coach888",
-    "event.bymyway.com/curated/coach888"
+    "coach1973.github.io/ganjing-month01-scripts",
+    "event.bymyway.com/curated/ganjing-month01-scripts",
+    "event.bymyway.com/ganjing-month01-scripts",
+    "ganjing-month01-scripts.bymyway.com",
+    "ganjing-month01-scripts.netlify.app"
    ],
    "cat": "GitHub 網頁",
    "updated": "2026-12-20",
    "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
-   "aliases": []
+   "aliases": [
+    "大教練"
+   ]
   },
   {
    "id": "bni-oneonone-audio",
@@ -674,29 +814,6 @@
     "coach1973.github.io/bni-oneonone",
     "event.bymyway.com/bni-oneonone",
     "event.bymyway.com/curated/bni-oneonone"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-20",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "bni-1on1",
-   "name": "BNI AI 一對一訪談室｜用聊天，完成你的四表一卡",
-   "desc": "一位有耐心的 AI 記者，陪你用語音慢慢說出自己的故事，完成四表一卡。",
-   "url": "https://event.bymyway.com/curated/bni-1on1/",
-   "repoUrl": "https://github.com/Coach1973/bni-1on1",
-   "repo": "bni-1on1",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "bni-1on1.bymyway.com",
-    "bni-1on1.netlify.app",
-    "coach1973.github.io/bni-1on1",
-    "event.bymyway.com/bni-1on1",
-    "event.bymyway.com/curated/bni-1on1"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-20",
@@ -1138,29 +1255,6 @@
     "social-club.netlify.app"
    ],
    "cat": "策展・樂",
-   "updated": "2026-12-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "skyteam",
-   "name": "人才軍火庫顧問師天團",
-   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
-   "url": "https://event.bymyway.com/curated/skyteam/",
-   "repoUrl": "https://github.com/Coach1973/skyteam",
-   "repo": "skyteam",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/skyteam",
-    "event.bymyway.com/curated/skyteam",
-    "event.bymyway.com/skyteam",
-    "skyteam.bymyway.com",
-    "skyteam.netlify.app"
-   ],
-   "cat": "教練個人創作",
    "updated": "2026-12-19",
    "inRegistry": true,
    "delisted": false,
@@ -2725,29 +2819,6 @@
    "aliases": []
   },
   {
-   "id": "muse-handover",
-   "name": "給新 Muse 的完整交接（一鍵複製）",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/muse-handover/",
-   "repoUrl": "https://github.com/Coach1973/muse-handover",
-   "repo": "muse-handover",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/muse-handover",
-    "event.bymyway.com/curated/muse-handover",
-    "event.bymyway.com/muse-handover",
-    "muse-handover.bymyway.com",
-    "muse-handover.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-10",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "liu-guoyuan",
    "name": "劉國元｜安欣理賠顧問團隊代表人——理賠找安欣 有老劉最放心",
    "desc": "劉國元，安欣顧問有限公司代表人、安欣理賠顧問團隊代表人。車禍調解、保險理賠、職災失能、強制險後遺症，幫你把錢算清楚。理賠找安欣，有老劉最放心。",
@@ -2764,29 +2835,6 @@
     "liu-guoyuan.netlify.app"
    ],
    "cat": "策展・樂",
-   "updated": "2026-12-10",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "li-minghuang-muse",
-   "name": "李明皇 Boss Lee｜管樂工房負責人・樂器維修職人",
-   "desc": "李明皇，台南永康管樂工房負責人。管樂、國樂、弦樂、打擊、電子樂器維修與批發零售，樂器保固三年，到府服務。",
-   "url": "https://event.bymyway.com/curated/li-minghuang-muse/",
-   "repoUrl": "https://github.com/Coach1973/li-minghuang-muse",
-   "repo": "li-minghuang-muse",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/li-minghuang-muse",
-    "event.bymyway.com/curated/li-minghuang-muse",
-    "event.bymyway.com/li-minghuang-muse",
-    "li-minghuang-muse.bymyway.com",
-    "li-minghuang-muse.netlify.app"
-   ],
-   "cat": "教練個人創作",
    "updated": "2026-12-10",
    "inRegistry": true,
    "delisted": false,
@@ -11243,5 +11291,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-20T17:32:48Z"
+ "generated": "2026-12-21T04:55:41Z"
 }
