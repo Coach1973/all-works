@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "real-ai-core9",
+   "name": "真 AI 核心隊員｜九位專家的人才資源庫",
+   "desc": "連啓佑、邱裕榮、顧瀚鈞、鄒昆廷、凌榆舜、林家旭、孫林宏証、李中閔、楊豐憶——九位核心隊員形成人才資源庫，串接商務資源，一起合作做大事。你會不會是下一個？",
+   "url": "https://event.bymyway.com/curated/real-ai-core9/",
+   "repoUrl": "https://github.com/Coach1973/real-ai-core9",
+   "repo": "real-ai-core9",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/real-ai-core9",
+    "event.bymyway.com/curated/real-ai-core9",
+    "event.bymyway.com/real-ai-core9",
+    "real-ai-core9.bymyway.com",
+    "real-ai-core9.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-22",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zheng-liang",
    "name": "鄭禮昂｜禮享家企業社・限量版燕窩經銷",
    "desc": "鄭禮昂，BNI 台南真誠分會會員，禮享家企業社負責人，專營限量版燕窩經銷與保健營養食品零售。把一盞燕窩的講究，送到你家餐桌。",
@@ -146,7 +169,7 @@
    "url": "https://event.bymyway.com/curated/skyteam/",
    "repoUrl": "https://github.com/Coach1973/skyteam",
    "repo": "skyteam",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/skyteam",
@@ -215,7 +238,7 @@
    "url": "https://event.bymyway.com/curated/reemployment/",
    "repoUrl": "https://github.com/Coach1973/reemployment",
    "repo": "reemployment",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/reemployment",
@@ -378,7 +401,7 @@
    "url": "https://event.bymyway.com/curated/go/",
    "repoUrl": "https://github.com/Coach1973/go",
    "repo": "go",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/go",
@@ -403,7 +426,7 @@
    "url": "https://event.bymyway.com/curated/ganjing-monthly-plan/",
    "repoUrl": "https://github.com/Coach1973/ganjing-monthly-plan",
    "repo": "ganjing-monthly-plan",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/ganjing-monthly-plan",
@@ -426,7 +449,7 @@
    "url": "https://event.bymyway.com/curated/ganjing-analysis/",
    "repoUrl": "https://github.com/Coach1973/ganjing-analysis",
    "repo": "ganjing-analysis",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/ganjing-analysis",
@@ -451,7 +474,7 @@
    "url": "https://event.bymyway.com/curated/du-yangjun-muse/",
    "repoUrl": "https://github.com/Coach1973/du-yangjun-muse",
    "repo": "du-yangjun-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/du-yangjun-muse",
@@ -569,7 +592,7 @@
    "url": "https://event.bymyway.com/curated/bni-1on1/",
    "repoUrl": "https://github.com/Coach1973/bni-1on1",
    "repo": "bni-1on1",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "bni-1on1.bymyway.com",
@@ -639,7 +662,7 @@
    "url": "https://event.bymyway.com/curated/zhecheng-1on1-audio/",
    "repoUrl": "https://github.com/Coach1973/zhecheng-1on1-audio",
    "repo": "zhecheng-1on1-audio",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhecheng-1on1-audio",
@@ -662,7 +685,7 @@
    "url": "https://event.bymyway.com/curated/zhecheng-1on1/",
    "repoUrl": "https://github.com/Coach1973/zhecheng-1on1",
    "repo": "zhecheng-1on1",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhecheng-1on1",
@@ -756,7 +779,7 @@
    "url": "https://event.bymyway.com/curated/tut-song/",
    "repoUrl": "https://github.com/Coach1973/tut-song",
    "repo": "tut-song",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/tut-song",
@@ -802,7 +825,7 @@
    "url": "https://event.bymyway.com/curated/muse-handover/",
    "repoUrl": "https://github.com/Coach1973/muse-handover",
    "repo": "muse-handover",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/muse-handover",
@@ -825,7 +848,7 @@
    "url": "https://event.bymyway.com/curated/muse-comic/",
    "repoUrl": "https://github.com/Coach1973/muse-comic",
    "repo": "muse-comic",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/muse-comic",
@@ -919,7 +942,7 @@
    "url": "https://event.bymyway.com/curated/lin-fulang-muse/",
    "repoUrl": "https://github.com/Coach1973/lin-fulang-muse",
    "repo": "lin-fulang-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/lin-fulang-muse",
@@ -969,7 +992,7 @@
    "url": "https://event.bymyway.com/curated/li-minghuang-muse/",
    "repoUrl": "https://github.com/Coach1973/li-minghuang-muse",
    "repo": "li-minghuang-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/li-minghuang-muse",
@@ -1015,7 +1038,7 @@
    "url": "https://event.bymyway.com/curated/huang-zhihong-muse/",
    "repoUrl": "https://github.com/Coach1973/huang-zhihong-muse",
    "repo": "huang-zhihong-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/huang-zhihong-muse",
@@ -1065,7 +1088,7 @@
    "url": "https://event.bymyway.com/curated/bni-oneonone-audio/",
    "repoUrl": "https://github.com/Coach1973/bni-oneonone-audio",
    "repo": "bni-oneonone-audio",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "bni-oneonone-audio.bymyway.com",
@@ -1113,7 +1136,7 @@
    "url": "https://event.bymyway.com/curated/zhou-yuwei-muse/",
    "repoUrl": "https://github.com/Coach1973/zhou-yuwei-muse",
    "repo": "zhou-yuwei-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhou-yuwei-muse",
@@ -1136,7 +1159,7 @@
    "url": "https://event.bymyway.com/curated/zheng-jianfeng-muse/",
    "repoUrl": "https://github.com/Coach1973/zheng-jianfeng-muse",
    "repo": "zheng-jianfeng-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zheng-jianfeng-muse",
@@ -1182,7 +1205,7 @@
    "url": "https://event.bymyway.com/curated/zhan-xiangqin-muse/",
    "repoUrl": "https://github.com/Coach1973/zhan-xiangqin-muse",
    "repo": "zhan-xiangqin-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhan-xiangqin-muse",
@@ -1228,7 +1251,7 @@
    "url": "https://event.bymyway.com/curated/yang-zhifan-muse/",
    "repoUrl": "https://github.com/Coach1973/yang-zhifan-muse",
    "repo": "yang-zhifan-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/yang-zhifan-muse",
@@ -1251,7 +1274,7 @@
    "url": "https://event.bymyway.com/curated/yang-chaoqin-muse/",
    "repoUrl": "https://github.com/Coach1973/yang-chaoqin-muse",
    "repo": "yang-chaoqin-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/yang-chaoqin-muse",
@@ -1297,7 +1320,7 @@
    "url": "https://event.bymyway.com/curated/yan-chunfeng-muse/",
    "repoUrl": "https://github.com/Coach1973/yan-chunfeng-muse",
    "repo": "yan-chunfeng-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/yan-chunfeng-muse",
@@ -1320,7 +1343,7 @@
    "url": "https://event.bymyway.com/curated/xu-yiru-muse/",
    "repoUrl": "https://github.com/Coach1973/xu-yiru-muse",
    "repo": "xu-yiru-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/xu-yiru-muse",
@@ -1366,7 +1389,7 @@
    "url": "https://event.bymyway.com/curated/wu-sangui-muse/",
    "repoUrl": "https://github.com/Coach1973/wu-sangui-muse",
    "repo": "wu-sangui-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/wu-sangui-muse",
@@ -1389,7 +1412,7 @@
    "url": "https://event.bymyway.com/curated/wu-fenqun-muse/",
    "repoUrl": "https://github.com/Coach1973/wu-fenqun-muse",
    "repo": "wu-fenqun-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/wu-fenqun-muse",
@@ -1458,7 +1481,7 @@
    "url": "https://event.bymyway.com/curated/song-yingxuan-muse/",
    "repoUrl": "https://github.com/Coach1973/song-yingxuan-muse",
    "repo": "song-yingxuan-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/song-yingxuan-muse",
@@ -1504,7 +1527,7 @@
    "url": "https://event.bymyway.com/curated/rpl-diy/",
    "repoUrl": "https://github.com/Coach1973/rpl-diy",
    "repo": "rpl-diy",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/rpl-diy",
@@ -1550,7 +1573,7 @@
    "url": "https://event.bymyway.com/curated/lin-yihong-muse/",
    "repoUrl": "https://github.com/Coach1973/lin-yihong-muse",
    "repo": "lin-yihong-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/lin-yihong-muse",
@@ -1573,7 +1596,7 @@
    "url": "https://event.bymyway.com/curated/lin-xinhong-muse/",
    "repoUrl": "https://github.com/Coach1973/lin-xinhong-muse",
    "repo": "lin-xinhong-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/lin-xinhong-muse",
@@ -1596,7 +1619,7 @@
    "url": "https://event.bymyway.com/curated/lin-renchao-muse/",
    "repoUrl": "https://github.com/Coach1973/lin-renchao-muse",
    "repo": "lin-renchao-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/lin-renchao-muse",
@@ -1619,7 +1642,7 @@
    "url": "https://event.bymyway.com/curated/li-ziyu-muse/",
    "repoUrl": "https://github.com/Coach1973/li-ziyu-muse",
    "repo": "li-ziyu-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/li-ziyu-muse",
@@ -1644,7 +1667,7 @@
    "url": "https://event.bymyway.com/curated/li-mengzhe-muse/",
    "repoUrl": "https://github.com/Coach1973/li-mengzhe-muse",
    "repo": "li-mengzhe-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/li-mengzhe-muse",
@@ -1690,7 +1713,7 @@
    "url": "https://event.bymyway.com/curated/huang-zhaochen-muse/",
    "repoUrl": "https://github.com/Coach1973/huang-zhaochen-muse",
    "repo": "huang-zhaochen-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/huang-zhaochen-muse",
@@ -1716,7 +1739,7 @@
    "url": "https://event.bymyway.com/curated/huang-jieying-muse/",
    "repoUrl": "https://github.com/Coach1973/huang-jieying-muse",
    "repo": "huang-jieying-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/huang-jieying-muse",
@@ -1739,7 +1762,7 @@
    "url": "https://event.bymyway.com/curated/hong-jiayun-muse/",
    "repoUrl": "https://github.com/Coach1973/hong-jiayun-muse",
    "repo": "hong-jiayun-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/hong-jiayun-muse",
@@ -1762,7 +1785,7 @@
    "url": "https://event.bymyway.com/curated/hong-jiahong-muse/",
    "repoUrl": "https://github.com/Coach1973/hong-jiahong-muse",
    "repo": "hong-jiahong-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/hong-jiahong-muse",
@@ -1785,7 +1808,7 @@
    "url": "https://event.bymyway.com/curated/guo-zhenghui-muse/",
    "repoUrl": "https://github.com/Coach1973/guo-zhenghui-muse",
    "repo": "guo-zhenghui-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/guo-zhenghui-muse",
@@ -1808,7 +1831,7 @@
    "url": "https://event.bymyway.com/curated/guo-yuming-muse/",
    "repoUrl": "https://github.com/Coach1973/guo-yuming-muse",
    "repo": "guo-yuming-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/guo-yuming-muse",
@@ -1854,7 +1877,7 @@
    "url": "https://event.bymyway.com/curated/guo-xinwen-muse/",
    "repoUrl": "https://github.com/Coach1973/guo-xinwen-muse",
    "repo": "guo-xinwen-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/guo-xinwen-muse",
@@ -1877,7 +1900,7 @@
    "url": "https://event.bymyway.com/curated/guo-fengzhi-muse/",
    "repoUrl": "https://github.com/Coach1973/guo-fengzhi-muse",
    "repo": "guo-fengzhi-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/guo-fengzhi-muse",
@@ -1900,7 +1923,7 @@
    "url": "https://event.bymyway.com/curated/gu-yuze-muse/",
    "repoUrl": "https://github.com/Coach1973/gu-yuze-muse",
    "repo": "gu-yuze-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/gu-yuze-muse",
@@ -1923,7 +1946,7 @@
    "url": "https://event.bymyway.com/curated/dppa-assoc/",
    "repoUrl": "https://github.com/Coach1973/dppa-assoc",
    "repo": "dppa-assoc",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/dppa-assoc",
@@ -1946,7 +1969,7 @@
    "url": "https://event.bymyway.com/curated/dppa-assets/",
    "repoUrl": "https://github.com/Coach1973/dppa-assets",
    "repo": "dppa-assets",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/dppa-assets",
@@ -1969,7 +1992,7 @@
    "url": "https://event.bymyway.com/curated/chen-yifan-muse/",
    "repoUrl": "https://github.com/Coach1973/chen-yifan-muse",
    "repo": "chen-yifan-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "chen-yifan-muse.bymyway.com",
@@ -1992,7 +2015,7 @@
    "url": "https://event.bymyway.com/curated/chen-suiqing-muse/",
    "repoUrl": "https://github.com/Coach1973/chen-suiqing-muse",
    "repo": "chen-suiqing-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "chen-suiqing-muse.bymyway.com",
@@ -2015,7 +2038,7 @@
    "url": "https://event.bymyway.com/curated/chen-shuling-zhenghe-muse/",
    "repoUrl": "https://github.com/Coach1973/chen-shuling-zhenghe-muse",
    "repo": "chen-shuling-zhenghe-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "chen-shuling-zhenghe-muse.bymyway.com",
@@ -2038,7 +2061,7 @@
    "url": "https://event.bymyway.com/curated/chen-kuncheng-muse/",
    "repoUrl": "https://github.com/Coach1973/chen-kuncheng-muse",
    "repo": "chen-kuncheng-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "chen-kuncheng-muse.bymyway.com",
@@ -2061,7 +2084,7 @@
    "url": "https://event.bymyway.com/curated/chen-jianqing-muse/",
    "repoUrl": "https://github.com/Coach1973/chen-jianqing-muse",
    "repo": "chen-jianqing-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "chen-jianqing-muse.bymyway.com",
@@ -2107,7 +2130,7 @@
    "url": "https://event.bymyway.com/curated/cai-ruinong-muse/",
    "repoUrl": "https://github.com/Coach1973/cai-ruinong-muse",
    "repo": "cai-ruinong-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "cai-ruinong-muse.bymyway.com",
@@ -2177,7 +2200,7 @@
    "url": "https://event.bymyway.com/curated/zhen-ai-summit/",
    "repoUrl": "https://github.com/Coach1973/zhen-ai-summit",
    "repo": "zhen-ai-summit",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhen-ai-summit",
@@ -2200,7 +2223,7 @@
    "url": "https://event.bymyway.com/curated/talent-resource/",
    "repoUrl": "https://github.com/Coach1973/talent-resource",
    "repo": "talent-resource",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/talent-resource",
@@ -2343,7 +2366,7 @@
    "url": "https://event.bymyway.com/curated/falun-dafa-books/",
    "repoUrl": "https://github.com/Coach1973/falun-dafa-books",
    "repo": "falun-dafa-books",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/falun-dafa-books",
@@ -2391,7 +2414,7 @@
    "url": "https://event.bymyway.com/curated/dashu-quotes-dec/",
    "repoUrl": "https://github.com/Coach1973/dashu-quotes-dec",
    "repo": "dashu-quotes-dec",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/dashu-quotes-dec",
@@ -2416,7 +2439,7 @@
    "url": "https://event.bymyway.com/curated/jarvis-orb/",
    "repoUrl": "https://github.com/Coach1973/jarvis-orb",
    "repo": "jarvis-orb",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/jarvis-orb",
@@ -2441,7 +2464,7 @@
    "url": "https://event.bymyway.com/curated/dec-2026-distill-antigravity/",
    "repoUrl": "https://github.com/Coach1973/dec-2026-distill-antigravity",
    "repo": "dec-2026-distill-antigravity",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/dec-2026-distill-antigravity",
@@ -2489,7 +2512,7 @@
    "url": "https://event.bymyway.com/curated/rs-demo/",
    "repoUrl": "https://github.com/Coach1973/rs-demo",
    "repo": "rs-demo",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/rs-demo",
@@ -2633,7 +2656,7 @@
    "url": "https://event.bymyway.com/curated/xmas-gift-live/",
    "repoUrl": "https://github.com/Coach1973/xmas-gift-live",
    "repo": "xmas-gift-live",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/xmas-gift-live",
@@ -2656,7 +2679,7 @@
    "url": "https://event.bymyway.com/curated/rpl-leadership/",
    "repoUrl": "https://github.com/Coach1973/rpl-leadership",
    "repo": "rpl-leadership",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/rpl-leadership",
@@ -2681,7 +2704,7 @@
    "url": "https://event.bymyway.com/curated/xmas-gift-1213/",
    "repoUrl": "https://github.com/Coach1973/xmas-gift-1213",
    "repo": "xmas-gift-1213",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/xmas-gift-1213",
@@ -2704,7 +2727,7 @@
    "url": "https://event.bymyway.com/curated/reverse-skill/",
    "repoUrl": "https://github.com/Coach1973/reverse-skill",
    "repo": "reverse-skill",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/reverse-skill",
@@ -2729,7 +2752,7 @@
    "url": "https://event.bymyway.com/curated/online-seminar/",
    "repoUrl": "https://github.com/Coach1973/online-seminar",
    "repo": "online-seminar",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/online-seminar",
@@ -2798,7 +2821,7 @@
    "url": "https://event.bymyway.com/curated/dashu-birthday/",
    "repoUrl": "https://github.com/Coach1973/dashu-birthday",
    "repo": "dashu-birthday",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/dashu-birthday",
@@ -2823,7 +2846,7 @@
    "url": "https://event.bymyway.com/curated/zhi-ming-cai-neng-zhang-yun/",
    "repoUrl": "https://github.com/Coach1973/zhi-ming-cai-neng-zhang-yun",
    "repo": "zhi-ming-cai-neng-zhang-yun",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhi-ming-cai-neng-zhang-yun",
@@ -2846,7 +2869,7 @@
    "url": "https://event.bymyway.com/curated/zhenzuan-guests-4/",
    "repoUrl": "https://github.com/Coach1973/zhenzuan-guests-4",
    "repo": "zhenzuan-guests-4",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhenzuan-guests-4",
@@ -2869,7 +2892,7 @@
    "url": "https://event.bymyway.com/curated/zhenzuan-guests-3/",
    "repoUrl": "https://github.com/Coach1973/zhenzuan-guests-3",
    "repo": "zhenzuan-guests-3",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhenzuan-guests-3",
@@ -2892,7 +2915,7 @@
    "url": "https://event.bymyway.com/curated/zhenzuan-guests-2/",
    "repoUrl": "https://github.com/Coach1973/zhenzuan-guests-2",
    "repo": "zhenzuan-guests-2",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhenzuan-guests-2",
@@ -2938,7 +2961,7 @@
    "url": "https://event.bymyway.com/curated/song-lyric-sync-sop/",
    "repoUrl": "https://github.com/Coach1973/song-lyric-sync-sop",
    "repo": "song-lyric-sync-sop",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/song-lyric-sync-sop",
@@ -2963,7 +2986,7 @@
    "url": "https://event.bymyway.com/curated/muse-onboarding/",
    "repoUrl": "https://github.com/Coach1973/muse-onboarding",
    "repo": "muse-onboarding",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/muse-onboarding",
@@ -2988,7 +3011,7 @@
    "url": "https://event.bymyway.com/curated/muse-ideas/",
    "repoUrl": "https://github.com/Coach1973/muse-ideas",
    "repo": "muse-ideas",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/muse-ideas",
@@ -3034,7 +3057,7 @@
    "url": "https://event.bymyway.com/curated/hey-mingli/",
    "repoUrl": "https://github.com/Coach1973/hey-mingli",
    "repo": "hey-mingli",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/hey-mingli",
@@ -3057,7 +3080,7 @@
    "url": "https://event.bymyway.com/curated/chen-junhong-muse/",
    "repoUrl": "https://github.com/Coach1973/chen-junhong-muse",
    "repo": "chen-junhong-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "chen-junhong-muse.bymyway.com",
@@ -3080,7 +3103,7 @@
    "url": "https://event.bymyway.com/curated/bymyway-upload-sop/",
    "repoUrl": "https://github.com/Coach1973/bymyway-upload-sop",
    "repo": "bymyway-upload-sop",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "bymyway-upload-sop.bymyway.com",
@@ -3103,7 +3126,7 @@
    "url": "https://event.bymyway.com/curated/zoom-beginner-guide/",
    "repoUrl": "https://github.com/Coach1973/zoom-beginner-guide",
    "repo": "zoom-beginner-guide",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zoom-beginner-guide",
@@ -3195,7 +3218,7 @@
    "url": "https://event.bymyway.com/curated/jarvis-planet/",
    "repoUrl": "https://github.com/Coach1973/jarvis-planet",
    "repo": "jarvis-planet",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/jarvis-planet",
@@ -3241,7 +3264,7 @@
    "url": "https://event.bymyway.com/curated/dan-koe-life-reset/",
    "repoUrl": "https://github.com/Coach1973/dan-koe-life-reset",
    "repo": "dan-koe-life-reset",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/dan-koe-life-reset",
@@ -3264,7 +3287,7 @@
    "url": "https://event.bymyway.com/curated/bni-feedback/",
    "repoUrl": "https://github.com/Coach1973/bni-feedback",
    "repo": "bni-feedback",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "bni-feedback.bymyway.com",
@@ -3310,7 +3333,7 @@
    "url": "https://event.bymyway.com/curated/tainan-calender-2027/",
    "repoUrl": "https://github.com/Coach1973/tainan-calender-2027",
    "repo": "tainan-calender-2027",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/tainan-calender-2027",
@@ -3333,7 +3356,7 @@
    "url": "https://event.bymyway.com/curated/lin-ziqi-muse/",
    "repoUrl": "https://github.com/Coach1973/lin-ziqi-muse",
    "repo": "lin-ziqi-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/lin-ziqi-muse",
@@ -3379,7 +3402,7 @@
    "url": "https://event.bymyway.com/curated/dea-muse/",
    "repoUrl": "https://github.com/Coach1973/dea-muse",
    "repo": "dea-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/dea-muse",
@@ -3448,7 +3471,7 @@
    "url": "https://event.bymyway.com/curated/tut10-edm/",
    "repoUrl": "https://github.com/Coach1973/tut10-edm",
    "repo": "tut10-edm",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/tut10-edm",
@@ -3495,7 +3518,7 @@
    "url": "https://event.bymyway.com/curated/yang-shang-ru-muse/",
    "repoUrl": "https://github.com/Coach1973/yang-shang-ru-muse",
    "repo": "yang-shang-ru-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/yang-shang-ru-muse",
@@ -3518,7 +3541,7 @@
    "url": "https://event.bymyway.com/curated/name-ai-1204-muse/",
    "repoUrl": "https://github.com/Coach1973/name-ai-1204-muse",
    "repo": "name-ai-1204-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/name-ai-1204-muse",
@@ -3663,7 +3686,7 @@
    "url": "https://event.bymyway.com/curated/shangzhan-1216/",
    "repoUrl": "https://github.com/Coach1973/shangzhan-1216",
    "repo": "shangzhan-1216",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/shangzhan-1216",
@@ -3734,7 +3757,7 @@
    "url": "https://event.bymyway.com/curated/aiagentbox-why-muse/",
    "repoUrl": "https://github.com/Coach1973/aiagentbox-why-muse",
    "repo": "aiagentbox-why-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "aiagentbox-why-muse.bymyway.com",
@@ -3757,7 +3780,7 @@
    "url": "https://event.bymyway.com/curated/aiagentbox-muse/",
    "repoUrl": "https://github.com/Coach1973/aiagentbox-muse",
    "repo": "aiagentbox-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "aiagentbox-muse.bymyway.com",
@@ -3780,7 +3803,7 @@
    "url": "https://event.bymyway.com/curated/zhen-haisheng-2027/",
    "repoUrl": "https://github.com/Coach1973/zhen-haisheng-2027",
    "repo": "zhen-haisheng-2027",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhen-haisheng-2027",
@@ -3826,7 +3849,7 @@
    "url": "https://event.bymyway.com/curated/real-ai/",
    "repoUrl": "https://github.com/Coach1973/real-ai",
    "repo": "real-ai",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/real-ai",
@@ -3849,7 +3872,7 @@
    "url": "https://event.bymyway.com/curated/pao-chan-ye-lian/",
    "repoUrl": "https://github.com/Coach1973/pao-chan-ye-lian",
    "repo": "pao-chan-ye-lian",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/pao-chan-ye-lian",
@@ -3895,7 +3918,7 @@
    "url": "https://event.bymyway.com/curated/da-shu-hu-dong-shi-wang-ye-zu-he-quan/",
    "repoUrl": "https://github.com/Coach1973/da-shu-hu-dong-shi-wang-ye-zu-he-quan",
    "repo": "da-shu-hu-dong-shi-wang-ye-zu-he-quan",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/da-shu-hu-dong-shi-wang-ye-zu-he-quan",
@@ -3918,7 +3941,7 @@
    "url": "https://event.bymyway.com/curated/c-challenge/",
    "repoUrl": "https://github.com/Coach1973/c-challenge",
    "repo": "c-challenge",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "c-challenge.bymyway.com",
@@ -3941,7 +3964,7 @@
    "url": "https://event.bymyway.com/curated/business-bni/",
    "repoUrl": "https://github.com/Coach1973/business-bni",
    "repo": "business-bni",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "business-bni.bymyway.com",
@@ -3966,7 +3989,7 @@
    "url": "https://event.bymyway.com/curated/bni-yin-jian-ji-suan-ji/",
    "repoUrl": "https://github.com/Coach1973/bni-yin-jian-ji-suan-ji",
    "repo": "bni-yin-jian-ji-suan-ji",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "bni-yin-jian-ji-suan-ji.bymyway.com",
@@ -3989,7 +4012,7 @@
    "url": "https://event.bymyway.com/curated/bni-gusest/",
    "repoUrl": "https://github.com/Coach1973/bni-gusest",
    "repo": "bni-gusest",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "bni-gusest.bymyway.com",
@@ -4313,7 +4336,7 @@
    "url": "https://event.bymyway.com/curated/zheng-lisi-muse/",
    "repoUrl": "https://github.com/Coach1973/zheng-lisi-muse",
    "repo": "zheng-lisi-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zheng-lisi-muse",
@@ -4336,7 +4359,7 @@
    "url": "https://event.bymyway.com/curated/xu-jingwen-yuyu-muse/",
    "repoUrl": "https://github.com/Coach1973/xu-jingwen-yuyu-muse",
    "repo": "xu-jingwen-yuyu-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/xu-jingwen-yuyu-muse",
@@ -4359,7 +4382,7 @@
    "url": "https://event.bymyway.com/curated/xu-jiacheng-muse/",
    "repoUrl": "https://github.com/Coach1973/xu-jiacheng-muse",
    "repo": "xu-jiacheng-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/xu-jiacheng-muse",
@@ -4382,7 +4405,7 @@
    "url": "https://event.bymyway.com/curated/wu-yilong-muse/",
    "repoUrl": "https://github.com/Coach1973/wu-yilong-muse",
    "repo": "wu-yilong-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/wu-yilong-muse",
@@ -4407,7 +4430,7 @@
    "url": "https://event.bymyway.com/curated/wu-juncheng-muse/",
    "repoUrl": "https://github.com/Coach1973/wu-juncheng-muse",
    "repo": "wu-juncheng-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/wu-juncheng-muse",
@@ -4430,7 +4453,7 @@
    "url": "https://event.bymyway.com/curated/watercolor-1202/",
    "repoUrl": "https://github.com/Coach1973/watercolor-1202",
    "repo": "watercolor-1202",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/watercolor-1202",
@@ -4455,7 +4478,7 @@
    "url": "https://event.bymyway.com/curated/wang-yiwen-muse/",
    "repoUrl": "https://github.com/Coach1973/wang-yiwen-muse",
    "repo": "wang-yiwen-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/wang-yiwen-muse",
@@ -4478,7 +4501,7 @@
    "url": "https://event.bymyway.com/curated/team-invite-peipei/",
    "repoUrl": "https://github.com/Coach1973/team-invite-peipei",
    "repo": "team-invite-peipei",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/team-invite-peipei",
@@ -4526,7 +4549,7 @@
    "url": "https://event.bymyway.com/curated/social-good/",
    "repoUrl": "https://github.com/Coach1973/social-good",
    "repo": "social-good",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/social-good",
@@ -4550,7 +4573,7 @@
    "url": "https://event.bymyway.com/curated/liu-weihua/",
    "repoUrl": "https://github.com/Coach1973/liu-weihua",
    "repo": "liu-weihua",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/liu-weihua",
@@ -4573,7 +4596,7 @@
    "url": "https://event.bymyway.com/curated/lin-mengkuan/",
    "repoUrl": "https://github.com/Coach1973/lin-mengkuan",
    "repo": "lin-mengkuan",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/lin-mengkuan",
@@ -4596,7 +4619,7 @@
    "url": "https://event.bymyway.com/curated/coffee-sind-muse/",
    "repoUrl": "https://github.com/Coach1973/coffee-sind-muse",
    "repo": "coffee-sind-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/coffee-sind-muse",
@@ -4645,7 +4668,7 @@
    "url": "https://event.bymyway.com/curated/christmas-wreath-1220/",
    "repoUrl": "https://github.com/Coach1973/christmas-wreath-1220",
    "repo": "christmas-wreath-1220",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "christmas-wreath-1220.bymyway.com",
@@ -4668,7 +4691,7 @@
    "url": "https://event.bymyway.com/curated/run5k/",
    "repoUrl": "https://github.com/Coach1973/run5k",
    "repo": "run5k",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/run5k",
@@ -4691,7 +4714,7 @@
    "url": "https://event.bymyway.com/curated/nmda-1128/",
    "repoUrl": "https://github.com/Coach1973/nmda-1128",
    "repo": "nmda-1128",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/nmda-1128",
@@ -4761,7 +4784,7 @@
    "url": "https://event.bymyway.com/curated/invite-superpower/",
    "repoUrl": "https://github.com/Coach1973/invite-superpower",
    "repo": "invite-superpower",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/invite-superpower",
@@ -5068,7 +5091,7 @@
    "url": "https://event.bymyway.com/curated/aerogel-muse/",
    "repoUrl": "https://github.com/Coach1973/aerogel-muse",
    "repo": "aerogel-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "aerogel-muse.bymyway.com",
@@ -5091,7 +5114,7 @@
    "url": "https://event.bymyway.com/curated/tut-memory/",
    "repoUrl": "https://github.com/Coach1973/tut-memory",
    "repo": "tut-memory",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/tut-memory",
@@ -5114,7 +5137,7 @@
    "url": "https://event.bymyway.com/curated/huang-xiaojuan-muse/",
    "repoUrl": "https://github.com/Coach1973/huang-xiaojuan-muse",
    "repo": "huang-xiaojuan-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/huang-xiaojuan-muse",
@@ -5162,7 +5185,7 @@
    "url": "https://event.bymyway.com/curated/team-invite-muse/",
    "repoUrl": "https://github.com/Coach1973/team-invite-muse",
    "repo": "team-invite-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/team-invite-muse",
@@ -5281,7 +5304,7 @@
    "url": "https://event.bymyway.com/curated/bossread-0107/",
    "repoUrl": "https://github.com/Coach1973/bossread-0107",
    "repo": "bossread-0107",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "bossread-0107.bymyway.com",
@@ -5375,7 +5398,7 @@
    "url": "https://event.bymyway.com/curated/yang-xiaoxi/",
    "repoUrl": "https://github.com/Coach1973/yang-xiaoxi",
    "repo": "yang-xiaoxi",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/yang-xiaoxi",
@@ -5398,7 +5421,7 @@
    "url": "https://event.bymyway.com/curated/turnforyou/",
    "repoUrl": "https://github.com/Coach1973/turnforyou",
    "repo": "turnforyou",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/turnforyou",
@@ -5421,7 +5444,7 @@
    "url": "https://event.bymyway.com/curated/superpower-game/",
    "repoUrl": "https://github.com/Coach1973/superpower-game",
    "repo": "superpower-game",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/superpower-game",
@@ -5446,7 +5469,7 @@
    "url": "https://event.bymyway.com/curated/superpower-1120/",
    "repoUrl": "https://github.com/Coach1973/superpower-1120",
    "repo": "superpower-1120",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/superpower-1120",
@@ -5471,7 +5494,7 @@
    "url": "https://event.bymyway.com/curated/lai-boyang-muse/",
    "repoUrl": "https://github.com/Coach1973/lai-boyang-muse",
    "repo": "lai-boyang-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/lai-boyang-muse",
@@ -5494,7 +5517,7 @@
    "url": "https://event.bymyway.com/curated/hnv-cc/",
    "repoUrl": "https://github.com/Coach1973/hnv-cc",
    "repo": "hnv-cc",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/hnv-cc",
@@ -5540,7 +5563,7 @@
    "url": "https://event.bymyway.com/curated/aerospect/",
    "repoUrl": "https://github.com/Coach1973/aerospect",
    "repo": "aerospect",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "aerospect.bymyway.com",
@@ -5586,7 +5609,7 @@
    "url": "https://event.bymyway.com/curated/works-map/",
    "repoUrl": "https://github.com/Coach1973/works-map",
    "repo": "works-map",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/works-map",
@@ -5609,7 +5632,7 @@
    "url": "https://event.bymyway.com/curated/zhu-zhicheng/",
    "repoUrl": "https://github.com/Coach1973/zhu-zhicheng",
    "repo": "zhu-zhicheng",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhu-zhicheng",
@@ -5632,7 +5655,7 @@
    "url": "https://event.bymyway.com/curated/yu-ruiming-muse/",
    "repoUrl": "https://github.com/Coach1973/yu-ruiming-muse",
    "repo": "yu-ruiming-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/yu-ruiming-muse",
@@ -5679,7 +5702,7 @@
    "url": "https://event.bymyway.com/curated/yang-houngren/",
    "repoUrl": "https://github.com/Coach1973/yang-houngren",
    "repo": "yang-houngren",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/yang-houngren",
@@ -5704,7 +5727,7 @@
    "url": "https://event.bymyway.com/curated/wei-gen/",
    "repoUrl": "https://github.com/Coach1973/wei-gen",
    "repo": "wei-gen",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/wei-gen",
@@ -5773,7 +5796,7 @@
    "url": "https://event.bymyway.com/curated/shi-zheng-yi/",
    "repoUrl": "https://github.com/Coach1973/shi-zheng-yi",
    "repo": "shi-zheng-yi",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/shi-zheng-yi",
@@ -5819,7 +5842,7 @@
    "url": "https://event.bymyway.com/curated/rpl-class/",
    "repoUrl": "https://github.com/Coach1973/rpl-class",
    "repo": "rpl-class",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/rpl-class",
@@ -5865,7 +5888,7 @@
    "url": "https://event.bymyway.com/curated/lior/",
    "repoUrl": "https://github.com/Coach1973/lior",
    "repo": "lior",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/lior",
@@ -5888,7 +5911,7 @@
    "url": "https://event.bymyway.com/curated/lin-hunang-yi/",
    "repoUrl": "https://github.com/Coach1973/lin-hunang-yi",
    "repo": "lin-hunang-yi",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/lin-hunang-yi",
@@ -5913,7 +5936,7 @@
    "url": "https://event.bymyway.com/curated/lia-chih-ming/",
    "repoUrl": "https://github.com/Coach1973/lia-chih-ming",
    "repo": "lia-chih-ming",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/lia-chih-ming",
@@ -5936,7 +5959,7 @@
    "url": "https://event.bymyway.com/curated/li-wen-cai/",
    "repoUrl": "https://github.com/Coach1973/li-wen-cai",
    "repo": "li-wen-cai",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/li-wen-cai",
@@ -5982,7 +6005,7 @@
    "url": "https://event.bymyway.com/curated/da-a-brother/",
    "repoUrl": "https://github.com/Coach1973/da-a-brother",
    "repo": "da-a-brother",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/da-a-brother",
@@ -6028,7 +6051,7 @@
    "url": "https://event.bymyway.com/curated/chen-qianhe/",
    "repoUrl": "https://github.com/Coach1973/chen-qianhe",
    "repo": "chen-qianhe",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "chen-qianhe.bymyway.com",
@@ -6051,7 +6074,7 @@
    "url": "https://event.bymyway.com/curated/chen-alice/",
    "repoUrl": "https://github.com/Coach1973/chen-alice",
    "repo": "chen-alice",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "chen-alice.bymyway.com",
@@ -6076,7 +6099,7 @@
    "url": "https://event.bymyway.com/curated/angel-sister/",
    "repoUrl": "https://github.com/Coach1973/angel-sister",
    "repo": "angel-sister",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "angel-sister.bymyway.com",
@@ -6124,7 +6147,7 @@
    "url": "https://event.bymyway.com/curated/ale-brand/",
    "repoUrl": "https://github.com/Coach1973/ale-brand",
    "repo": "ale-brand",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "ale-brand.bymyway.com",
@@ -6150,7 +6173,7 @@
    "url": "https://event.bymyway.com/curated/zhao-qixian-muse/",
    "repoUrl": "https://github.com/Coach1973/zhao-qixian-muse",
    "repo": "zhao-qixian-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhao-qixian-muse",
@@ -6196,7 +6219,7 @@
    "url": "https://event.bymyway.com/curated/zeng-siyuan-muse/",
    "repoUrl": "https://github.com/Coach1973/zeng-siyuan-muse",
    "repo": "zeng-siyuan-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zeng-siyuan-muse",
@@ -6242,7 +6265,7 @@
    "url": "https://event.bymyway.com/curated/yang-chihkai/",
    "repoUrl": "https://github.com/Coach1973/yang-chihkai",
    "repo": "yang-chihkai",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/yang-chihkai",
@@ -6288,7 +6311,7 @@
    "url": "https://event.bymyway.com/curated/xu-shanben-meidaozi-muse/",
    "repoUrl": "https://github.com/Coach1973/xu-shanben-meidaozi-muse",
    "repo": "xu-shanben-meidaozi-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/xu-shanben-meidaozi-muse",
@@ -6334,7 +6357,7 @@
    "url": "https://event.bymyway.com/curated/wei-jianghuang-muse/",
    "repoUrl": "https://github.com/Coach1973/wei-jianghuang-muse",
    "repo": "wei-jianghuang-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/wei-jianghuang-muse",
@@ -6357,7 +6380,7 @@
    "url": "https://event.bymyway.com/curated/tidda-muse/",
    "repoUrl": "https://github.com/Coach1973/tidda-muse",
    "repo": "tidda-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/tidda-muse",
@@ -6380,7 +6403,7 @@
    "url": "https://event.bymyway.com/curated/tidda/",
    "repoUrl": "https://github.com/Coach1973/tidda",
    "repo": "tidda",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/tidda",
@@ -6403,7 +6426,7 @@
    "url": "https://event.bymyway.com/curated/qiu-yurong-muse/",
    "repoUrl": "https://github.com/Coach1973/qiu-yurong-muse",
    "repo": "qiu-yurong-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/qiu-yurong-muse",
@@ -6473,7 +6496,7 @@
    "url": "https://event.bymyway.com/curated/li-ruihui-muse/",
    "repoUrl": "https://github.com/Coach1973/li-ruihui-muse",
    "repo": "li-ruihui-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/li-ruihui-muse",
@@ -6519,7 +6542,7 @@
    "url": "https://event.bymyway.com/curated/lee-chungmin/",
    "repoUrl": "https://github.com/Coach1973/lee-chungmin",
    "repo": "lee-chungmin",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/lee-chungmin",
@@ -6567,7 +6590,7 @@
    "url": "https://event.bymyway.com/curated/huang-yuanmou-muse/",
    "repoUrl": "https://github.com/Coach1973/huang-yuanmou-muse",
    "repo": "huang-yuanmou-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/huang-yuanmou-muse",
@@ -6590,7 +6613,7 @@
    "url": "https://event.bymyway.com/curated/huang-shiheng-muse/",
    "repoUrl": "https://github.com/Coach1973/huang-shiheng-muse",
    "repo": "huang-shiheng-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/huang-shiheng-muse",
@@ -6638,7 +6661,7 @@
    "url": "https://event.bymyway.com/curated/chen-shuling-muse-2/",
    "repoUrl": "https://github.com/Coach1973/chen-shuling-muse-2",
    "repo": "chen-shuling-muse-2",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "chen-shuling-muse-2.bymyway.com",
@@ -6661,7 +6684,7 @@
    "url": "https://event.bymyway.com/curated/chen-shuling-muse/",
    "repoUrl": "https://github.com/Coach1973/chen-shuling-muse",
    "repo": "chen-shuling-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "chen-shuling-muse.bymyway.com",
@@ -6684,7 +6707,7 @@
    "url": "https://event.bymyway.com/curated/chen-jianhua-muse/",
    "repoUrl": "https://github.com/Coach1973/chen-jianhua-muse",
    "repo": "chen-jianhua-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "chen-jianhua-muse.bymyway.com",
@@ -6753,7 +6776,7 @@
    "url": "https://event.bymyway.com/curated/tut-membership/",
    "repoUrl": "https://github.com/Coach1973/tut-membership",
    "repo": "tut-membership",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/tut-membership",
@@ -6776,7 +6799,7 @@
    "url": "https://event.bymyway.com/curated/stickerkit/",
    "repoUrl": "https://github.com/Coach1973/stickerkit",
    "repo": "stickerkit",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/stickerkit",
@@ -6942,7 +6965,7 @@
    "url": "https://event.bymyway.com/curated/zhou-liangdun/",
    "repoUrl": "https://github.com/Coach1973/zhou-liangdun",
    "repo": "zhou-liangdun",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhou-liangdun",
@@ -6988,7 +7011,7 @@
    "url": "https://event.bymyway.com/curated/bni-story/",
    "repoUrl": "https://github.com/Coach1973/bni-story",
    "repo": "bni-story",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "bni-story.bymyway.com",
@@ -7036,7 +7059,7 @@
    "url": "https://event.bymyway.com/curated/zou-kuo-su/",
    "repoUrl": "https://github.com/Coach1973/zou-kuo-su",
    "repo": "zou-kuo-su",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zou-kuo-su",
@@ -7061,7 +7084,7 @@
    "url": "https://event.bymyway.com/curated/zhang-jiaren/",
    "repoUrl": "https://github.com/Coach1973/zhang-jiaren",
    "repo": "zhang-jiaren",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhang-jiaren",
@@ -7084,7 +7107,7 @@
    "url": "https://event.bymyway.com/curated/wufan/",
    "repoUrl": "https://github.com/Coach1973/wufan",
    "repo": "wufan",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/wufan",
@@ -7107,7 +7130,7 @@
    "url": "https://event.bymyway.com/curated/ruifeng/",
    "repoUrl": "https://github.com/Coach1973/ruifeng",
    "repo": "ruifeng",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/ruifeng",
@@ -7205,7 +7228,7 @@
    "url": "https://event.bymyway.com/curated/helen/",
    "repoUrl": "https://github.com/Coach1973/helen",
    "repo": "helen",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/helen",
@@ -7251,7 +7274,7 @@
    "url": "https://event.bymyway.com/curated/global-health/",
    "repoUrl": "https://github.com/Coach1973/global-health",
    "repo": "global-health",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/global-health",
@@ -7297,7 +7320,7 @@
    "url": "https://event.bymyway.com/curated/adia/",
    "repoUrl": "https://github.com/Coach1973/adia",
    "repo": "adia",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "adia.bymyway.com",
@@ -7343,7 +7366,7 @@
    "url": "https://event.bymyway.com/curated/superpower/",
    "repoUrl": "https://github.com/Coach1973/superpower",
    "repo": "superpower",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/superpower",
@@ -7415,7 +7438,7 @@
    "url": "https://event.bymyway.com/curated/invitation-peipei/",
    "repoUrl": "https://github.com/Coach1973/invitation-peipei",
    "repo": "invitation-peipei",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/invitation-peipei",
@@ -7438,7 +7461,7 @@
    "url": "https://event.bymyway.com/curated/invitation-leader/",
    "repoUrl": "https://github.com/Coach1973/invitation-leader",
    "repo": "invitation-leader",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/invitation-leader",
@@ -7508,7 +7531,7 @@
    "url": "https://event.bymyway.com/curated/wangyu/",
    "repoUrl": "https://github.com/Coach1973/wangyu",
    "repo": "wangyu",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/wangyu",
@@ -7556,7 +7579,7 @@
    "url": "https://event.bymyway.com/curated/a-to-b/",
    "repoUrl": "https://github.com/Coach1973/a-to-b",
    "repo": "a-to-b",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "a-to-b.bymyway.com",
@@ -7581,7 +7604,7 @@
    "url": "https://event.bymyway.com/curated/1107-taiwna-tea/",
    "repoUrl": "https://github.com/Coach1973/1107-taiwna-tea",
    "repo": "1107-taiwna-tea",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "1107-taiwna-tea.bymyway.com",
@@ -7627,7 +7650,7 @@
    "url": "https://event.bymyway.com/curated/wu-jinchang/",
    "repoUrl": "https://github.com/Coach1973/wu-jinchang",
    "repo": "wu-jinchang",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/wu-jinchang",
@@ -7652,7 +7675,7 @@
    "url": "https://event.bymyway.com/curated/kang-pastor/",
    "repoUrl": "https://github.com/Coach1973/kang-pastor",
    "repo": "kang-pastor",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/kang-pastor",
@@ -7675,7 +7698,7 @@
    "url": "https://event.bymyway.com/curated/hing-sales/",
    "repoUrl": "https://github.com/Coach1973/hing-sales",
    "repo": "hing-sales",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/hing-sales",
@@ -7698,7 +7721,7 @@
    "url": "https://event.bymyway.com/curated/cooling-off/",
    "repoUrl": "https://github.com/Coach1973/cooling-off",
    "repo": "cooling-off",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/cooling-off",
@@ -7721,7 +7744,7 @@
    "url": "https://event.bymyway.com/curated/xue-dimin/",
    "repoUrl": "https://github.com/Coach1973/xue-dimin",
    "repo": "xue-dimin",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/xue-dimin",
@@ -7744,7 +7767,7 @@
    "url": "https://event.bymyway.com/curated/rebreathe/",
    "repoUrl": "https://github.com/Coach1973/rebreathe",
    "repo": "rebreathe",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/rebreathe",
@@ -7790,7 +7813,7 @@
    "url": "https://event.bymyway.com/curated/jiang-ruixiang/",
    "repoUrl": "https://github.com/Coach1973/jiang-ruixiang",
    "repo": "jiang-ruixiang",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/jiang-ruixiang",
@@ -7815,7 +7838,7 @@
    "url": "https://event.bymyway.com/curated/tsai-peiru/",
    "repoUrl": "https://github.com/Coach1973/tsai-peiru",
    "repo": "tsai-peiru",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/tsai-peiru",
@@ -7838,7 +7861,7 @@
    "url": "https://event.bymyway.com/curated/roger-chou/",
    "repoUrl": "https://github.com/Coach1973/roger-chou",
    "repo": "roger-chou",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/roger-chou",
@@ -7863,7 +7886,7 @@
    "url": "https://event.bymyway.com/curated/lin-wenjin/",
    "repoUrl": "https://github.com/Coach1973/lin-wenjin",
    "repo": "lin-wenjin",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/lin-wenjin",
@@ -7886,7 +7909,7 @@
    "url": "https://event.bymyway.com/curated/riley-che/",
    "repoUrl": "https://github.com/Coach1973/riley-che",
    "repo": "riley-che",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/riley-che",
@@ -7909,7 +7932,7 @@
    "url": "https://event.bymyway.com/curated/creator-survey/",
    "repoUrl": "https://github.com/Coach1973/creator-survey",
    "repo": "creator-survey",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/creator-survey",
@@ -7934,7 +7957,7 @@
    "url": "https://event.bymyway.com/curated/ai-impact/",
    "repoUrl": "https://github.com/Coach1973/ai-impact",
    "repo": "ai-impact",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "ai-impact.bymyway.com",
@@ -8009,7 +8032,7 @@
    "url": "https://event.bymyway.com/curated/smart-town/",
    "repoUrl": "https://github.com/Coach1973/smart-town",
    "repo": "smart-town",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/smart-town",
@@ -8080,7 +8103,7 @@
    "url": "https://event.bymyway.com/curated/grace-podcasts/",
    "repoUrl": "https://github.com/Coach1973/grace-podcasts",
    "repo": "grace-podcasts",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/grace-podcasts",
@@ -8151,7 +8174,7 @@
    "url": "https://event.bymyway.com/curated/rongtree-sop/",
    "repoUrl": "https://github.com/Coach1973/rongtree-sop",
    "repo": "rongtree-sop",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/rongtree-sop",
@@ -8197,7 +8220,7 @@
    "url": "https://event.bymyway.com/curated/lingyushun/",
    "repoUrl": "https://github.com/Coach1973/lingyushun",
    "repo": "lingyushun",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/lingyushun",
@@ -8266,7 +8289,7 @@
    "url": "https://event.bymyway.com/curated/zhaoxian/",
    "repoUrl": "https://github.com/Coach1973/zhaoxian",
    "repo": "zhaoxian",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhaoxian",
@@ -8289,7 +8312,7 @@
    "url": "https://event.bymyway.com/curated/tra-taitung/",
    "repoUrl": "https://github.com/Coach1973/tra-taitung",
    "repo": "tra-taitung",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/tra-taitung",
@@ -8312,7 +8335,7 @@
    "url": "https://event.bymyway.com/curated/time-secret/",
    "repoUrl": "https://github.com/Coach1973/time-secret",
    "repo": "time-secret",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/time-secret",
@@ -8530,7 +8553,7 @@
    "url": "https://event.bymyway.com/curated/sunny/",
    "repoUrl": "https://github.com/Coach1973/sunny",
    "repo": "sunny",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/sunny",
@@ -8835,7 +8858,7 @@
    "url": "https://event.bymyway.com/curated/joseph-cloth/",
    "repoUrl": "https://github.com/Coach1973/joseph-cloth",
    "repo": "joseph-cloth",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/joseph-cloth",
@@ -8858,7 +8881,7 @@
    "url": "https://event.bymyway.com/curated/jacky-brand/",
    "repoUrl": "https://github.com/Coach1973/jacky-brand",
    "repo": "jacky-brand",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/jacky-brand",
@@ -8881,7 +8904,7 @@
    "url": "https://event.bymyway.com/curated/inventor/",
    "repoUrl": "https://github.com/Coach1973/inventor",
    "repo": "inventor",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/inventor",
@@ -8950,7 +8973,7 @@
    "url": "https://event.bymyway.com/curated/hello-brand/",
    "repoUrl": "https://github.com/Coach1973/hello-brand",
    "repo": "hello-brand",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/hello-brand",
@@ -8973,7 +8996,7 @@
    "url": "https://event.bymyway.com/curated/game-1004/",
    "repoUrl": "https://github.com/Coach1973/game-1004",
    "repo": "game-1004",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/game-1004",
@@ -9043,7 +9066,7 @@
    "url": "https://event.bymyway.com/curated/ema1017/",
    "repoUrl": "https://github.com/Coach1973/ema1017",
    "repo": "ema1017",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/ema1017",
@@ -9089,7 +9112,7 @@
    "url": "https://event.bymyway.com/curated/big-plan/",
    "repoUrl": "https://github.com/Coach1973/big-plan",
    "repo": "big-plan",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "big-plan.bymyway.com",
@@ -9112,7 +9135,7 @@
    "url": "https://event.bymyway.com/curated/art-lab/",
    "repoUrl": "https://github.com/Coach1973/art-lab",
    "repo": "art-lab",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "art-lab.bymyway.com",
@@ -9135,7 +9158,7 @@
    "url": "https://event.bymyway.com/curated/bni-trust/",
    "repoUrl": "https://github.com/Coach1973/bni-trust",
    "repo": "bni-trust",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "bni-trust.bymyway.com",
@@ -9297,7 +9320,7 @@
    "url": "https://event.bymyway.com/curated/111-wei/",
    "repoUrl": "https://github.com/Coach1973/111-wei",
    "repo": "111-wei",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "111-wei.bymyway.com",
@@ -9320,7 +9343,7 @@
    "url": "https://event.bymyway.com/curated/zaolin/",
    "repoUrl": "https://github.com/Coach1973/zaolin",
    "repo": "zaolin",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zaolin",
@@ -9343,7 +9366,7 @@
    "url": "https://event.bymyway.com/curated/yousure/",
    "repoUrl": "https://github.com/Coach1973/yousure",
    "repo": "yousure",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/yousure",
@@ -9366,7 +9389,7 @@
    "url": "https://event.bymyway.com/curated/three-lacks/",
    "repoUrl": "https://github.com/Coach1973/three-lacks",
    "repo": "three-lacks",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/three-lacks",
@@ -9389,7 +9412,7 @@
    "url": "https://event.bymyway.com/curated/lacks-1006/",
    "repoUrl": "https://github.com/Coach1973/lacks-1006",
    "repo": "lacks-1006",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/lacks-1006",
@@ -9414,7 +9437,7 @@
    "url": "https://event.bymyway.com/curated/bni-workshop/",
    "repoUrl": "https://github.com/Coach1973/bni-workshop",
    "repo": "bni-workshop",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "bni-workshop.bymyway.com",
@@ -9437,7 +9460,7 @@
    "url": "https://event.bymyway.com/curated/bestteam/",
    "repoUrl": "https://github.com/Coach1973/bestteam",
    "repo": "bestteam",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "bestteam.bymyway.com",
@@ -9462,7 +9485,7 @@
    "url": "https://event.bymyway.com/curated/answer2/",
    "repoUrl": "https://github.com/Coach1973/answer2",
    "repo": "answer2",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "answer2.bymyway.com",
@@ -9487,7 +9510,7 @@
    "url": "https://event.bymyway.com/curated/answer-tree/",
    "repoUrl": "https://github.com/Coach1973/answer-tree",
    "repo": "answer-tree",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "answer-tree.bymyway.com",
@@ -9512,7 +9535,7 @@
    "url": "https://event.bymyway.com/curated/answer/",
    "repoUrl": "https://github.com/Coach1973/answer",
    "repo": "answer",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "answer.bymyway.com",
@@ -9537,7 +9560,7 @@
    "url": "https://event.bymyway.com/curated/ai-team-strategy/",
    "repoUrl": "https://github.com/Coach1973/ai-team-strategy",
    "repo": "ai-team-strategy",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "ai-team-strategy.bymyway.com",
@@ -9630,7 +9653,7 @@
    "url": "https://event.bymyway.com/curated/bigtree-1107/",
    "repoUrl": "https://github.com/Coach1973/bigtree-1107",
    "repo": "bigtree-1107",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "bigtree-1107.bymyway.com",
@@ -9701,7 +9724,7 @@
    "url": "https://event.bymyway.com/curated/submission/",
    "repoUrl": "https://github.com/Coach1973/submission",
    "repo": "submission",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/submission",
@@ -11428,5 +11451,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-21T16:16:02Z"
+ "generated": "2026-12-21T17:29:18Z"
 }
