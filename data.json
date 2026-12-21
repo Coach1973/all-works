@@ -1081,9 +1081,9 @@
   },
   {
    "id": "zhang-jingyong-muse",
-   "name": "張敬雍｜雍証豚畜產行負責人・萬頭豬隻的輕資產佈局者",
-   "desc": "張敬雍，雍証豚畜產行負責人。海軍陸戰隊營級醫務士出身，以人醫思維與生物安全管控養豬，輕資產代工飼養掌管 7 座牧場、10,000 頭豬隻。",
-   "url": "https://event.bymyway.com/curated/zhang-jingyong-muse/",
+   "name": "zhang-jingyong-muse",
+   "desc": "",
+   "url": "https://github.com/Coach1973/zhang-jingyong-muse",
    "repoUrl": "https://github.com/Coach1973/zhang-jingyong-muse",
    "repo": "zhang-jingyong-muse",
    "private": true,
@@ -1095,9 +1095,9 @@
     "zhang-jingyong-muse.bymyway.com",
     "zhang-jingyong-muse.netlify.app"
    ],
-   "cat": "教練個人創作",
+   "cat": "程式／內部倉庫",
    "updated": "2026-12-19",
-   "inRegistry": true,
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -11404,5 +11404,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-21T09:52:48Z"
+ "generated": "2026-12-21T11:13:36Z"
 }
