@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zhang-yujia",
+   "name": "張羽家｜天籟工作室・占卜師與開運精油調配教學",
+   "desc": "補財庫不如補能量。張羽家，天籟工作室占卜師、開運精油調配教學，BNI 真誠分會會員，宮廟直播 372 場。",
+   "url": "https://event.bymyway.com/curated/zhang-yujia/",
+   "repoUrl": "https://github.com/Coach1973/zhang-yujia",
+   "repo": "zhang-yujia",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhang-yujia",
+    "event.bymyway.com/curated/zhang-yujia",
+    "event.bymyway.com/zhang-yujia",
+    "zhang-yujia.bymyway.com",
+    "zhang-yujia.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-21",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "ye-tongli",
    "name": "葉彤黎｜敦品窗飾・窗簾設計與居家軟裝規劃",
    "desc": "葉彤黎，BNI 真鑽分會會員，代表敦品窗飾提供窗簾設計、光線規劃與居家軟裝搭配，全台免費到府丈量。",
@@ -11314,5 +11337,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-21T08:30:29Z"
+ "generated": "2026-12-21T08:31:40Z"
 }
