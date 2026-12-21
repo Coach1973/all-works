@@ -20,8 +20,8 @@
    "cat": "策展・樂",
    "updated": "2026-12-21",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -43,8 +43,8 @@
    "cat": "策展・樂",
    "updated": "2026-12-21",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -66,8 +66,8 @@
    "cat": "策展・樂",
    "updated": "2026-12-21",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -158,8 +158,8 @@
    "cat": "策展・衣",
    "updated": "2026-12-21",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -298,8 +298,8 @@
    "cat": "策展・樂",
    "updated": "2026-12-21",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -440,8 +440,8 @@
    "cat": "策展・衣",
    "updated": "2026-12-21",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -461,6 +461,30 @@
     "event.bymyway.com/curated/bni-1on1"
    ],
    "cat": "教練個人創作",
+   "updated": "2026-12-21",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "bai-sheng",
+   "name": "百聖廣告設計工程有限公司｜台南大圖輸出・廣告工程・活動場佈施工",
+   "desc": "台南百聖廣告設計工程有限公司。大圖輸出、戶外UV帆布、無接縫燈箱、招牌發光字、客製化壓克力保麗龍、啟動儀式道具、舞台結構與展場佈置施工。趕件、加班、南北一條龍。電話 06-356-5711。",
+   "url": "https://event.bymyway.com/curated/bai-sheng/",
+   "repoUrl": "https://github.com/Coach1973/bai-sheng",
+   "repo": "bai-sheng",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "bai-sheng.bymyway.com",
+    "bai-sheng.netlify.app",
+    "coach1973.github.io/bai-sheng",
+    "event.bymyway.com/bai-sheng",
+    "event.bymyway.com/curated/bai-sheng",
+    "event.bymyway.com/curated/bai-sheng-guang-gao-she-ji-gong-cheng-you-xian-gong-si"
+   ],
+   "cat": "策展・樂",
    "updated": "2026-12-21",
    "inRegistry": true,
    "delisted": false,
@@ -766,8 +790,8 @@
    "cat": "策展・樂",
    "updated": "2026-12-20",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -789,8 +813,8 @@
    "cat": "策展・樂",
    "updated": "2026-12-20",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -812,8 +836,8 @@
    "cat": "策展・衣",
    "updated": "2026-12-20",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -1144,8 +1168,8 @@
    "cat": "策展・行",
    "updated": "2026-12-19",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -1282,8 +1306,8 @@
    "cat": "策展・樂",
    "updated": "2026-12-19",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -1420,8 +1444,8 @@
    "cat": "策展・樂",
    "updated": "2026-12-19",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -2048,8 +2072,8 @@
    "cat": "策展・樂",
    "updated": "2026-12-19",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -2094,8 +2118,8 @@
    "cat": "策展・食",
    "updated": "2026-12-19",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -2189,8 +2213,8 @@
    "cat": "策展・樂",
    "updated": "2026-12-18",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -2879,8 +2903,8 @@
    "cat": "策展・育",
    "updated": "2026-12-10",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -3113,8 +3137,8 @@
    "cat": "策展・樂",
    "updated": "2026-12-09",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -3320,8 +3344,8 @@
    "cat": "策展・育",
    "updated": "2026-12-07",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -3366,8 +3390,8 @@
    "cat": "策展・育",
    "updated": "2026-12-06",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -3389,8 +3413,8 @@
    "cat": "策展・樂",
    "updated": "2026-12-06",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -3533,8 +3557,8 @@
    "cat": "策展・衣",
    "updated": "2026-12-03",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -3556,8 +3580,8 @@
    "cat": "策展・育",
    "updated": "2026-12-03",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -3604,8 +3628,8 @@
    "cat": "策展・食",
    "updated": "2026-12-03",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -3767,8 +3791,8 @@
    "cat": "策展・衣",
    "updated": "2026-12-02",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -4045,8 +4069,8 @@
    "cat": "策展・樂",
    "updated": "2026-12-01",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -4116,8 +4140,8 @@
    "cat": "策展・樂",
    "updated": "2026-12-01",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -4678,8 +4702,8 @@
    "cat": "策展・衣",
    "updated": "2026-11-29",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -4938,8 +4962,8 @@
    "cat": "策展・衣",
    "updated": "2026-11-27",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -4984,8 +5008,8 @@
    "cat": "策展・食",
    "updated": "2026-11-27",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": [
     "姓教授"
    ]
@@ -5009,8 +5033,8 @@
    "cat": "策展・樂",
    "updated": "2026-11-27",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -5268,8 +5292,8 @@
    "cat": "策展・育",
    "updated": "2026-11-23",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -6863,30 +6887,6 @@
    "aliases": []
   },
   {
-   "id": "bai-sheng",
-   "name": "百聖廣告設計工程有限公司｜台南大圖輸出・廣告工程・活動場佈施工",
-   "desc": "台南百聖廣告設計工程有限公司。大圖輸出、戶外UV帆布、無接縫燈箱、招牌發光字、客製化壓克力保麗龍、啟動儀式道具、舞台結構與展場佈置施工。趕件、加班、南北一條龍。電話 06-356-5711。",
-   "url": "https://event.bymyway.com/curated/bai-sheng/",
-   "repoUrl": "https://github.com/Coach1973/bai-sheng",
-   "repo": "bai-sheng",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "bai-sheng.bymyway.com",
-    "bai-sheng.netlify.app",
-    "coach1973.github.io/bai-sheng",
-    "event.bymyway.com/bai-sheng",
-    "event.bymyway.com/curated/bai-sheng",
-    "event.bymyway.com/curated/bai-sheng-guang-gao-she-ji-gong-cheng-you-xian-gong-si"
-   ],
-   "cat": "策展・樂",
-   "updated": "2026-11-18",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "associations",
    "name": "協會的家 · 大樹教練的協會網站",
    "desc": "",
@@ -6953,8 +6953,8 @@
    "cat": "策展・樂",
    "updated": "2026-11-16",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -7473,8 +7473,8 @@
    "cat": "策展・育",
    "updated": "2026-11-11",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -8020,8 +8020,8 @@
    "cat": "策展・育",
    "updated": "2026-10-30",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": [
     "大教練"
    ]
@@ -8162,8 +8162,8 @@
    "cat": "策展・育",
    "updated": "2026-10-29",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -8231,8 +8231,8 @@
    "cat": "策展・食",
    "updated": "2026-10-29",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -8754,8 +8754,8 @@
    "cat": "策展・食",
    "updated": "2026-10-24",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -11404,5 +11404,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-21T11:13:36Z"
+ "generated": "2026-12-21T13:30:21Z"
 }
