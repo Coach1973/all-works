@@ -71,6 +71,29 @@
    "aliases": []
   },
   {
+   "id": "sara-tsai",
+   "name": "蔡佩靜 Sara Tsai｜蓋洛普認證全球優勢教練",
+   "desc": "蔡佩靜 Sara Tsai，愛賦真粹創辦人、蓋洛普認證全球優勢教練、《人生戰略方程式》作者。讓你的優勢，成為領導力與<span class=",
+   "url": "https://event.bymyway.com/curated/sara-tsai/",
+   "repoUrl": "https://github.com/Coach1973/sara-tsai",
+   "repo": "sara-tsai",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/sara-tsai",
+    "event.bymyway.com/curated/sara-tsai",
+    "event.bymyway.com/sara-tsai",
+    "sara-tsai.bymyway.com",
+    "sara-tsai.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-21",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "rueihungma",
    "name": "店面戰神小馬哥 馬瑞鴻｜33 年，我在街頭幫夢想找一個門牌",
    "desc": "馬瑞鴻（Alain Ma），店面戰神小馬哥。33 年店面租賃買賣經驗，專營百貨商圈、連鎖品牌展店、醫美診所與黃金店面規劃。",
@@ -117,6 +140,29 @@
    "aliases": []
   },
   {
+   "id": "nanying-friends",
+   "name": "南應之友聯誼會｜南應人，回家了",
+   "desc": "南應之友聯誼會：加入會員一定免費。在校生、畢業生、老師、家長、顧問與好朋友，全台灣不分身分／地區，一起把散落各地的南應人聚回來。",
+   "url": "https://event.bymyway.com/curated/nanying-friends/",
+   "repoUrl": "https://github.com/Coach1973/nanying-friends",
+   "repo": "nanying-friends",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/nanying-friends",
+    "event.bymyway.com/curated/nanying-friends",
+    "event.bymyway.com/nanying-friends",
+    "nanying-friends.bymyway.com",
+    "nanying-friends.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-21",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "mac-openclaw-workflows",
    "name": "mac-openclaw-workflows",
    "desc": "",
@@ -135,6 +181,29 @@
    "cat": "程式／內部倉庫",
    "updated": "2026-12-21",
    "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "huang-dixuan",
+   "name": "黃笛軒｜沂盛裝修工程行・拆除工程與統包承接",
+   "desc": "黃笛軒，BNI 大台南南區真誠分會會員，代表沂盛裝修工程行，專攻拆除工程、統包承接責任工程。拆得乾淨，新家才站得穩。",
+   "url": "https://event.bymyway.com/curated/huang-dixuan/",
+   "repoUrl": "https://github.com/Coach1973/huang-dixuan",
+   "repo": "huang-dixuan",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/huang-dixuan",
+    "event.bymyway.com/curated/huang-dixuan",
+    "event.bymyway.com/huang-dixuan",
+    "huang-dixuan.bymyway.com",
+    "huang-dixuan.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-21",
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -277,6 +346,29 @@
    "cat": "教練個人創作",
    "updated": "2026-12-21",
    "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "all-works",
+   "name": "完整作品一覽（教練自用清單，noindex）",
+   "desc": "完整作品一覽（教練自用清單，noindex）",
+   "url": "https://coach1973.github.io/all-works/",
+   "repoUrl": "https://github.com/Coach1973/all-works",
+   "repo": "all-works",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "all-works.bymyway.com",
+    "all-works.netlify.app",
+    "coach1973.github.io/all-works",
+    "event.bymyway.com/all-works",
+    "event.bymyway.com/curated/all-works"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-21",
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -486,29 +578,6 @@
    "cat": "程式／內部倉庫",
    "updated": "2026-12-20",
    "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "nanying-friends",
-   "name": "南應之友聯誼會｜南應人，回家了",
-   "desc": "南應之友聯誼會：加入會員一定免費。在校生、畢業生、老師、家長、顧問與好朋友，全台灣不分身分／地區，一起把散落各地的南應人聚回來。",
-   "url": "https://event.bymyway.com/curated/nanying-friends/",
-   "repoUrl": "https://github.com/Coach1973/nanying-friends",
-   "repo": "nanying-friends",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/nanying-friends",
-    "event.bymyway.com/curated/nanying-friends",
-    "event.bymyway.com/nanying-friends",
-    "nanying-friends.bymyway.com",
-    "nanying-friends.netlify.app"
-   ],
-   "cat": "策展・樂",
-   "updated": "2026-12-20",
-   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -846,29 +915,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "all-works",
-   "name": "完整作品一覽（教練自用清單，noindex）",
-   "desc": "完整作品一覽（教練自用清單，noindex）",
-   "url": "https://coach1973.github.io/all-works/",
-   "repoUrl": "https://github.com/Coach1973/all-works",
-   "repo": "all-works",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "all-works.bymyway.com",
-    "all-works.netlify.app",
-    "coach1973.github.io/all-works",
-    "event.bymyway.com/all-works",
-    "event.bymyway.com/curated/all-works"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-20",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "zhou-yuwei-muse",
@@ -1253,29 +1299,6 @@
     "event.bymyway.com/social-club",
     "social-club.bymyway.com",
     "social-club.netlify.app"
-   ],
-   "cat": "策展・樂",
-   "updated": "2026-12-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "sara-tsai",
-   "name": "蔡佩靜 Sara Tsai｜蓋洛普認證全球優勢教練",
-   "desc": "蔡佩靜 Sara Tsai，愛賦真粹創辦人、蓋洛普認證全球優勢教練、《人生戰略方程式》作者。讓你的優勢，成為領導力與<span class=",
-   "url": "https://event.bymyway.com/curated/sara-tsai/",
-   "repoUrl": "https://github.com/Coach1973/sara-tsai",
-   "repo": "sara-tsai",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/sara-tsai",
-    "event.bymyway.com/curated/sara-tsai",
-    "event.bymyway.com/sara-tsai",
-    "sara-tsai.bymyway.com",
-    "sara-tsai.netlify.app"
    ],
    "cat": "策展・樂",
    "updated": "2026-12-19",
@@ -11291,5 +11314,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-21T04:55:41Z"
+ "generated": "2026-12-21T08:30:29Z"
 }
