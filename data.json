@@ -374,6 +374,29 @@
    "aliases": []
   },
   {
+   "id": "chen-rouxuan",
+   "name": "陳柔璇｜柔灃行銷有限公司負責人・短影音與社群行銷",
+   "desc": "陳柔璇，柔灃行銷有限公司負責人，BNI 真誠分會會員。整合短影音、社群經營、廣告投放、網站與 AI 搜尋優化，讓品牌被看見，也被記住。",
+   "url": "https://event.bymyway.com/curated/chen-rouxuan/",
+   "repoUrl": "https://github.com/Coach1973/chen-rouxuan",
+   "repo": "chen-rouxuan",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "chen-rouxuan.bymyway.com",
+    "chen-rouxuan.netlify.app",
+    "coach1973.github.io/chen-rouxuan",
+    "event.bymyway.com/chen-rouxuan",
+    "event.bymyway.com/curated/chen-rouxuan"
+   ],
+   "cat": "策展・衣",
+   "updated": "2026-12-21",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "bni-1on1",
    "name": "BNI AI 一對一訪談室｜用聊天，完成你的四表一卡",
    "desc": "一位有耐心的 AI 記者，陪你用語音慢慢說出自己的故事，完成四表一卡。",
@@ -11360,5 +11383,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-21T08:37:29Z"
+ "generated": "2026-12-21T08:41:31Z"
 }
