@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zhang-yuzhan",
+   "name": "張玉盞｜把一鍋好湯，端到台南人的桌上",
+   "desc": "張玉盞，BNI 大台南南區真誠分會會員，代表立馬集團與立馬吃一鍋，推廣有機水產養生火鍋。",
+   "url": "https://event.bymyway.com/curated/zhang-yuzhan/",
+   "repoUrl": "https://github.com/Coach1973/zhang-yuzhan",
+   "repo": "zhang-yuzhan",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhang-yuzhan",
+    "event.bymyway.com/curated/zhang-yuzhan",
+    "event.bymyway.com/zhang-yuzhan",
+    "zhang-yuzhan.bymyway.com",
+    "zhang-yuzhan.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-21",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zhang-yujia",
    "name": "張羽家｜天籟工作室・占卜師與開運精油調配教學",
    "desc": "補財庫不如補能量。張羽家，天籟工作室占卜師、開運精油調配教學，BNI 真誠分會會員，宮廟直播 372 場。",
@@ -11337,5 +11360,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-21T08:31:40Z"
+ "generated": "2026-12-21T08:37:29Z"
 }
