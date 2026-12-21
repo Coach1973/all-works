@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zheng-liang",
+   "name": "鄭禮昂｜禮享家企業社・限量版燕窩經銷",
+   "desc": "鄭禮昂，BNI 台南真誠分會會員，禮享家企業社負責人，專營限量版燕窩經銷與保健營養食品零售。把一盞燕窩的講究，送到你家餐桌。",
+   "url": "https://event.bymyway.com/curated/zheng-liang/",
+   "repoUrl": "https://github.com/Coach1973/zheng-liang",
+   "repo": "zheng-liang",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zheng-liang",
+    "event.bymyway.com/curated/zheng-liang",
+    "event.bymyway.com/zheng-liang",
+    "zheng-liang.bymyway.com",
+    "zheng-liang.netlify.app"
+   ],
+   "cat": "策展・食",
+   "updated": "2026-12-21",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zhang-yuzhan",
    "name": "張玉盞｜把一鍋好湯，端到台南人的桌上",
    "desc": "張玉盞，BNI 大台南南區真誠分會會員，代表立馬集團與立馬吃一鍋，推廣有機水產養生火鍋。",
@@ -186,6 +209,29 @@
    "aliases": [
     "大教練"
    ]
+  },
+  {
+   "id": "peipei-pc-ai",
+   "name": "peipei-pc-ai",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-pc-ai",
+   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
+   "repo": "peipei-pc-ai",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-pc-ai",
+    "event.bymyway.com/curated/peipei-pc-ai",
+    "event.bymyway.com/peipei-pc-ai",
+    "peipei-pc-ai.bymyway.com",
+    "peipei-pc-ai.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-21",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "peipei-ai-backup",
@@ -696,29 +742,6 @@
    "cat": "策展・樂",
    "updated": "2026-12-20",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "peipei-pc-ai",
-   "name": "peipei-pc-ai",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-pc-ai",
-   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
-   "repo": "peipei-pc-ai",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-pc-ai",
-    "event.bymyway.com/curated/peipei-pc-ai",
-    "event.bymyway.com/peipei-pc-ai",
-    "peipei-pc-ai.bymyway.com",
-    "peipei-pc-ai.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-20",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -2196,8 +2219,8 @@
   },
   {
    "id": "jiayang-info",
-   "name": "加陽資訊｜社區寬頻・在地 26 年的社區網路管家",
-   "desc": "加陽資訊社區寬頻，服務雲林、嘉義、台南、彰化、台中。住戶省錢、管委會省事、尖峰穩定有人負責。",
+   "name": "嘉陽資訊｜社區寬頻・在地 26 年的社區網路管家",
+   "desc": "嘉陽資訊社區寬頻，服務雲林、嘉義、台南、彰化、台中。住戶省錢、管委會省事、尖峰穩定有人負責。",
    "url": "https://event.bymyway.com/curated/jiayang-info/",
    "repoUrl": "https://github.com/Coach1973/jiayang-info",
    "repo": "jiayang-info",
@@ -11404,5 +11427,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-21T13:33:03Z"
+ "generated": "2026-12-21T13:49:28Z"
 }
