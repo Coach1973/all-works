@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "wu-you-jing",
+   "name": "吳宥靜 YuChing Wu｜香藥草占卜師・香草宇宙 × 能量植物奇幻星球",
+   "desc": "吳宥靜（吳胤良品 Brilliant），中藥六代家族出身的香藥草占卜師，創辦香草宇宙 × 能量植物奇幻星球。大自然是生命的導師。",
+   "url": "https://event.bymyway.com/curated/wu-you-jing/",
+   "repoUrl": "https://github.com/Coach1973/wu-you-jing",
+   "repo": "wu-you-jing",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-you-jing",
+    "event.bymyway.com/curated/wu-you-jing",
+    "event.bymyway.com/wu-you-jing",
+    "wu-you-jing.bymyway.com",
+    "wu-you-jing.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-22",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "skyteam",
    "name": "人才軍火庫顧問師天團",
    "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
@@ -96,6 +119,29 @@
    ]
   },
   {
+   "id": "falun-dafa-books",
+   "name": "法輪大法・比學比修",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/falun-dafa-books/",
+   "repoUrl": "https://github.com/Coach1973/falun-dafa-books",
+   "repo": "falun-dafa-books",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/falun-dafa-books",
+    "event.bymyway.com/curated/falun-dafa-books",
+    "event.bymyway.com/falun-dafa-books",
+    "falun-dafa-books.bymyway.com",
+    "falun-dafa-books.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-22",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "du-yangjun-muse",
    "name": "杜泱峻｜煦多甜點禮盒主理人・金城青商 2025 會長",
    "desc": "杜泱峻，台南常溫甜點禮盒「煦多甜點 Nice &amp; Warm」主理人，2025 年台南市金城國際青年商會第 34 屆會長，帶領分會拿下全國壘球冠軍，承辦 2026 全國分會長當選人研習營。",
@@ -121,6 +167,29 @@
    ]
   },
   {
+   "id": "dashu-coach-ai-lessons",
+   "name": "dashu-coach-ai-lessons",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repo": "dashu-coach-ai-lessons",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-coach-ai-lessons",
+    "dashu-coach-ai-lessons.bymyway.com",
+    "dashu-coach-ai-lessons.netlify.app",
+    "event.bymyway.com/curated/dashu-coach-ai-lessons",
+    "event.bymyway.com/dashu-coach-ai-lessons"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-22",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "coach888",
    "name": "大樹AI作品總覽（個人專用）",
    "desc": "",
@@ -142,6 +211,31 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "bni-story",
+   "name": "商務啟航：品牌信任的試金石｜大樹教練 說故事完成入會訪談",
+   "desc": "不背生硬教條，用 5 個故事測出你的商務影響力。8～10 分鐘，玩完五關，自動完成《BNI 入會審查訪談表》25 題。",
+   "url": "https://event.bymyway.com/curated/bni-story/",
+   "repoUrl": "https://github.com/Coach1973/bni-story",
+   "repo": "bni-story",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "bni-story.bymyway.com",
+    "bni-story.netlify.app",
+    "coach1973.github.io/bni-story",
+    "event.bymyway.com/bni-story",
+    "event.bymyway.com/curated/bni-story"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-22",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
   },
   {
    "id": "billy-nien",
@@ -583,29 +677,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "dashu-coach-ai-lessons",
-   "name": "dashu-coach-ai-lessons",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repo": "dashu-coach-ai-lessons",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-coach-ai-lessons",
-    "dashu-coach-ai-lessons.bymyway.com",
-    "dashu-coach-ai-lessons.netlify.app",
-    "event.bymyway.com/curated/dashu-coach-ai-lessons",
-    "event.bymyway.com/dashu-coach-ai-lessons"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-21",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "chen-rouxuan",
@@ -2401,29 +2472,6 @@
    "cat": "GitHub 網頁",
    "updated": "2026-12-17",
    "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "falun-dafa-books",
-   "name": "法輪大法・比學比修",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/falun-dafa-books/",
-   "repoUrl": "https://github.com/Coach1973/falun-dafa-books",
-   "repo": "falun-dafa-books",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/falun-dafa-books",
-    "event.bymyway.com/curated/falun-dafa-books",
-    "event.bymyway.com/falun-dafa-books",
-    "falun-dafa-books.bymyway.com",
-    "falun-dafa-books.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-17",
-   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -7051,31 +7099,6 @@
    "aliases": []
   },
   {
-   "id": "bni-story",
-   "name": "商務啟航：品牌信任的試金石｜大樹教練 說故事完成入會訪談",
-   "desc": "不背生硬教條，用 5 個故事測出你的商務影響力。8～10 分鐘，玩完五關，自動完成《BNI 入會審查訪談表》25 題。",
-   "url": "https://event.bymyway.com/curated/bni-story/",
-   "repoUrl": "https://github.com/Coach1973/bni-story",
-   "repo": "bni-story",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "bni-story.bymyway.com",
-    "bni-story.netlify.app",
-    "coach1973.github.io/bni-story",
-    "event.bymyway.com/bni-story",
-    "event.bymyway.com/curated/bni-story"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-15",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "ai-image1202",
    "name": "用AI優化個人形象和提高公司競爭力｜12/02（三）14:00–17:00｜台灣形象設計發展協會",
    "desc": "12/02（三）14:00–17:00，台灣形象設計發展協會主辦。一個下午，學會用 AI 打理個人形象、提升公司競爭力。會員 NT$400／非會員 NT$600，線上報名。",
@@ -11497,5 +11520,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-22T13:50:10Z"
+ "generated": "2026-12-22T15:20:18Z"
 }
