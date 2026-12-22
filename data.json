@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "skyteam",
+   "name": "人才軍火庫顧問師天團",
+   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
+   "url": "https://event.bymyway.com/curated/skyteam/",
+   "repoUrl": "https://github.com/Coach1973/skyteam",
+   "repo": "skyteam",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/skyteam",
+    "event.bymyway.com/curated/skyteam",
+    "event.bymyway.com/skyteam",
+    "skyteam.bymyway.com",
+    "skyteam.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-22",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "real-ai-core9",
    "name": "真 AI 核心隊員｜九位專家的人才資源庫",
    "desc": "連啓佑、邱裕榮、顧瀚鈞、鄒昆廷、凌榆舜、林家旭、孫林宏証、李中閔、楊豐憶——九位核心隊員形成人才資源庫，串接商務資源，一起合作做大事。你會不會是下一個？",
@@ -16,6 +39,77 @@
     "event.bymyway.com/real-ai-core9",
     "real-ai-core9.bymyway.com",
     "real-ai-core9.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-22",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "du-yangjun-muse",
+   "name": "杜泱峻｜煦多甜點禮盒主理人・金城青商 2025 會長",
+   "desc": "杜泱峻，台南常溫甜點禮盒「煦多甜點 Nice &amp; Warm」主理人，2025 年台南市金城國際青年商會第 34 屆會長，帶領分會拿下全國壘球冠軍，承辦 2026 全國分會長當選人研習營。",
+   "url": "https://event.bymyway.com/curated/du-yangjun-muse/",
+   "repoUrl": "https://github.com/Coach1973/du-yangjun-muse",
+   "repo": "du-yangjun-muse",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/du-yangjun-muse",
+    "du-yangjun-muse.bymyway.com",
+    "du-yangjun-muse.netlify.app",
+    "event.bymyway.com/curated/du-yangjun-muse",
+    "event.bymyway.com/du-yangjun-muse"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-22",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "全會長"
+   ]
+  },
+  {
+   "id": "coach888",
+   "name": "大樹AI作品總覽（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/coach888/",
+   "repoUrl": "https://github.com/Coach1973/coach888",
+   "repo": "coach888",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coach888",
+    "coach888.bymyway.com",
+    "coach888.netlify.app",
+    "event.bymyway.com/coach888",
+    "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-22",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "billy-nien",
+   "name": "粘瀚文 Billy Nien｜內容製作人・影像創作者",
+   "desc": "粘瀚文 Billy Nien：Podcast 製作人、影像創作者、《極簡生產力》電子報主理人、Wrivo 創辦人。",
+   "url": "https://event.bymyway.com/curated/billy-nien/",
+   "repoUrl": "https://github.com/Coach1973/billy-nien",
+   "repo": "billy-nien",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "billy-nien.bymyway.com",
+    "billy-nien.netlify.app",
+    "coach1973.github.io/billy-nien",
+    "event.bymyway.com/billy-nien",
+    "event.bymyway.com/curated/billy-nien"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-22",
@@ -158,29 +252,6 @@
    "cat": "GitHub 網頁",
    "updated": "2026-12-21",
    "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "skyteam",
-   "name": "人才軍火庫顧問師天團",
-   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
-   "url": "https://event.bymyway.com/curated/skyteam/",
-   "repoUrl": "https://github.com/Coach1973/skyteam",
-   "repo": "skyteam",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/skyteam",
-    "event.bymyway.com/curated/skyteam",
-    "event.bymyway.com/skyteam",
-    "skyteam.bymyway.com",
-    "skyteam.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-21",
-   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -468,31 +539,6 @@
    ]
   },
   {
-   "id": "du-yangjun-muse",
-   "name": "杜泱峻｜煦多甜點禮盒主理人・金城青商 2025 會長",
-   "desc": "杜泱峻，台南常溫甜點禮盒「煦多甜點 Nice &amp; Warm」主理人，2025 年台南市金城國際青年商會第 34 屆會長，帶領分會拿下全國壘球冠軍，承辦 2026 全國分會長當選人研習營。",
-   "url": "https://event.bymyway.com/curated/du-yangjun-muse/",
-   "repoUrl": "https://github.com/Coach1973/du-yangjun-muse",
-   "repo": "du-yangjun-muse",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/du-yangjun-muse",
-    "du-yangjun-muse.bymyway.com",
-    "du-yangjun-muse.netlify.app",
-    "event.bymyway.com/curated/du-yangjun-muse",
-    "event.bymyway.com/du-yangjun-muse"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-21",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "全會長"
-   ]
-  },
-  {
    "id": "dashu-coach-ai-lessons",
    "name": "dashu-coach-ai-lessons",
    "desc": "",
@@ -509,29 +555,6 @@
     "event.bymyway.com/dashu-coach-ai-lessons"
    ],
    "cat": "程式／內部倉庫",
-   "updated": "2026-12-21",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "coach888",
-   "name": "大樹AI作品總覽（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/coach888/",
-   "repoUrl": "https://github.com/Coach1973/coach888",
-   "repo": "coach888",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/coach888",
-    "coach888.bymyway.com",
-    "coach888.netlify.app",
-    "event.bymyway.com/coach888",
-    "event.bymyway.com/curated/coach888"
-   ],
-   "cat": "GitHub 網頁",
    "updated": "2026-12-21",
    "inRegistry": false,
    "delisted": false,
@@ -568,7 +591,7 @@
    "url": "https://event.bymyway.com/curated/bni-1to1/",
    "repoUrl": "https://github.com/Coach1973/bni-oneonone",
    "repo": "bni-oneonone",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "bni-oneonone.bymyway.com",
@@ -1458,7 +1481,7 @@
    "url": "https://event.bymyway.com/curated/tut-alumni-1213/",
    "repoUrl": "https://github.com/Coach1973/tut-alumni-1213",
    "repo": "tut-alumni-1213",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/tut-alumni-1213",
@@ -2798,7 +2821,7 @@
    "url": "https://event.bymyway.com/curated/dou-shi-hao-shi-la/",
    "repoUrl": "https://github.com/Coach1973/dou-shi-hao-shi-la",
    "repo": "dou-shi-hao-shi-la",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/dou-shi-hao-shi-la",
@@ -3149,7 +3172,7 @@
    "url": "https://event.bymyway.com/curated/taipeiema1017/",
    "repoUrl": "https://github.com/Coach1973/taipeiema1017",
    "repo": "taipeiema1017",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/taipeiema1017",
@@ -3638,7 +3661,7 @@
    "url": "https://event.bymyway.com/curated/tina-hsu/",
    "repoUrl": "https://github.com/Coach1973/tina-hsu",
    "repo": "tina-hsu",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/tina-hsu",
@@ -4760,7 +4783,7 @@
    "url": "https://event.bymyway.com/curated/kinmen-kitchen-1206/",
    "repoUrl": "https://github.com/Coach1973/kinmen-kitchen-1205",
    "repo": "kinmen-kitchen-1205",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/kinmen-kitchen-1205",
@@ -5865,7 +5888,7 @@
    "url": "https://event.bymyway.com/curated/lovingfamily/",
    "repoUrl": "https://github.com/Coach1973/lovingfamily",
    "repo": "lovingfamily",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/lovingfamily",
@@ -6028,7 +6051,7 @@
    "url": "https://event.bymyway.com/curated/chuanfeng/",
    "repoUrl": "https://github.com/Coach1973/chuanfeng",
    "repo": "chuanfeng",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "chuanfeng.bymyway.com",
@@ -6122,7 +6145,7 @@
    "url": "https://event.bymyway.com/curated/andy-chen/",
    "repoUrl": "https://github.com/Coach1973/andy-chen",
    "repo": "andy-chen",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "andy-chen.bymyway.com",
@@ -6242,7 +6265,7 @@
    "url": "https://event.bymyway.com/curated/yu-ruiming/",
    "repoUrl": "https://github.com/Coach1973/yu-ruiming",
    "repo": "yu-ruiming",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/yu-ruiming",
@@ -6472,7 +6495,7 @@
    "url": "https://event.bymyway.com/curated/Lavi-Lin-muse/",
    "repoUrl": "https://github.com/Coach1973/lin-jialing-muse",
    "repo": "lin-jialing-muse",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/lin-jialing-muse",
@@ -6730,7 +6753,7 @@
    "url": "https://event.bymyway.com/curated/yang-smart/",
    "repoUrl": "https://github.com/Coach1973/yang-smart",
    "repo": "yang-smart",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/yang-smart",
@@ -7036,7 +7059,7 @@
    "url": "https://event.bymyway.com/curated/ai-image1202/",
    "repoUrl": "https://github.com/Coach1973/ai-image1202",
    "repo": "ai-image1202",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "ai-image1202.bymyway.com",
@@ -7343,7 +7366,7 @@
    "url": "https://event.bymyway.com/curated/yang-brand/",
    "repoUrl": "https://github.com/Coach1973/yang-brand",
    "repo": "yang-brand",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/yang-brand",
@@ -7554,7 +7577,7 @@
    "url": "https://event.bymyway.com/curated/salina-hong/",
    "repoUrl": "https://github.com/Coach1973/salina-hong",
    "repo": "salina-hong",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/salina-hong",
@@ -7627,7 +7650,7 @@
    "url": "https://event.bymyway.com/curated/zhong-junrong/",
    "repoUrl": "https://github.com/Coach1973/zhong-junrong",
    "repo": "zhong-junrong",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhong-junrong",
@@ -7982,7 +8005,7 @@
    "url": "https://event.bymyway.com/curated/newmedia/",
    "repoUrl": "https://github.com/Coach1973/newmedia",
    "repo": "newmedia",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/newmedia",
@@ -9205,7 +9228,7 @@
    "url": "https://event.bymyway.com/curated/kr1003/",
    "repoUrl": "https://github.com/Coach1973/kr1003",
    "repo": "kr1003",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "coach1973.github.io/kr1003",
@@ -9583,7 +9606,7 @@
    "url": "https://event.bymyway.com/curated/ai-story/",
    "repoUrl": "https://github.com/Coach1973/ai-story",
    "repo": "ai-story",
-   "private": true,
+   "private": false,
    "archived": false,
    "keys": [
     "ai-story.bymyway.com",
@@ -11451,5 +11474,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-21T17:29:18Z"
+ "generated": "2026-12-22T08:56:03Z"
 }
