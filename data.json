@@ -192,6 +192,29 @@
    "aliases": []
   },
   {
+   "id": "asuka-chan",
+   "name": "詹霆 Asuka｜商業思維・人際關係培訓講師・人生CEO實戰班",
+   "desc": "詹霆 Asuka，商業思維與人際關係培訓講師、人生CEO實戰班主講、麥麥森活創辦人。創業15年，把成長、財商與公益做成同一件事。",
+   "url": "https://event.bymyway.com/curated/asuka-chan/",
+   "repoUrl": "https://github.com/Coach1973/asuka-chan",
+   "repo": "asuka-chan",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "asuka-chan.bymyway.com",
+    "asuka-chan.netlify.app",
+    "coach1973.github.io/asuka-chan",
+    "event.bymyway.com/asuka-chan",
+    "event.bymyway.com/curated/asuka-chan"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-23",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "all-works",
    "name": "完整作品一覽（教練自用清單，noindex）",
    "desc": "完整作品一覽（教練自用清單，noindex）",
@@ -11570,5 +11593,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-23T02:25:25Z"
+ "generated": "2026-12-23T02:34:44Z"
 }
