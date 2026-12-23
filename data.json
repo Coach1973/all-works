@@ -71,6 +71,31 @@
    "aliases": []
   },
   {
+   "id": "go",
+   "name": "大樹入口",
+   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
+   "url": "https://event.bymyway.com/curated/go/",
+   "repoUrl": "https://github.com/Coach1973/go",
+   "repo": "go",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/go",
+    "event.bymyway.com/curated/go",
+    "event.bymyway.com/go",
+    "go.bymyway.com",
+    "go.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-23",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "drsoonlin-2",
    "name": "Dr. Soonlin｜教學進化學院創辦人・講師教練",
    "desc": "Dr. Soonlin，資訊教育博士、教學進化學院創辦人，陪專業人士把專業變成學員聽得懂、想跟著學的課程與品牌。",
@@ -85,6 +110,31 @@
     "drsoonlin-2.netlify.app",
     "event.bymyway.com/curated/drsoonlin-2",
     "event.bymyway.com/drsoonlin-2"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-23",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "講教練"
+   ]
+  },
+  {
+   "id": "dr-soonlin",
+   "name": "Dr. Soonlin｜教學進化學院創辦人・講師教練",
+   "desc": "Dr. Soonlin，資訊教育博士、教學進化學院創辦人，陪專業人士把專業變成學員聽得懂、想跟著學的課程與品牌。",
+   "url": "https://event.bymyway.com/curated/dr-soonlin/",
+   "repoUrl": "https://github.com/Coach1973/dr-soonlin",
+   "repo": "dr-soonlin",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dr-soonlin",
+    "dr-soonlin.bymyway.com",
+    "dr-soonlin.netlify.app",
+    "event.bymyway.com/curated/dr-soonlin",
+    "event.bymyway.com/dr-soonlin"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-23",
@@ -255,31 +305,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "go",
-   "name": "大樹入口",
-   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
-   "url": "https://event.bymyway.com/curated/go/",
-   "repoUrl": "https://github.com/Coach1973/go",
-   "repo": "go",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/go",
-    "event.bymyway.com/curated/go",
-    "event.bymyway.com/go",
-    "go.bymyway.com",
-    "go.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-22",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "falun-dafa-books",
@@ -11545,5 +11570,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-23T02:24:53Z"
+ "generated": "2026-12-23T02:25:25Z"
 }
