@@ -146,6 +146,52 @@
    ]
   },
   {
+   "id": "fu-chante-muse",
+   "name": "傅鎮德｜崑山科技大學資訊工程系兼任講師・人工智慧與資料庫管理",
+   "desc": "傅鎮德（Fu, Chan-Te），崑山科技大學資訊工程系兼任講師，專長人工智慧與資料庫管理；群創光電供應鏈主任工程師，指導學生獲 2026 全國金融科技校園創新創意競賽季軍。",
+   "url": "https://event.bymyway.com/curated/fu-chante-muse/",
+   "repoUrl": "https://github.com/Coach1973/fu-chante-muse",
+   "repo": "fu-chante-muse",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/fu-chante-muse",
+    "event.bymyway.com/curated/fu-chante-muse",
+    "event.bymyway.com/fu-chante-muse",
+    "fu-chante-muse.bymyway.com",
+    "fu-chante-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-23",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "falun-dafa-books",
+   "name": "法輪大法・比學比修",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/falun-dafa-books/",
+   "repoUrl": "https://github.com/Coach1973/falun-dafa-books",
+   "repo": "falun-dafa-books",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/falun-dafa-books",
+    "event.bymyway.com/curated/falun-dafa-books",
+    "event.bymyway.com/falun-dafa-books",
+    "falun-dafa-books.bymyway.com",
+    "falun-dafa-books.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-23",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "drsoonlin-2",
    "name": "Dr. Soonlin｜教學進化學院創辦人・講師教練",
    "desc": "Dr. Soonlin，資訊教育博士、教學進化學院創辦人，陪專業人士把專業變成學員聽得懂、想跟著學的課程與品牌。",
@@ -371,29 +417,6 @@
     "event.bymyway.com/li-donglin",
     "li-donglin.bymyway.com",
     "li-donglin.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-22",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "falun-dafa-books",
-   "name": "法輪大法・比學比修",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/falun-dafa-books/",
-   "repoUrl": "https://github.com/Coach1973/falun-dafa-books",
-   "repo": "falun-dafa-books",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/falun-dafa-books",
-    "event.bymyway.com/curated/falun-dafa-books",
-    "event.bymyway.com/falun-dafa-books",
-    "falun-dafa-books.bymyway.com",
-    "falun-dafa-books.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-22",
@@ -11618,5 +11641,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-23T03:52:33Z"
+ "generated": "2026-12-23T12:16:05Z"
 }
