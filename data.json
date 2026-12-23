@@ -2,6 +2,31 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "wu-zhixiang",
+   "name": "伍志翔 Mike Wu｜服務設計・治理設計・ESG轉型",
+   "desc": "伍志翔 Mike Wu，服務設計博士，DreamVok 意集設計與 5% Design Action 共同創辦人，懷世代公益加速器總顧問。用服務設計，讓社會創新走得長遠。",
+   "url": "https://event.bymyway.com/curated/wu-zhixiang/",
+   "repoUrl": "https://github.com/Coach1973/wu-zhixiang",
+   "repo": "wu-zhixiang",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-zhixiang",
+    "event.bymyway.com/curated/wu-zhixiang",
+    "event.bymyway.com/wu-zhixiang",
+    "wu-zhixiang.bymyway.com",
+    "wu-zhixiang.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-23",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "共創辦人"
+   ]
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -23,6 +48,31 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "muse-link-plan",
+   "name": "跟大樹教練的 Muse 連結｜經驗值訂閱商業計劃書",
+   "desc": "計劃書・待教練拍板：學員與海餅乾帳號連結，月付 NT$100，即時同步大樹教練 AI 團隊經驗值。",
+   "url": "https://event.bymyway.com/curated/muse-link-plan/",
+   "repoUrl": "https://github.com/Coach1973/muse-link-plan",
+   "repo": "muse-link-plan",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/muse-link-plan",
+    "event.bymyway.com/curated/muse-link-plan",
+    "event.bymyway.com/muse-link-plan",
+    "muse-link-plan.bymyway.com",
+    "muse-link-plan.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-23",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "跟教練"
+   ]
   },
   {
    "id": "mac-openclaw-workflows",
@@ -4286,31 +4336,6 @@
    "delisted": true,
    "unlistedAt": "2026-12-21 21:30",
    "aliases": []
-  },
-  {
-   "id": "wu-zhixiang",
-   "name": "伍志翔 Mike Wu｜服務設計・治理設計・ESG轉型",
-   "desc": "伍志翔 Mike Wu，服務設計博士，DreamVok 意集設計與 5% Design Action 共同創辦人，懷世代公益加速器總顧問。用服務設計，讓社會創新走得長遠。",
-   "url": "https://event.bymyway.com/curated/wu-zhixiang/",
-   "repoUrl": "https://github.com/Coach1973/wu-zhixiang",
-   "repo": "wu-zhixiang",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/wu-zhixiang",
-    "event.bymyway.com/curated/wu-zhixiang",
-    "event.bymyway.com/wu-zhixiang",
-    "wu-zhixiang.bymyway.com",
-    "wu-zhixiang.netlify.app"
-   ],
-   "cat": "策展・樂",
-   "updated": "2026-12-01",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "共創辦人"
-   ]
   },
   {
    "id": "course-signup-playbook",
@@ -11593,5 +11618,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-23T02:34:44Z"
+ "generated": "2026-12-23T03:52:33Z"
 }
