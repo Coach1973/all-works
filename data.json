@@ -2,6 +2,31 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "dashu-qishilu",
+   "name": "大樹學法啟示錄｜學到哪一段，就記下哪一段",
+   "desc": "大樹教練的學法筆記：學到哪一段法，就記下哪一段。第一則「正念闖關」——正法是絕對嚴肅的，現在就得靠你正念闖關了。",
+   "url": "https://event.bymyway.com/curated/dashu-qishilu/",
+   "repoUrl": "https://github.com/Coach1973/dashu-qishilu",
+   "repo": "dashu-qishilu",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-qishilu",
+    "dashu-qishilu.bymyway.com",
+    "dashu-qishilu.netlify.app",
+    "event.bymyway.com/curated/dashu-qishilu",
+    "event.bymyway.com/dashu-qishilu"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "wu-zhixiang",
    "name": "伍志翔 Mike Wu｜服務設計・治理設計・ESG轉型",
    "desc": "伍志翔 Mike Wu，服務設計博士，DreamVok 意集設計與 5% Design Action 共同創辦人，懷世代公益加速器總顧問。用服務設計，讓社會創新走得長遠。",
@@ -11664,5 +11689,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-23T15:07:01Z"
+ "generated": "2026-12-23T18:06:14Z"
 }
