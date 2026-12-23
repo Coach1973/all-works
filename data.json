@@ -27,6 +27,52 @@
    ]
   },
   {
+   "id": "wang-chunyi-muse",
+   "name": "王純藝｜維納斯行動美學・行動美容師",
+   "desc": "王純藝，維納斯行動美學行動美容師。幫助女性找回外在魅力，也找回內在的自信，特別重視熟齡女性與長輩，讓每個年齡都能享有美麗的權利。",
+   "url": "https://event.bymyway.com/curated/wang-chunyi-muse/",
+   "repoUrl": "https://github.com/Coach1973/wang-chunyi-muse",
+   "repo": "wang-chunyi-muse",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wang-chunyi-muse",
+    "event.bymyway.com/curated/wang-chunyi-muse",
+    "event.bymyway.com/wang-chunyi-muse",
+    "wang-chunyi-muse.bymyway.com",
+    "wang-chunyi-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-23",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "skyteam",
+   "name": "人才軍火庫顧問師天團",
+   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
+   "url": "https://event.bymyway.com/curated/skyteam/",
+   "repoUrl": "https://github.com/Coach1973/skyteam",
+   "repo": "skyteam",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/skyteam",
+    "event.bymyway.com/curated/skyteam",
+    "event.bymyway.com/skyteam",
+    "skyteam.bymyway.com",
+    "skyteam.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-23",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -348,29 +394,6 @@
     "event.bymyway.com/wu-you-jing",
     "wu-you-jing.bymyway.com",
     "wu-you-jing.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-22",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "skyteam",
-   "name": "人才軍火庫顧問師天團",
-   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
-   "url": "https://event.bymyway.com/curated/skyteam/",
-   "repoUrl": "https://github.com/Coach1973/skyteam",
-   "repo": "skyteam",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/skyteam",
-    "event.bymyway.com/curated/skyteam",
-    "event.bymyway.com/skyteam",
-    "skyteam.bymyway.com",
-    "skyteam.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-22",
@@ -11641,5 +11664,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-23T12:16:05Z"
+ "generated": "2026-12-23T15:07:01Z"
 }
