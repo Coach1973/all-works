@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "talent-match",
+   "name": "人才資源合作邀請｜市場這麼大，唯有合作拿得下",
+   "desc": "188 位人才收錄、81 位核心隊員與顧問師天團、400 多則 YouTube 見證。勾選你欣賞、想合作、想認識的人，組一支屬於你的合作隊伍。",
+   "url": "https://event.bymyway.com/curated/talent-match/",
+   "repoUrl": "https://github.com/Coach1973/talent-match",
+   "repo": "talent-match",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/talent-match",
+    "event.bymyway.com/curated/talent-match",
+    "event.bymyway.com/talent-match",
+    "talent-match.bymyway.com",
+    "talent-match.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "dashu-qishilu",
    "name": "大樹學法啟示錄｜學到哪一段，就記下哪一段",
    "desc": "大樹教練的學法筆記：學到哪一段法，就記下哪一段。第一則「正念闖關」——正法是絕對嚴肅的，現在就得靠你正念闖關了。",
@@ -11687,5 +11710,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-23T18:06:56Z"
+ "generated": "2026-12-23T18:52:44Z"
 }
