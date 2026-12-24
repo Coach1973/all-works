@@ -117,6 +117,29 @@
    "aliases": []
   },
   {
+   "id": "wu-ya-ping-2",
+   "name": "吳亞平｜耳穴講座推廣・耳穴調理",
+   "desc": "吳亞平，耳穴講座推廣。耳穴找亞平，讓您眼亮神清，工作更順心。",
+   "url": "https://event.bymyway.com/curated/wu-ya-ping-2/",
+   "repoUrl": "https://github.com/Coach1973/wu-ya-ping-2",
+   "repo": "wu-ya-ping-2",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-ya-ping-2",
+    "event.bymyway.com/curated/wu-ya-ping-2",
+    "event.bymyway.com/wu-ya-ping-2",
+    "wu-ya-ping-2.bymyway.com",
+    "wu-ya-ping-2.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "wu-ya-ping",
    "name": "吳亞平｜耳穴講座推廣・耳穴調理",
    "desc": "吳亞平，耳穴講座推廣。耳穴找亞平，讓您眼亮神清，工作更順心。",
@@ -200,6 +223,29 @@
     "event.bymyway.com/skyteam",
     "skyteam.bymyway.com",
     "skyteam.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reg:zhuang-zheng-chuan",
+   "name": "莊政川｜商業電工",
+   "desc": "莊政川，商業電工。店面、辦公室與營業場所的用電大小事，先把電路想清楚，再動手。",
+   "url": "https://event.bymyway.com/curated/zhuang-zheng-chuan/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhuang-zheng-chuan",
+    "event.bymyway.com/curated/zhuang-zheng-chuan",
+    "event.bymyway.com/zhuang-zheng-chuan",
+    "zhuang-zheng-chuan.bymyway.com",
+    "zhuang-zheng-chuan.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -12012,5 +12058,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T04:57:27Z"
+ "generated": "2026-12-24T05:01:46Z"
 }
