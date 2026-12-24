@@ -255,6 +255,52 @@
    "aliases": []
   },
   {
+   "id": "reg:wang-tong",
+   "name": "王彤 Tom｜政府補助 × AI 落地陪跑",
+   "desc": "王彤 Tom，雲智永續發展顧問專案經理。協助近百間中小企業參與政府補助計畫，把企業需求轉譯為 Prompt 與 AI 工具 SOP，陪品牌跨越數位落差。",
+   "url": "https://event.bymyway.com/curated/wang-tong/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wang-tong",
+    "event.bymyway.com/curated/wang-tong",
+    "event.bymyway.com/wang-tong",
+    "wang-tong.bymyway.com",
+    "wang-tong.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reg:mai-jun-yu",
+   "name": "買竣淯｜威康徒手康復中心・小買師傅",
+   "desc": "買竣淯，小買師傅，威康徒手康復中心。運動勞損、肩緊痠痛、按摩調理、舒壓放鬆，全預約制，台南市東區。",
+   "url": "https://event.bymyway.com/curated/mai-jun-yu/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/mai-jun-yu",
+    "event.bymyway.com/curated/mai-jun-yu",
+    "event.bymyway.com/mai-jun-yu",
+    "mai-jun-yu.bymyway.com",
+    "mai-jun-yu.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "referral-calculator",
    "name": "引薦計算機｜2027 個人目標換算",
    "desc": "引薦計算機：輸入營業額目標、每筆平均成交金額與成交率，馬上算出要完成幾件、需要多少引薦單、每週做幾次一對一。",
@@ -12058,5 +12104,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T05:01:46Z"
+ "generated": "2026-12-24T05:13:01Z"
 }
