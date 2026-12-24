@@ -466,6 +466,52 @@
    "aliases": []
   },
   {
+   "id": "reg:tina-yin-4",
+   "name": "殷嬿婷 Tina Yin｜莫象文集創辦人・品牌顧問",
+   "desc": "殷嬿婷 Tina Yin，莫象文集創辦人、品牌顧問。17 年品牌與廣告資歷，300+ 品牌實戰案例，以文學語言發掘品牌故事。",
+   "url": "https://event.bymyway.com/curated/tina-yin-4/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tina-yin-4",
+    "event.bymyway.com/curated/tina-yin-4",
+    "event.bymyway.com/tina-yin-4",
+    "tina-yin-4.bymyway.com",
+    "tina-yin-4.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reg:tina-yin-3",
+   "name": "殷嬿婷 Tina Yin｜莫象文集創辦人・品牌顧問",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/tina-yin-3/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tina-yin-3",
+    "event.bymyway.com/curated/tina-yin-3",
+    "event.bymyway.com/tina-yin-3",
+    "tina-yin-3.bymyway.com",
+    "tina-yin-3.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "reg:tina-yin-2",
    "name": "殷嬿婷 Tina Yin｜莫象文集創辦人・品牌顧問",
    "desc": "殷嬿婷 Tina Yin，莫象文集創辦人、品牌顧問。17 年品牌與廣告資歷，300+ 品牌實戰案例，以文學語言發掘品牌故事。",
@@ -604,6 +650,52 @@
    "aliases": []
   },
   {
+   "id": "reg:claire-zhengui2",
+   "name": "Claire｜真貴籌備會籌備會員",
+   "desc": "Claire，BNI 大台南南區真貴籌備會籌備會員。在籌備中的分會裡，和一群認真的夥伴一起，把信任做成生意。",
+   "url": "https://event.bymyway.com/curated/claire-zhengui2/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "claire-zhengui2.bymyway.com",
+    "claire-zhengui2.netlify.app",
+    "coach1973.github.io/claire-zhengui2",
+    "event.bymyway.com/claire-zhengui2",
+    "event.bymyway.com/curated/claire-zhengui2"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reg:cai-pei-tong",
+   "name": "蔡姵彤｜溢節清潔・台南住宅清潔",
+   "desc": "蔡姵彤，溢節清潔，台南住宅清潔。每日 08:00–20:00，位在台南市南區夏林路。把家交回乾淨明亮的樣子。",
+   "url": "https://event.bymyway.com/curated/cai-pei-tong/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "cai-pei-tong.bymyway.com",
+    "cai-pei-tong.netlify.app",
+    "coach1973.github.io/cai-pei-tong",
+    "event.bymyway.com/cai-pei-tong",
+    "event.bymyway.com/curated/cai-pei-tong"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "referral-calculator",
    "name": "引薦計算機｜2027 個人目標換算",
    "desc": "引薦計算機：輸入營業額目標、每筆平均成交金額與成交率，馬上算出要完成幾件、需要多少引薦單、每週做幾次一對一。",
@@ -645,6 +737,29 @@
    "cat": "教練個人創作",
    "updated": "2026-12-24",
    "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "peipei-pc-ai",
+   "name": "peipei-pc-ai",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-pc-ai",
+   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
+   "repo": "peipei-pc-ai",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-pc-ai",
+    "event.bymyway.com/curated/peipei-pc-ai",
+    "event.bymyway.com/peipei-pc-ai",
+    "peipei-pc-ai.bymyway.com",
+    "peipei-pc-ai.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-24",
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -1633,29 +1748,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "peipei-pc-ai",
-   "name": "peipei-pc-ai",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-pc-ai",
-   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
-   "repo": "peipei-pc-ai",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-pc-ai",
-    "event.bymyway.com/curated/peipei-pc-ai",
-    "event.bymyway.com/peipei-pc-ai",
-    "peipei-pc-ai.bymyway.com",
-    "peipei-pc-ai.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-21",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "nanying-friends",
@@ -12522,5 +12614,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T06:32:00Z"
+ "generated": "2026-12-24T07:24:35Z"
 }
