@@ -395,6 +395,29 @@
    "aliases": []
   },
   {
+   "id": "tina-yin",
+   "name": "殷嬿婷 Tina Yin｜莫象文集創辦人・品牌顧問",
+   "desc": "殷嬿婷 Tina Yin，莫象文集創辦人、品牌顧問。17 年品牌與廣告資歷，300+ 品牌實戰案例，以文學語言發掘品牌故事。",
+   "url": "https://event.bymyway.com/curated/tina-yin/",
+   "repoUrl": "https://github.com/Coach1973/tina-yin",
+   "repo": "tina-yin",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tina-yin",
+    "event.bymyway.com/curated/tina-yin",
+    "event.bymyway.com/tina-yin",
+    "tina-yin.bymyway.com",
+    "tina-yin.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "talent-match",
    "name": "人才資源合作邀請｜市場這麼大，唯有合作拿得下",
    "desc": "188 位人才收錄、81 位核心隊員與顧問師天團、400 多則 YouTube 見證。勾選你欣賞、想合作、想認識的人，組一支屬於你的合作隊伍。",
@@ -595,29 +618,6 @@
     "event.bymyway.com/tina-yin-2",
     "tina-yin-2.bymyway.com",
     "tina-yin-2.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "reg:tina-yin",
-   "name": "殷嬿婷 Tina Yin｜莫象文集創辦人・品牌顧問",
-   "desc": "殷嬿婷 Tina Yin，莫象文集創辦人、品牌顧問。17 年品牌與廣告資歷，300+ 品牌實戰案例，以文學語言發掘品牌故事。",
-   "url": "https://event.bymyway.com/curated/tina-yin/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tina-yin",
-    "event.bymyway.com/curated/tina-yin",
-    "event.bymyway.com/tina-yin",
-    "tina-yin.bymyway.com",
-    "tina-yin.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -12706,5 +12706,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T07:36:39Z"
+ "generated": "2026-12-24T10:46:54Z"
 }
