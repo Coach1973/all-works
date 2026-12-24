@@ -949,6 +949,29 @@
    "aliases": []
   },
   {
+   "id": "liu-yan-bin",
+   "name": "劉彥彬｜日新窗簾 × SPC 超耐磨地板",
+   "desc": "劉彥彬，台南日新窗簾負責人。從窗到地，設計延伸生活美學：各式窗簾、隔間拉門、SPC 卡扣地板、超耐磨木地板，免費到府丈量估價。",
+   "url": "https://event.bymyway.com/curated/liu-yan-bin/",
+   "repoUrl": "https://github.com/Coach1973/liu-yan-bin",
+   "repo": "liu-yan-bin",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/liu-yan-bin",
+    "event.bymyway.com/curated/liu-yan-bin",
+    "event.bymyway.com/liu-yan-bin",
+    "liu-yan-bin.bymyway.com",
+    "liu-yan-bin.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "lin-yin-yu",
    "name": "林尹渰｜奕元空間設計工程行・塗裝職人",
    "desc": "林尹渰，奕元空間設計工程行負責人，BNI 真鑫分會副主席。室內塗裝、外牆翻新、防水工程、空間改造，油漆找奕元，舊厝變樂園。",
@@ -12683,5 +12706,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T07:35:15Z"
+ "generated": "2026-12-24T07:36:39Z"
 }
