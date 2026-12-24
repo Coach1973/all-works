@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zhuang-zheng-chuan",
+   "name": "莊政川｜商業電工",
+   "desc": "莊政川，商業電工。店面、辦公室與營業場所的用電大小事，先把電路想清楚，再動手。",
+   "url": "https://event.bymyway.com/curated/zhuang-zheng-chuan/",
+   "repoUrl": "https://github.com/Coach1973/zhuang-zheng-chuan",
+   "repo": "zhuang-zheng-chuan",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhuang-zheng-chuan",
+    "event.bymyway.com/curated/zhuang-zheng-chuan",
+    "event.bymyway.com/zhuang-zheng-chuan",
+    "zhuang-zheng-chuan.bymyway.com",
+    "zhuang-zheng-chuan.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zhen-haisheng-yin-jian-ji-suan-ji",
    "name": "真海盛引薦計算機｜2027 個人目標換算",
    "desc": "真海盛籌備會專用引薦計算機：輸入營業額目標、每筆平均成交金額與成交率，馬上算出要完成幾件、需要多少引薦單、每週做幾次一對一。",
@@ -45,6 +68,75 @@
    "inRegistry": true,
    "delisted": true,
    "unlistedAt": "2026-11-14 19:46",
+   "aliases": []
+  },
+  {
+   "id": "yin-yanting-tw",
+   "name": "殷嬿婷 Tina Yin｜莫象文集創辦人・品牌顧問",
+   "desc": "殷嬿婷 Tina Yin，莫象文集創辦人、品牌顧問。17 年品牌與廣告資歷，300+ 品牌實戰案例，以文學語言發掘品牌故事。",
+   "url": "https://event.bymyway.com/curated/yin-yanting-tw/",
+   "repoUrl": "https://github.com/Coach1973/yin-yanting-tw",
+   "repo": "yin-yanting-tw",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/yin-yanting-tw",
+    "event.bymyway.com/curated/yin-yanting-tw",
+    "event.bymyway.com/yin-yanting-tw",
+    "yin-yanting-tw.bymyway.com",
+    "yin-yanting-tw.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "yin-yanting-3",
+   "name": "殷嬿婷 Tina Yin｜莫象文集創辦人・品牌顧問",
+   "desc": "殷嬿婷 Tina Yin，莫象文集創辦人、品牌顧問。17 年品牌與廣告資歷，300+ 品牌實戰案例，以文學語言發掘品牌故事。",
+   "url": "https://event.bymyway.com/curated/yin-yanting-3/",
+   "repoUrl": "https://github.com/Coach1973/yin-yanting-3",
+   "repo": "yin-yanting-3",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/yin-yanting-3",
+    "event.bymyway.com/curated/yin-yanting-3",
+    "event.bymyway.com/yin-yanting-3",
+    "yin-yanting-3.bymyway.com",
+    "yin-yanting-3.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "yin-yanting",
+   "name": "殷嬿婷 Tina Yin｜莫象文集創辦人・品牌顧問",
+   "desc": "殷嬿婷 Tina Yin，莫象文集創辦人、品牌顧問。17 年品牌與廣告資歷，300+ 品牌實戰案例，以文學語言發掘品牌故事。",
+   "url": "https://event.bymyway.com/curated/yin-yanting/",
+   "repoUrl": "https://github.com/Coach1973/yin-yanting",
+   "repo": "yin-yanting",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/yin-yanting",
+    "event.bymyway.com/curated/yin-yanting",
+    "event.bymyway.com/yin-yanting",
+    "yin-yanting.bymyway.com",
+    "yin-yanting.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
    "aliases": []
   },
   {
@@ -92,6 +184,31 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "xu-shuqi",
+   "name": "許書綺 Maggie｜韵律音樂中心・台南鋼琴長笛老師",
+   "desc": "許書綺 Maggie，台南韵律音樂中心創辦人，30 年音樂教學資歷，鋼琴、長笛老師。因材施教，讓孩子與成人主動愛上音樂。BNI 真貴籌備會籌備會員。",
+   "url": "https://event.bymyway.com/curated/xu-shuqi/",
+   "repoUrl": "https://github.com/Coach1973/xu-shuqi",
+   "repo": "xu-shuqi",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/xu-shuqi",
+    "event.bymyway.com/curated/xu-shuqi",
+    "event.bymyway.com/xu-shuqi",
+    "xu-shuqi.bymyway.com",
+    "xu-shuqi.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "長老師"
+   ]
   },
   {
    "id": "wu-zhi-wei",
@@ -232,20 +349,91 @@
    "aliases": []
   },
   {
-   "id": "reg:zhuang-zheng-chuan",
-   "name": "莊政川｜商業電工",
-   "desc": "莊政川，商業電工。店面、辦公室與營業場所的用電大小事，先把電路想清楚，再動手。",
-   "url": "https://event.bymyway.com/curated/zhuang-zheng-chuan/",
+   "id": "reg:yin-yanting-2",
+   "name": "殷嬿婷 Tina Yin｜莫象文集創辦人・品牌顧問",
+   "desc": "殷嬿婷 Tina Yin，莫象文集創辦人、品牌顧問。17 年品牌與廣告資歷，300+ 品牌實戰案例，以文學語言發掘品牌故事。",
+   "url": "https://event.bymyway.com/curated/yin-yanting-2/",
    "repoUrl": "",
    "repo": "",
    "private": false,
    "archived": false,
    "keys": [
-    "coach1973.github.io/zhuang-zheng-chuan",
-    "event.bymyway.com/curated/zhuang-zheng-chuan",
-    "event.bymyway.com/zhuang-zheng-chuan",
-    "zhuang-zheng-chuan.bymyway.com",
-    "zhuang-zheng-chuan.netlify.app"
+    "coach1973.github.io/yin-yanting-2",
+    "event.bymyway.com/curated/yin-yanting-2",
+    "event.bymyway.com/yin-yanting-2",
+    "yin-yanting-2.bymyway.com",
+    "yin-yanting-2.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reg:xu-shuqi-tw",
+   "name": "許書綺 Maggie｜韵律音樂中心・台南鋼琴長笛老師",
+   "desc": "許書綺 Maggie，台南韵律音樂中心創辦人，30 年音樂教學資歷，鋼琴、長笛老師。因材施教，讓孩子與成人主動愛上音樂。BNI 真貴籌備會籌備會員。",
+   "url": "https://event.bymyway.com/curated/xu-shuqi-tw/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/xu-shuqi-tw",
+    "event.bymyway.com/curated/xu-shuqi-tw",
+    "event.bymyway.com/xu-shuqi-tw",
+    "xu-shuqi-tw.bymyway.com",
+    "xu-shuqi-tw.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "長老師"
+   ]
+  },
+  {
+   "id": "reg:wu-mei-xuan-2",
+   "name": "吳玫萱｜美仙說財，富傳千載",
+   "desc": "吳玫萱，智匯保經。專業風險規劃、財務規劃、產險服務、車禍調解理賠。美仙說財，富傳千載。",
+   "url": "https://event.bymyway.com/curated/wu-mei-xuan-2/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-mei-xuan-2",
+    "event.bymyway.com/curated/wu-mei-xuan-2",
+    "event.bymyway.com/wu-mei-xuan-2",
+    "wu-mei-xuan-2.bymyway.com",
+    "wu-mei-xuan-2.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reg:wu-mei-xuan",
+   "name": "吳玫萱｜美仙說財，富傳千載",
+   "desc": "吳玫萱，智匯保經。專業風險規劃、財務規劃、產險服務、車禍調解理賠。美仙說財，富傳千載。",
+   "url": "https://event.bymyway.com/curated/wu-mei-xuan/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-mei-xuan",
+    "event.bymyway.com/curated/wu-mei-xuan",
+    "event.bymyway.com/wu-mei-xuan",
+    "wu-mei-xuan.bymyway.com",
+    "wu-mei-xuan.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -278,20 +466,135 @@
    "aliases": []
   },
   {
-   "id": "reg:mai-jun-yu",
-   "name": "買竣淯｜威康徒手康復中心・小買師傅",
-   "desc": "買竣淯，小買師傅，威康徒手康復中心。運動勞損、肩緊痠痛、按摩調理、舒壓放鬆，全預約制，台南市東區。",
-   "url": "https://event.bymyway.com/curated/mai-jun-yu/",
+   "id": "reg:tina-yin-2",
+   "name": "殷嬿婷 Tina Yin｜莫象文集創辦人・品牌顧問",
+   "desc": "殷嬿婷 Tina Yin，莫象文集創辦人、品牌顧問。17 年品牌與廣告資歷，300+ 品牌實戰案例，以文學語言發掘品牌故事。",
+   "url": "https://event.bymyway.com/curated/tina-yin-2/",
    "repoUrl": "",
    "repo": "",
    "private": false,
    "archived": false,
    "keys": [
-    "coach1973.github.io/mai-jun-yu",
-    "event.bymyway.com/curated/mai-jun-yu",
-    "event.bymyway.com/mai-jun-yu",
-    "mai-jun-yu.bymyway.com",
-    "mai-jun-yu.netlify.app"
+    "coach1973.github.io/tina-yin-2",
+    "event.bymyway.com/curated/tina-yin-2",
+    "event.bymyway.com/tina-yin-2",
+    "tina-yin-2.bymyway.com",
+    "tina-yin-2.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reg:tina-yin",
+   "name": "殷嬿婷 Tina Yin｜莫象文集創辦人・品牌顧問",
+   "desc": "殷嬿婷 Tina Yin，莫象文集創辦人、品牌顧問。17 年品牌與廣告資歷，300+ 品牌實戰案例，以文學語言發掘品牌故事。",
+   "url": "https://event.bymyway.com/curated/tina-yin/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tina-yin",
+    "event.bymyway.com/curated/tina-yin",
+    "event.bymyway.com/tina-yin",
+    "tina-yin.bymyway.com",
+    "tina-yin.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reg:peng-yijia-tw",
+   "name": "彭益家｜真貴籌備會籌備會員・大台南南區",
+   "desc": "彭益家，BNI 真貴籌備會（Real Wealth Chapter）籌備會員，大台南南區。真貴籌備會籌備中，招募創始會員。",
+   "url": "https://event.bymyway.com/curated/peng-yijia-tw/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peng-yijia-tw",
+    "event.bymyway.com/curated/peng-yijia-tw",
+    "event.bymyway.com/peng-yijia-tw",
+    "peng-yijia-tw.bymyway.com",
+    "peng-yijia-tw.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reg:peng-yijia",
+   "name": "彭益家｜真貴籌備會籌備會員・大台南南區",
+   "desc": "彭益家，BNI 真貴籌備會（Real Wealth Chapter）籌備會員，大台南南區。真貴籌備會籌備中，招募創始會員。",
+   "url": "https://event.bymyway.com/curated/peng-yijia/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peng-yijia",
+    "event.bymyway.com/curated/peng-yijia",
+    "event.bymyway.com/peng-yijia",
+    "peng-yijia.bymyway.com",
+    "peng-yijia.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reg:ke-zong-you-2",
+   "name": "柯宗佑｜佑曄空調工程・家用冷氣安裝",
+   "desc": "柯宗佑，佑曄空調工程。家用冷氣場勘設計、安裝、移機、清潔保養、高空作業，服務台南、嘉義、高雄、屏東。冷氣安裝找宗佑，祖宗ㄟ保佑。",
+   "url": "https://event.bymyway.com/curated/ke-zong-you-2/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/ke-zong-you-2",
+    "event.bymyway.com/curated/ke-zong-you-2",
+    "event.bymyway.com/ke-zong-you-2",
+    "ke-zong-you-2.bymyway.com",
+    "ke-zong-you-2.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reg:ke-zong-you",
+   "name": "柯宗佑｜佑曄空調工程・家用冷氣安裝",
+   "desc": "柯宗佑，佑曄空調工程。家用冷氣場勘設計、安裝、移機、清潔保養、高空作業，服務台南、嘉義、高雄、屏東。冷氣安裝找宗佑，祖宗ㄟ保佑。",
+   "url": "https://event.bymyway.com/curated/ke-zong-you/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/ke-zong-you",
+    "event.bymyway.com/curated/ke-zong-you",
+    "event.bymyway.com/ke-zong-you",
+    "ke-zong-you.bymyway.com",
+    "ke-zong-you.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -315,6 +618,29 @@
     "event.bymyway.com/referral-calculator",
     "referral-calculator.bymyway.com",
     "referral-calculator.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "peng-yijia-2",
+   "name": "彭益家｜真貴籌備會籌備會員・大台南南區",
+   "desc": "彭益家，BNI 真貴籌備會（Real Wealth Chapter）籌備會員，大台南南區。真貴籌備會籌備中，招募創始會員。",
+   "url": "https://event.bymyway.com/curated/peng-yijia-2/",
+   "repoUrl": "https://github.com/Coach1973/peng-yijia-2",
+   "repo": "peng-yijia-2",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peng-yijia-2",
+    "event.bymyway.com/curated/peng-yijia-2",
+    "event.bymyway.com/peng-yijia-2",
+    "peng-yijia-2.bymyway.com",
+    "peng-yijia-2.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -361,6 +687,52 @@
     "event.bymyway.com/mai-junhang",
     "mai-junhang.bymyway.com",
     "mai-junhang.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "mai-jun-yu-2",
+   "name": "買竣淯｜威康徒手康復中心・小買師傅",
+   "desc": "買竣淯，小買師傅，威康徒手康復中心。運動勞損、肩緊痠痛、按摩調理、舒壓放鬆，全預約制，台南市東區。",
+   "url": "https://event.bymyway.com/curated/mai-jun-yu-2/",
+   "repoUrl": "https://github.com/Coach1973/mai-jun-yu-2",
+   "repo": "mai-jun-yu-2",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/mai-jun-yu-2",
+    "event.bymyway.com/curated/mai-jun-yu-2",
+    "event.bymyway.com/mai-jun-yu-2",
+    "mai-jun-yu-2.bymyway.com",
+    "mai-jun-yu-2.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "mai-jun-yu",
+   "name": "買竣淯｜威康徒手康復中心・小買師傅",
+   "desc": "買竣淯，小買師傅，威康徒手康復中心。運動勞損、肩緊痠痛、按摩調理、舒壓放鬆，全預約制，台南市東區。",
+   "url": "https://event.bymyway.com/curated/mai-jun-yu/",
+   "repoUrl": "https://github.com/Coach1973/mai-jun-yu",
+   "repo": "mai-jun-yu",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/mai-jun-yu",
+    "event.bymyway.com/curated/mai-jun-yu",
+    "event.bymyway.com/mai-jun-yu",
+    "mai-jun-yu.bymyway.com",
+    "mai-jun-yu.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -650,6 +1022,52 @@
    "cat": "GitHub 網頁",
    "updated": "2026-12-24",
    "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "claire-zhengui-2",
+   "name": "Claire｜真貴籌備會籌備會員",
+   "desc": "Claire，BNI 大台南南區真貴籌備會籌備會員。在籌備中的分會裡，和一群認真的夥伴一起，把信任做成生意。",
+   "url": "https://event.bymyway.com/curated/claire-zhengui-2/",
+   "repoUrl": "https://github.com/Coach1973/claire-zhengui-2",
+   "repo": "claire-zhengui-2",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "claire-zhengui-2.bymyway.com",
+    "claire-zhengui-2.netlify.app",
+    "coach1973.github.io/claire-zhengui-2",
+    "event.bymyway.com/claire-zhengui-2",
+    "event.bymyway.com/curated/claire-zhengui-2"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "claire-zhengui",
+   "name": "Claire｜真貴籌備會籌備會員",
+   "desc": "Claire，BNI 大台南南區真貴籌備會籌備會員。在籌備中的分會裡，和一群認真的夥伴一起，把信任做成生意。",
+   "url": "https://event.bymyway.com/curated/claire-zhengui/",
+   "repoUrl": "https://github.com/Coach1973/claire-zhengui",
+   "repo": "claire-zhengui",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "claire-zhengui.bymyway.com",
+    "claire-zhengui.netlify.app",
+    "coach1973.github.io/claire-zhengui",
+    "event.bymyway.com/claire-zhengui",
+    "event.bymyway.com/curated/claire-zhengui"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -12104,5 +12522,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T05:13:01Z"
+ "generated": "2026-12-24T06:32:00Z"
 }
