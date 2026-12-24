@@ -165,6 +165,31 @@
    ]
   },
   {
+   "id": "dr-soonlin-tw",
+   "name": "Dr. Soonlin｜教學進化學院創辦人・講師教練",
+   "desc": "Dr. Soonlin，資訊教育博士、教學進化學院創辦人，陪專業人士把專業變成學員聽得懂、想跟著學的課程與品牌。",
+   "url": "https://event.bymyway.com/curated/dr-soonlin-tw/",
+   "repoUrl": "https://github.com/Coach1973/dr-soonlin-tw",
+   "repo": "dr-soonlin-tw",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dr-soonlin-tw",
+    "dr-soonlin-tw.bymyway.com",
+    "dr-soonlin-tw.netlify.app",
+    "event.bymyway.com/curated/dr-soonlin-tw",
+    "event.bymyway.com/dr-soonlin-tw"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "講教練"
+   ]
+  },
+  {
    "id": "dr-soonlin-2",
    "name": "Dr. Soonlin｜教學進化學院創辦人・講師教練",
    "desc": "Dr. Soonlin，資訊教育博士、教學進化學院創辦人，陪專業人士把專業變成學員聽得懂、想跟著學的課程與品牌。",
@@ -188,6 +213,29 @@
    "aliases": [
     "講教練"
    ]
+  },
+  {
+   "id": "dr-soonlin",
+   "name": "dr-soonlin",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dr-soonlin",
+   "repoUrl": "https://github.com/Coach1973/dr-soonlin",
+   "repo": "dr-soonlin",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dr-soonlin",
+    "dr-soonlin.bymyway.com",
+    "dr-soonlin.netlify.app",
+    "event.bymyway.com/curated/dr-soonlin",
+    "event.bymyway.com/dr-soonlin"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-24",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "dashu-qishilu",
@@ -472,29 +520,6 @@
    "aliases": [
     "講教練"
    ]
-  },
-  {
-   "id": "dr-soonlin",
-   "name": "dr-soonlin",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dr-soonlin",
-   "repoUrl": "https://github.com/Coach1973/dr-soonlin",
-   "repo": "dr-soonlin",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dr-soonlin",
-    "dr-soonlin.bymyway.com",
-    "dr-soonlin.netlify.app",
-    "event.bymyway.com/curated/dr-soonlin",
-    "event.bymyway.com/dr-soonlin"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-23",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "asuka-chan",
@@ -11781,5 +11806,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T01:57:02Z"
+ "generated": "2026-12-24T02:00:31Z"
 }
