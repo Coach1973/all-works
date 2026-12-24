@@ -234,6 +234,29 @@
    "aliases": []
   },
   {
+   "id": "wu-yu-xian",
+   "name": "吳育嫻｜保險理賠協助・車禍調解｜方碩方有限公司",
+   "desc": "吳育嫻，方碩方有限公司保險理賠代表。不是不能理賠，是權益被忽略。車禍調解、醫療賠償、工作損失、精神賠償、後續風險，陪你把文件整理好、把條款看清楚。",
+   "url": "https://event.bymyway.com/curated/wu-yu-xian/",
+   "repoUrl": "https://github.com/Coach1973/wu-yu-xian",
+   "repo": "wu-yu-xian",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-yu-xian",
+    "event.bymyway.com/curated/wu-yu-xian",
+    "event.bymyway.com/wu-yu-xian",
+    "wu-yu-xian.bymyway.com",
+    "wu-yu-xian.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "wu-ya-ping-2",
    "name": "吳亞平｜耳穴講座推廣・耳穴調理",
    "desc": "吳亞平，耳穴講座推廣。耳穴找亞平，讓您眼亮神清，工作更順心。",
@@ -271,6 +294,29 @@
     "event.bymyway.com/wu-ya-ping",
     "wu-ya-ping.bymyway.com",
     "wu-ya-ping.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "wu-mei-xuan-2",
+   "name": "吳玫萱｜美仙說財，富傳千載",
+   "desc": "吳玫萱，智匯保經。專業風險規劃、財務規劃、產險服務、車禍調解理賠。美仙說財，富傳千載。",
+   "url": "https://event.bymyway.com/curated/wu-mei-xuan-2/",
+   "repoUrl": "https://github.com/Coach1973/wu-mei-xuan-2",
+   "repo": "wu-mei-xuan-2",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-mei-xuan-2",
+    "event.bymyway.com/curated/wu-mei-xuan-2",
+    "event.bymyway.com/wu-mei-xuan-2",
+    "wu-mei-xuan-2.bymyway.com",
+    "wu-mei-xuan-2.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -395,29 +441,6 @@
    "aliases": [
     "長老師"
    ]
-  },
-  {
-   "id": "reg:wu-mei-xuan-2",
-   "name": "吳玫萱｜美仙說財，富傳千載",
-   "desc": "吳玫萱，智匯保經。專業風險規劃、財務規劃、產險服務、車禍調解理賠。美仙說財，富傳千載。",
-   "url": "https://event.bymyway.com/curated/wu-mei-xuan-2/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/wu-mei-xuan-2",
-    "event.bymyway.com/curated/wu-mei-xuan-2",
-    "event.bymyway.com/wu-mei-xuan-2",
-    "wu-mei-xuan-2.bymyway.com",
-    "wu-mei-xuan-2.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "reg:wu-mei-xuan",
@@ -12614,5 +12637,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T07:24:35Z"
+ "generated": "2026-12-24T07:32:56Z"
 }
