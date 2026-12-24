@@ -117,6 +117,29 @@
    "aliases": []
   },
   {
+   "id": "wu-ya-ping",
+   "name": "吳亞平｜耳穴講座推廣・耳穴調理",
+   "desc": "吳亞平，耳穴講座推廣。耳穴找亞平，讓您眼亮神清，工作更順心。",
+   "url": "https://event.bymyway.com/curated/wu-ya-ping/",
+   "repoUrl": "https://github.com/Coach1973/wu-ya-ping",
+   "repo": "wu-ya-ping",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-ya-ping",
+    "event.bymyway.com/curated/wu-ya-ping",
+    "event.bymyway.com/wu-ya-ping",
+    "wu-ya-ping.bymyway.com",
+    "wu-ya-ping.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "wang-sheng-kai",
    "name": "王聖凱｜鴻達醬油行・調味的解答，就要找鴻達",
    "desc": "王聖凱，鴻達醬油行，醬料製造。鴻達陳年醬油，調味的解答，就要找鴻達。",
@@ -177,29 +200,6 @@
     "event.bymyway.com/skyteam",
     "skyteam.bymyway.com",
     "skyteam.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "reg:lian-hao-yu",
-   "name": "連皓宇｜錠嵂保險經紀人・療癒你心的幸福規劃師",
-   "desc": "連皓宇，錠嵂保險經紀人業務經理。風險轉嫁找皓宇，財富安全沒憂慮。保單健診、家庭保障、財務與職涯規劃。",
-   "url": "https://event.bymyway.com/curated/lian-hao-yu/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/lian-hao-yu",
-    "event.bymyway.com/curated/lian-hao-yu",
-    "event.bymyway.com/lian-hao-yu",
-    "lian-hao-yu.bymyway.com",
-    "lian-hao-yu.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -338,6 +338,52 @@
     "event.bymyway.com/lin-jia-hui",
     "lin-jia-hui.bymyway.com",
     "lin-jia-hui.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "lian-hao-yu-2",
+   "name": "連皓宇｜錠嵂保險經紀人・療癒你心的幸福規劃師",
+   "desc": "連皓宇，錠嵂保險經紀人業務經理。風險轉嫁找皓宇，財富安全沒憂慮。保單健診、家庭保障、財務與職涯規劃。",
+   "url": "https://event.bymyway.com/curated/lian-hao-yu-2/",
+   "repoUrl": "https://github.com/Coach1973/lian-hao-yu-2",
+   "repo": "lian-hao-yu-2",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lian-hao-yu-2",
+    "event.bymyway.com/curated/lian-hao-yu-2",
+    "event.bymyway.com/lian-hao-yu-2",
+    "lian-hao-yu-2.bymyway.com",
+    "lian-hao-yu-2.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "lian-hao-yu",
+   "name": "連皓宇｜錠嵂保險經紀人・療癒你心的幸福規劃師",
+   "desc": "連皓宇，錠嵂保險經紀人業務經理。風險轉嫁找皓宇，財富安全沒憂慮。保單健診、家庭保障、財務與職涯規劃。",
+   "url": "https://event.bymyway.com/curated/lian-hao-yu/",
+   "repoUrl": "https://github.com/Coach1973/lian-hao-yu",
+   "repo": "lian-hao-yu",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lian-hao-yu",
+    "event.bymyway.com/curated/lian-hao-yu",
+    "event.bymyway.com/lian-hao-yu",
+    "lian-hao-yu.bymyway.com",
+    "lian-hao-yu.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -11966,5 +12012,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T04:54:24Z"
+ "generated": "2026-12-24T04:57:27Z"
 }
