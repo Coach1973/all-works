@@ -25,6 +25,29 @@
    "aliases": []
   },
   {
+   "id": "zhang-yu-ci",
+   "name": "張育慈｜順業肥料資材行 — 彰化溪州．有機肥料與農業資材",
+   "desc": "順業肥料資材行．彰化縣溪州鄉。創立於 1996 年的家族肥料商行，第二代張育慈（慕斯）以中餐乙級廚師的背景回鄉接棒，專營有機肥料、植物營養劑與農業資材，走天然稀有、價格公道的中高端路線。",
+   "url": "https://event.bymyway.com/curated/zhang-yu-ci/",
+   "repoUrl": "https://github.com/Coach1973/zhang-yu-ci",
+   "repo": "zhang-yu-ci",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhang-yu-ci",
+    "event.bymyway.com/curated/zhang-yu-ci",
+    "event.bymyway.com/zhang-yu-ci",
+    "zhang-yu-ci.bymyway.com",
+    "zhang-yu-ci.netlify.app"
+   ],
+   "cat": "策展・食",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": true,
+   "unlistedAt": "2026-11-14 19:46",
+   "aliases": []
+  },
+  {
    "id": "yijing-ai-backup",
    "name": "yijing-ai-backup",
    "desc": "",
@@ -62,6 +85,29 @@
     "event.bymyway.com/talent-match",
     "talent-match.bymyway.com",
     "talent-match.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "skyteam",
+   "name": "人才軍火庫顧問師天團",
+   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
+   "url": "https://event.bymyway.com/curated/skyteam/",
+   "repoUrl": "https://github.com/Coach1973/skyteam",
+   "repo": "skyteam",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/skyteam",
+    "event.bymyway.com/curated/skyteam",
+    "event.bymyway.com/skyteam",
+    "skyteam.bymyway.com",
+    "skyteam.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -117,6 +163,29 @@
    "aliases": []
   },
   {
+   "id": "mai-junhang",
+   "name": "買駿航｜永心生命禮儀・生命禮儀透明規劃師",
+   "desc": "買駿航，永心生命禮儀負責人、BNI 真鑫分會主席。站在家屬立場，破解喪禮資訊落差，讓告別清楚、安心、有尊嚴。",
+   "url": "https://event.bymyway.com/curated/mai-junhang/",
+   "repoUrl": "https://github.com/Coach1973/mai-junhang",
+   "repo": "mai-junhang",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/mai-junhang",
+    "event.bymyway.com/curated/mai-junhang",
+    "event.bymyway.com/mai-junhang",
+    "mai-junhang.bymyway.com",
+    "mai-junhang.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "mac-openclaw-workflows",
    "name": "mac-openclaw-workflows",
    "desc": "",
@@ -135,6 +204,29 @@
    "cat": "程式／內部倉庫",
    "updated": "2026-12-24",
    "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "lin-yin-yu",
+   "name": "林尹渰｜奕元空間設計工程行・塗裝職人",
+   "desc": "林尹渰，奕元空間設計工程行負責人，BNI 真鑫分會副主席。室內塗裝、外牆翻新、防水工程、空間改造，油漆找奕元，舊厝變樂園。",
+   "url": "https://event.bymyway.com/curated/lin-yin-yu/",
+   "repoUrl": "https://github.com/Coach1973/lin-yin-yu",
+   "repo": "lin-yin-yu",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lin-yin-yu",
+    "event.bymyway.com/curated/lin-yin-yu",
+    "event.bymyway.com/lin-yin-yu",
+    "lin-yin-yu.bymyway.com",
+    "lin-yin-yu.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -166,9 +258,9 @@
   },
   {
    "id": "dr-soonlin-tw",
-   "name": "Dr. Soonlin｜教學進化學院創辦人・講師教練",
-   "desc": "Dr. Soonlin，資訊教育博士、教學進化學院創辦人，陪專業人士把專業變成學員聽得懂、想跟著學的課程與品牌。",
-   "url": "https://event.bymyway.com/curated/dr-soonlin-tw/",
+   "name": "dr-soonlin-tw",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dr-soonlin-tw",
    "repoUrl": "https://github.com/Coach1973/dr-soonlin-tw",
    "repo": "dr-soonlin-tw",
    "private": false,
@@ -180,20 +272,18 @@
     "event.bymyway.com/curated/dr-soonlin-tw",
     "event.bymyway.com/dr-soonlin-tw"
    ],
-   "cat": "教練個人創作",
+   "cat": "程式／內部倉庫",
    "updated": "2026-12-24",
-   "inRegistry": true,
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
-   "aliases": [
-    "講教練"
-   ]
+   "aliases": []
   },
   {
    "id": "dr-soonlin-2",
-   "name": "Dr. Soonlin｜教學進化學院創辦人・講師教練",
-   "desc": "Dr. Soonlin，資訊教育博士、教學進化學院創辦人，陪專業人士把專業變成學員聽得懂、想跟著學的課程與品牌。",
-   "url": "https://event.bymyway.com/curated/dr-soonlin-2/",
+   "name": "dr-soonlin-2",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dr-soonlin-2",
    "repoUrl": "https://github.com/Coach1973/dr-soonlin-2",
    "repo": "dr-soonlin-2",
    "private": false,
@@ -205,20 +295,18 @@
     "event.bymyway.com/curated/dr-soonlin-2",
     "event.bymyway.com/dr-soonlin-2"
    ],
-   "cat": "教練個人創作",
+   "cat": "程式／內部倉庫",
    "updated": "2026-12-24",
-   "inRegistry": true,
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
-   "aliases": [
-    "講教練"
-   ]
+   "aliases": []
   },
   {
    "id": "dr-soonlin",
-   "name": "dr-soonlin",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dr-soonlin",
+   "name": "Dr. Soonlin｜教學進化學院創辦人・講師教練",
+   "desc": "Dr. Soonlin，資訊教育博士、教學進化學院創辦人，陪專業人士把專業變成學員聽得懂、想跟著學的課程與品牌。",
+   "url": "https://event.bymyway.com/curated/dr-soonlin/",
    "repoUrl": "https://github.com/Coach1973/dr-soonlin",
    "repo": "dr-soonlin",
    "private": false,
@@ -228,14 +316,19 @@
     "dr-soonlin.bymyway.com",
     "dr-soonlin.netlify.app",
     "event.bymyway.com/curated/dr-soonlin",
+    "event.bymyway.com/curated/dr-soonlin-2",
+    "event.bymyway.com/curated/dr-soonlin-tw",
+    "event.bymyway.com/curated/drsoonlin-2",
     "event.bymyway.com/dr-soonlin"
    ],
-   "cat": "程式／內部倉庫",
+   "cat": "教練個人創作",
    "updated": "2026-12-24",
-   "inRegistry": false,
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
-   "aliases": []
+   "aliases": [
+    "講教練"
+   ]
   },
   {
    "id": "dashu-qishilu",
@@ -380,29 +473,6 @@
    "aliases": []
   },
   {
-   "id": "skyteam",
-   "name": "人才軍火庫顧問師天團",
-   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
-   "url": "https://event.bymyway.com/curated/skyteam/",
-   "repoUrl": "https://github.com/Coach1973/skyteam",
-   "repo": "skyteam",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/skyteam",
-    "event.bymyway.com/curated/skyteam",
-    "event.bymyway.com/skyteam",
-    "skyteam.bymyway.com",
-    "skyteam.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-23",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "muse-link-plan",
    "name": "跟大樹教練的 Muse 連結｜經驗值訂閱商業計劃書",
    "desc": "計劃書・待教練拍板：學員與海餅乾帳號連結，月付 NT$100，即時同步大樹教練 AI 團隊經驗值。",
@@ -498,9 +568,9 @@
   },
   {
    "id": "drsoonlin-2",
-   "name": "Dr. Soonlin｜教學進化學院創辦人・講師教練",
-   "desc": "Dr. Soonlin，資訊教育博士、教學進化學院創辦人，陪專業人士把專業變成學員聽得懂、想跟著學的課程與品牌。",
-   "url": "https://event.bymyway.com/curated/drsoonlin-2/",
+   "name": "drsoonlin-2",
+   "desc": "",
+   "url": "https://github.com/Coach1973/drsoonlin-2",
    "repoUrl": "https://github.com/Coach1973/drsoonlin-2",
    "repo": "drsoonlin-2",
    "private": false,
@@ -512,14 +582,12 @@
     "event.bymyway.com/curated/drsoonlin-2",
     "event.bymyway.com/drsoonlin-2"
    ],
-   "cat": "教練個人創作",
+   "cat": "程式／內部倉庫",
    "updated": "2026-12-23",
-   "inRegistry": true,
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
-   "aliases": [
-    "講教練"
-   ]
+   "aliases": []
   },
   {
    "id": "asuka-chan",
@@ -6570,29 +6638,6 @@
    "aliases": []
   },
   {
-   "id": "zhang-yu-ci",
-   "name": "張育慈｜順業肥料資材行 — 彰化溪州．有機肥料與農業資材",
-   "desc": "順業肥料資材行．彰化縣溪州鄉。創立於 1996 年的家族肥料商行，第二代張育慈（慕斯）以中餐乙級廚師的背景回鄉接棒，專營有機肥料、植物營養劑與農業資材，走天然稀有、價格公道的中高端路線。",
-   "url": "https://event.bymyway.com/curated/zhang-yu-ci/",
-   "repoUrl": "https://github.com/Coach1973/zhang-yu-ci",
-   "repo": "zhang-yu-ci",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/zhang-yu-ci",
-    "event.bymyway.com/curated/zhang-yu-ci",
-    "event.bymyway.com/zhang-yu-ci",
-    "zhang-yu-ci.bymyway.com",
-    "zhang-yu-ci.netlify.app"
-   ],
-   "cat": "策展・食",
-   "updated": "2026-11-19",
-   "inRegistry": true,
-   "delisted": true,
-   "unlistedAt": "2026-11-14 19:46",
-   "aliases": []
-  },
-  {
    "id": "zeng-siyuan-muse",
    "name": "曾思遠 Giga｜把複雜的東西，做成別人用得起來的產品",
    "desc": "曾思遠（Giga）個人品牌網頁：AI Agent 企業導入顧問、旋宇科技執行長、Giga AI Studio 主持人、學思科技創辦人。",
@@ -11806,5 +11851,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T02:00:31Z"
+ "generated": "2026-12-24T04:47:32Z"
 }
