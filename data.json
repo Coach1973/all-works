@@ -165,6 +165,31 @@
    ]
   },
   {
+   "id": "dr-soonlin-2",
+   "name": "Dr. Soonlin｜教學進化學院創辦人・講師教練",
+   "desc": "Dr. Soonlin，資訊教育博士、教學進化學院創辦人，陪專業人士把專業變成學員聽得懂、想跟著學的課程與品牌。",
+   "url": "https://event.bymyway.com/curated/dr-soonlin-2/",
+   "repoUrl": "https://github.com/Coach1973/dr-soonlin-2",
+   "repo": "dr-soonlin-2",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dr-soonlin-2",
+    "dr-soonlin-2.bymyway.com",
+    "dr-soonlin-2.netlify.app",
+    "event.bymyway.com/curated/dr-soonlin-2",
+    "event.bymyway.com/dr-soonlin-2"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "講教練"
+   ]
+  },
+  {
    "id": "dashu-qishilu",
    "name": "大樹學法啟示錄｜學到哪一段，就記下哪一段",
    "desc": "大樹教練的學法筆記：學到哪一段法，就記下哪一段。第一則「正念闖關」——正法是絕對嚴肅的，現在就得靠你正念闖關了。",
@@ -188,6 +213,29 @@
    "aliases": [
     "大教練"
    ]
+  },
+  {
+   "id": "dashu-coach-ai-lessons",
+   "name": "dashu-coach-ai-lessons",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repo": "dashu-coach-ai-lessons",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-coach-ai-lessons",
+    "dashu-coach-ai-lessons.bymyway.com",
+    "dashu-coach-ai-lessons.netlify.app",
+    "event.bymyway.com/curated/dashu-coach-ai-lessons",
+    "event.bymyway.com/dashu-coach-ai-lessons"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-24",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "coach888",
@@ -440,29 +488,6 @@
     "dr-soonlin.netlify.app",
     "event.bymyway.com/curated/dr-soonlin",
     "event.bymyway.com/dr-soonlin"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-23",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "dashu-coach-ai-lessons",
-   "name": "dashu-coach-ai-lessons",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repo": "dashu-coach-ai-lessons",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-coach-ai-lessons",
-    "dashu-coach-ai-lessons.bymyway.com",
-    "dashu-coach-ai-lessons.netlify.app",
-    "event.bymyway.com/curated/dashu-coach-ai-lessons",
-    "event.bymyway.com/dashu-coach-ai-lessons"
    ],
    "cat": "程式／內部倉庫",
    "updated": "2026-12-23",
@@ -11756,5 +11781,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T01:07:32Z"
+ "generated": "2026-12-24T01:57:02Z"
 }
