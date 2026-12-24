@@ -71,6 +71,29 @@
    "aliases": []
   },
   {
+   "id": "yang-bo-cheng",
+   "name": "楊博丞｜絢美窗簾裝潢行・窗飾專業",
+   "desc": "楊博丞，絢美窗簾裝潢行，專業別建築－窗飾。",
+   "url": "https://event.bymyway.com/curated/yang-bo-cheng/",
+   "repoUrl": "https://github.com/Coach1973/yang-bo-cheng",
+   "repo": "yang-bo-cheng",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/yang-bo-cheng",
+    "event.bymyway.com/curated/yang-bo-cheng",
+    "event.bymyway.com/yang-bo-cheng",
+    "yang-bo-cheng.bymyway.com",
+    "yang-bo-cheng.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "wu-zhi-wei",
    "name": "吳志煒｜口天梧室內裝修・木工裝潢",
    "desc": "吳志煒，BNI 大台南南區真鑫分會來賓接待人，口天梧室內裝修設計有限公司木工裝潢代表。家庭如果要興，裝潢一定要先。",
@@ -85,6 +108,29 @@
     "event.bymyway.com/wu-zhi-wei",
     "wu-zhi-wei.bymyway.com",
     "wu-zhi-wei.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "wang-sheng-kai",
+   "name": "王聖凱｜鴻達醬油行・調味的解答，就要找鴻達",
+   "desc": "王聖凱，鴻達醬油行，醬料製造。鴻達陳年醬油，調味的解答，就要找鴻達。",
+   "url": "https://event.bymyway.com/curated/wang-sheng-kai/",
+   "repoUrl": "https://github.com/Coach1973/wang-sheng-kai",
+   "repo": "wang-sheng-kai",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wang-sheng-kai",
+    "event.bymyway.com/curated/wang-sheng-kai",
+    "event.bymyway.com/wang-sheng-kai",
+    "wang-sheng-kai.bymyway.com",
+    "wang-sheng-kai.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -131,6 +177,29 @@
     "event.bymyway.com/skyteam",
     "skyteam.bymyway.com",
     "skyteam.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reg:lian-hao-yu",
+   "name": "連皓宇｜錠嵂保險經紀人・療癒你心的幸福規劃師",
+   "desc": "連皓宇，錠嵂保險經紀人業務經理。風險轉嫁找皓宇，財富安全沒憂慮。保單健診、家庭保障、財務與職涯規劃。",
+   "url": "https://event.bymyway.com/curated/lian-hao-yu/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lian-hao-yu",
+    "event.bymyway.com/curated/lian-hao-yu",
+    "event.bymyway.com/lian-hao-yu",
+    "lian-hao-yu.bymyway.com",
+    "lian-hao-yu.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -11897,5 +11966,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T04:49:47Z"
+ "generated": "2026-12-24T04:54:24Z"
 }
