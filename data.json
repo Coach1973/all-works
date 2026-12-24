@@ -255,6 +255,29 @@
    "aliases": []
   },
   {
+   "id": "lin-jia-hui",
+   "name": "林佳慧｜LINJIA_STUDIO 台南霧眉・睫毛管理",
+   "desc": "林佳慧，LINJIA_STUDIO 主理人，台南妝感霧眉、飄眉、客製化睫毛管理與肌膚管理。自然、精緻、適合你，就是最耐看的美。BNI 真鑫分會秘書／財務。",
+   "url": "https://event.bymyway.com/curated/lin-jia-hui/",
+   "repoUrl": "https://github.com/Coach1973/lin-jia-hui",
+   "repo": "lin-jia-hui",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lin-jia-hui",
+    "event.bymyway.com/curated/lin-jia-hui",
+    "event.bymyway.com/lin-jia-hui",
+    "lin-jia-hui.bymyway.com",
+    "lin-jia-hui.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "go",
    "name": "大樹入口",
    "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
@@ -11874,5 +11897,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T04:48:39Z"
+ "generated": "2026-12-24T04:49:47Z"
 }
