@@ -186,6 +186,29 @@
    "aliases": []
   },
   {
+   "id": "xu-wei-lun",
+   "name": "徐偉倫｜世茂裝潢工程・系統傢俱與廚具規劃",
+   "desc": "徐偉倫，台南世茂裝潢工程有限公司，系統傢俱規劃、系統櫃加工、系統廚具。家是一種生活態度。",
+   "url": "https://event.bymyway.com/curated/xu-wei-lun/",
+   "repoUrl": "https://github.com/Coach1973/xu-wei-lun",
+   "repo": "xu-wei-lun",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/xu-wei-lun",
+    "event.bymyway.com/curated/xu-wei-lun",
+    "event.bymyway.com/xu-wei-lun",
+    "xu-wei-lun.bymyway.com",
+    "xu-wei-lun.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "xu-shuqi",
    "name": "許書綺 Maggie｜韵律音樂中心・台南鋼琴長笛老師",
    "desc": "許書綺 Maggie，台南韵律音樂中心創辦人，30 年音樂教學資歷，鋼琴、長笛老師。因材施教，讓孩子與成人主動愛上音樂。BNI 真貴籌備會籌備會員。",
@@ -12637,5 +12660,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T07:32:56Z"
+ "generated": "2026-12-24T07:33:57Z"
 }
