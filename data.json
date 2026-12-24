@@ -71,6 +71,29 @@
    "aliases": []
   },
   {
+   "id": "zhang-shi-xian",
+   "name": "張仕賢｜辰鴻工程行・台南冷氣安裝保養",
+   "desc": "張仕賢，辰鴻工程行，台南冷氣安裝、保養、清洗與維修。各大品牌安裝、VRV／VRF、家用與商辦空調，不放過小細節，把每部分都盡力做到最好。",
+   "url": "https://event.bymyway.com/curated/zhang-shi-xian/",
+   "repoUrl": "https://github.com/Coach1973/zhang-shi-xian",
+   "repo": "zhang-shi-xian",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhang-shi-xian",
+    "event.bymyway.com/curated/zhang-shi-xian",
+    "event.bymyway.com/zhang-shi-xian",
+    "zhang-shi-xian.bymyway.com",
+    "zhang-shi-xian.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "yin-yanting-tw",
    "name": "殷嬿婷 Tina Yin｜莫象文集創辦人・品牌顧問",
    "desc": "殷嬿婷 Tina Yin，莫象文集創辦人、品牌顧問。17 年品牌與廣告資歷，300+ 品牌實戰案例，以文學語言發掘品牌故事。",
@@ -12660,5 +12683,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T07:33:57Z"
+ "generated": "2026-12-24T07:35:15Z"
 }
