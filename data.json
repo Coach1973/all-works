@@ -71,6 +71,29 @@
    "aliases": []
   },
   {
+   "id": "wu-zhi-wei",
+   "name": "吳志煒｜口天梧室內裝修・木工裝潢",
+   "desc": "吳志煒，BNI 大台南南區真鑫分會來賓接待人，口天梧室內裝修設計有限公司木工裝潢代表。家庭如果要興，裝潢一定要先。",
+   "url": "https://event.bymyway.com/curated/wu-zhi-wei/",
+   "repoUrl": "https://github.com/Coach1973/wu-zhi-wei",
+   "repo": "wu-zhi-wei",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-zhi-wei",
+    "event.bymyway.com/curated/wu-zhi-wei",
+    "event.bymyway.com/wu-zhi-wei",
+    "wu-zhi-wei.bymyway.com",
+    "wu-zhi-wei.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "talent-match",
    "name": "人才資源合作邀請｜市場這麼大，唯有合作拿得下",
    "desc": "188 位人才收錄、81 位核心隊員與顧問師天團、400 多則 YouTube 見證。勾選你欣賞、想合作、想認識的人，組一支屬於你的合作隊伍。",
@@ -11851,5 +11874,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T04:47:32Z"
+ "generated": "2026-12-24T04:48:39Z"
 }
