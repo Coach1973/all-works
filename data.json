@@ -349,6 +349,54 @@
    "aliases": []
   },
   {
+   "id": "rs-demo",
+   "name": "反向技能書 14 招示範",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/rs-demo/",
+   "repoUrl": "https://github.com/Coach1973/rs-demo",
+   "repo": "rs-demo",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/rs-demo",
+    "event.bymyway.com/curated/rs-demo",
+    "event.bymyway.com/rs-demo",
+    "rs-demo.bymyway.com",
+    "rs-demo.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reverse-skill",
+   "name": "反向操作技能書｜看到喜歡的網頁，拆解後換成你的產品重做",
+   "desc": "大樹教練的反向操作技能書：把別人網站上的特效拆開、看懂，再換成自己的產品與服務重做。附開工指令、技法庫、製作經驗與交付檢查表。",
+   "url": "https://event.bymyway.com/curated/reverse-skill/",
+   "repoUrl": "https://github.com/Coach1973/reverse-skill",
+   "repo": "reverse-skill",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/reverse-skill",
+    "event.bymyway.com/curated/reverse-skill",
+    "event.bymyway.com/reverse-skill",
+    "reverse-skill.bymyway.com",
+    "reverse-skill.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "reg:wu-mei-xuan",
    "name": "吳玫萱｜美仙說財，富傳千載",
    "desc": "吳玫萱，智匯保經。專業風險規劃、財務規劃、產險服務、車禍調解理賠。美仙說財，富傳千載。",
@@ -839,6 +887,57 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "dashu-christmas",
+   "name": "聖誕驚喜｜大樹教練的 3D 聖誕賀卡",
+   "desc": "一份可以傳下去的 3D 聖誕賀卡：點星星、開禮物，再加上你的名字傳給下一位朋友。",
+   "url": "https://event.bymyway.com/curated/dashu-christmas/",
+   "repoUrl": "https://github.com/Coach1973/dashu-christmas",
+   "repo": "dashu-christmas",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-christmas",
+    "dashu-christmas.bymyway.com",
+    "dashu-christmas.netlify.app",
+    "event.bymyway.com/curated/dashu-christmas",
+    "event.bymyway.com/dashu-christmas"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "coachwu",
+   "name": "大樹教練 吳大樹｜有效溝通，就是無價之寶",
+   "desc": "投入培訓業 27 年、超過 6,000 場演講。大樹教育顧問創辦人、海餅乾俱樂部創辦人、AI 百人導師團隊發起人、BNI 大台南南區執行董事。",
+   "url": "https://event.bymyway.com/curated/coachwu/",
+   "repoUrl": "https://github.com/Coach1973/coachwu",
+   "repo": "coachwu",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coachwu",
+    "coachwu.bymyway.com",
+    "coachwu.netlify.app",
+    "event.bymyway.com/coachwu",
+    "event.bymyway.com/curated/bigtree-2",
+    "event.bymyway.com/curated/coachwu"
+   ],
+   "cat": "策展・育",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": true,
+   "unlistedAt": "2026-11-14 19:46",
+   "aliases": [
+    "大教練"
+   ]
   },
   {
    "id": "coach888",
@@ -3648,29 +3747,6 @@
    "aliases": []
   },
   {
-   "id": "rs-demo",
-   "name": "反向技能書 14 招示範",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/rs-demo/",
-   "repoUrl": "https://github.com/Coach1973/rs-demo",
-   "repo": "rs-demo",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/rs-demo",
-    "event.bymyway.com/curated/rs-demo",
-    "event.bymyway.com/rs-demo",
-    "rs-demo.bymyway.com",
-    "rs-demo.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-14",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "jarvis-blueprint",
    "name": "大樹教練・賈維斯聯動系統計劃書（計畫書）與互動藍圖",
    "desc": "大樹教練・賈維斯聯動系統計劃書（計畫書）與互動藍圖",
@@ -3861,31 +3937,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "reverse-skill",
-   "name": "反向操作技能書｜看到喜歡的網頁，拆解後換成你的產品重做",
-   "desc": "大樹教練的反向操作技能書：把別人網站上的特效拆開、看懂，再換成自己的產品與服務重做。附開工指令、技法庫、製作經驗與交付檢查表。",
-   "url": "https://event.bymyway.com/curated/reverse-skill/",
-   "repoUrl": "https://github.com/Coach1973/reverse-skill",
-   "repo": "reverse-skill",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/reverse-skill",
-    "event.bymyway.com/curated/reverse-skill",
-    "event.bymyway.com/reverse-skill",
-    "reverse-skill.bymyway.com",
-    "reverse-skill.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-12",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "online-seminar",
@@ -5751,32 +5802,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "coachwu",
-   "name": "大樹教練 吳大樹｜有效溝通，就是無價之寶",
-   "desc": "投入培訓業 27 年、超過 6,000 場演講。大樹教育顧問創辦人、海餅乾俱樂部創辦人、AI 百人導師團隊發起人、BNI 大台南南區執行董事。",
-   "url": "https://event.bymyway.com/curated/coachwu/",
-   "repoUrl": "https://github.com/Coach1973/coachwu",
-   "repo": "coachwu",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/coachwu",
-    "coachwu.bymyway.com",
-    "coachwu.netlify.app",
-    "event.bymyway.com/coachwu",
-    "event.bymyway.com/curated/bigtree-2",
-    "event.bymyway.com/curated/coachwu"
-   ],
-   "cat": "策展・育",
-   "updated": "2026-11-30",
-   "inRegistry": true,
-   "delisted": true,
-   "unlistedAt": "2026-11-14 19:46",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "christmas-wreath-1220",
@@ -12520,5 +12545,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T10:50:15Z"
+ "generated": "2026-12-24T14:55:25Z"
 }
