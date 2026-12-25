@@ -2,6 +2,52 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "talent-match-1225",
+   "name": "人才軍火庫合作邀請・聖誕1225特別版｜市場那麼大，唯有合作拿得下",
+   "desc": "你有才華，我有資源。173 位人才軍火庫、顧問師天團、477 則 YouTube 真人見證。10 秒一鍵 AI 媒合，秒出你的專屬資源圖。市場那麼大，唯有合作拿得下。",
+   "url": "https://event.bymyway.com/curated/talent-match-1225/",
+   "repoUrl": "https://github.com/Coach1973/talent-match-1225",
+   "repo": "talent-match-1225",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/talent-match-1225",
+    "event.bymyway.com/curated/talent-match-1225",
+    "event.bymyway.com/talent-match-1225",
+    "talent-match-1225.bymyway.com",
+    "talent-match-1225.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-26",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "huang-chao-qin",
+   "name": "黃朝琴｜鈦神奇・以登企業執行長",
+   "desc": "黃朝琴，以登企業有限公司執行長，三十多年機械設計製造經驗，開發鈦合金按摩用具「鈦神奇」與「琳鉑石」，工廠直營、台灣專利，活動講師。",
+   "url": "https://event.bymyway.com/curated/huang-chao-qin/",
+   "repoUrl": "https://github.com/Coach1973/huang-chao-qin",
+   "repo": "huang-chao-qin",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/huang-chao-qin",
+    "event.bymyway.com/curated/huang-chao-qin",
+    "event.bymyway.com/huang-chao-qin",
+    "huang-chao-qin.bymyway.com",
+    "huang-chao-qin.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-26",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "yijing-ai-backup",
    "name": "yijing-ai-backup",
    "desc": "",
@@ -39,29 +85,6 @@
     "event.bymyway.com/tina-yin",
     "tina-yin.bymyway.com",
     "tina-yin.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-25",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "talent-match-1225",
-   "name": "人才軍火庫合作邀請・聖誕1225特別版｜市場那麼大，唯有合作拿得下",
-   "desc": "你有才華，我有資源。173 位人才軍火庫、顧問師天團、477 則 YouTube 真人見證。10 秒一鍵 AI 媒合，秒出你的專屬資源圖。市場那麼大，唯有合作拿得下。",
-   "url": "https://event.bymyway.com/curated/talent-match-1225/",
-   "repoUrl": "https://github.com/Coach1973/talent-match-1225",
-   "repo": "talent-match-1225",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/talent-match-1225",
-    "event.bymyway.com/curated/talent-match-1225",
-    "event.bymyway.com/talent-match-1225",
-    "talent-match-1225.bymyway.com",
-    "talent-match-1225.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-25",
@@ -117,6 +140,29 @@
    "aliases": []
   },
   {
+   "id": "rs-demo",
+   "name": "反向技能書 14 招示範",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/rs-demo/",
+   "repoUrl": "https://github.com/Coach1973/rs-demo",
+   "repo": "rs-demo",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/rs-demo",
+    "event.bymyway.com/curated/rs-demo",
+    "event.bymyway.com/rs-demo",
+    "rs-demo.bymyway.com",
+    "rs-demo.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-25",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "rongtree",
    "name": "榮樹下｜邱裕榮與吳大樹談古論今聊家常",
    "desc": "榮樹下 Podcast——邱裕榮與吳大樹在榕樹下專訪企業家與發明家。做對的事，自然把事做對；商業即公益，利他即商業。",
@@ -138,6 +184,31 @@
    "delisted": true,
    "unlistedAt": "2026-12-21 21:30",
    "aliases": []
+  },
+  {
+   "id": "reverse-skill",
+   "name": "反向操作技能書｜看到喜歡的網頁，拆解後換成你的產品重做",
+   "desc": "大樹教練的反向操作技能書：把別人網站上的特效拆開、看懂，再換成自己的產品與服務重做。附開工指令、技法庫、製作經驗與交付檢查表。",
+   "url": "https://event.bymyway.com/curated/reverse-skill/",
+   "repoUrl": "https://github.com/Coach1973/reverse-skill",
+   "repo": "reverse-skill",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/reverse-skill",
+    "event.bymyway.com/curated/reverse-skill",
+    "event.bymyway.com/reverse-skill",
+    "reverse-skill.bymyway.com",
+    "reverse-skill.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-25",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
   },
   {
    "id": "real-ai-core9",
@@ -328,6 +399,29 @@
    "aliases": []
   },
   {
+   "id": "hao-zhenping",
+   "name": "郝振平 Bedouin Hao｜照相雞攝影工房創辦人・台南劇場攝影",
+   "desc": "郝振平 Bedouin Hao，照相雞攝影工房創辦人兼藝術總監、南城當代書寫影像有限公司負責人。深耕台南的劇場與表演藝術攝影師，五大品牌部門、六個劇團與藝術節平面攝影合作，長榮大學推廣教育中心影像書課程講師。",
+   "url": "https://event.bymyway.com/curated/hao-zhenping/",
+   "repoUrl": "https://github.com/Coach1973/hao-zhenping",
+   "repo": "hao-zhenping",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/hao-zhenping",
+    "event.bymyway.com/curated/hao-zhenping",
+    "event.bymyway.com/hao-zhenping",
+    "hao-zhenping.bymyway.com",
+    "hao-zhenping.netlify.app"
+   ],
+   "cat": "策展・衣",
+   "updated": "2026-12-25",
+   "inRegistry": true,
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
+   "aliases": []
+  },
+  {
    "id": "go",
    "name": "大樹入口",
    "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
@@ -351,6 +445,29 @@
    "aliases": [
     "大教練"
    ]
+  },
+  {
+   "id": "falun-dafa-books",
+   "name": "法輪大法・比學比修",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/falun-dafa-books/",
+   "repoUrl": "https://github.com/Coach1973/falun-dafa-books",
+   "repo": "falun-dafa-books",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/falun-dafa-books",
+    "event.bymyway.com/curated/falun-dafa-books",
+    "event.bymyway.com/falun-dafa-books",
+    "falun-dafa-books.bymyway.com",
+    "falun-dafa-books.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-25",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "event-partner-join",
@@ -887,54 +1004,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "rs-demo",
-   "name": "反向技能書 14 招示範",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/rs-demo/",
-   "repoUrl": "https://github.com/Coach1973/rs-demo",
-   "repo": "rs-demo",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/rs-demo",
-    "event.bymyway.com/curated/rs-demo",
-    "event.bymyway.com/rs-demo",
-    "rs-demo.bymyway.com",
-    "rs-demo.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "reverse-skill",
-   "name": "反向操作技能書｜看到喜歡的網頁，拆解後換成你的產品重做",
-   "desc": "大樹教練的反向操作技能書：把別人網站上的特效拆開、看懂，再換成自己的產品與服務重做。附開工指令、技法庫、製作經驗與交付檢查表。",
-   "url": "https://event.bymyway.com/curated/reverse-skill/",
-   "repoUrl": "https://github.com/Coach1973/reverse-skill",
-   "repo": "reverse-skill",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/reverse-skill",
-    "event.bymyway.com/curated/reverse-skill",
-    "event.bymyway.com/reverse-skill",
-    "reverse-skill.bymyway.com",
-    "reverse-skill.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "referral-calculator",
@@ -1584,29 +1653,6 @@
     "event.bymyway.com/fu-chante-muse",
     "fu-chante-muse.bymyway.com",
     "fu-chante-muse.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-23",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "falun-dafa-books",
-   "name": "法輪大法・比學比修",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/falun-dafa-books/",
-   "repoUrl": "https://github.com/Coach1973/falun-dafa-books",
-   "repo": "falun-dafa-books",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/falun-dafa-books",
-    "event.bymyway.com/curated/falun-dafa-books",
-    "event.bymyway.com/falun-dafa-books",
-    "falun-dafa-books.bymyway.com",
-    "falun-dafa-books.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-23",
@@ -6272,29 +6318,6 @@
    "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "hao-zhenping",
-   "name": "郝振平 Bedouin Hao｜照相雞攝影工房創辦人・台南劇場攝影",
-   "desc": "郝振平 Bedouin Hao，照相雞攝影工房創辦人兼藝術總監、南城當代書寫影像有限公司負責人。深耕台南的劇場與表演藝術攝影師，五大品牌部門、六個劇團與藝術節平面攝影合作，長榮大學推廣教育中心影像書課程講師。",
-   "url": "https://event.bymyway.com/curated/hao-zhenping/",
-   "repoUrl": "https://github.com/Coach1973/hao-zhenping",
-   "repo": "hao-zhenping",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/hao-zhenping",
-    "event.bymyway.com/curated/hao-zhenping",
-    "event.bymyway.com/hao-zhenping",
-    "hao-zhenping.bymyway.com",
-    "hao-zhenping.netlify.app"
-   ],
-   "cat": "策展・衣",
-   "updated": "2026-11-27",
-   "inRegistry": true,
-   "delisted": true,
-   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -12660,5 +12683,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-25T11:12:19Z"
+ "generated": "2026-12-25T18:56:36Z"
 }
