@@ -48,6 +48,29 @@
    "aliases": []
   },
   {
+   "id": "talent-match-1225",
+   "name": "人才軍火庫合作邀請・聖誕1225特別版｜市場那麼大，唯有合作拿得下",
+   "desc": "你有才華，我有資源。173 位人才軍火庫、顧問師天團、477 則 YouTube 真人見證。10 秒一鍵 AI 媒合，秒出你的專屬資源圖。市場那麼大，唯有合作拿得下。",
+   "url": "https://event.bymyway.com/curated/talent-match-1225/",
+   "repoUrl": "https://github.com/Coach1973/talent-match-1225",
+   "repo": "talent-match-1225",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/talent-match-1225",
+    "event.bymyway.com/curated/talent-match-1225",
+    "event.bymyway.com/talent-match-1225",
+    "talent-match-1225.bymyway.com",
+    "talent-match-1225.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-25",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "taipeiema1017",
    "name": "10/17 台北・一支手機的魔法夜｜中華網紅協會 × 大樹教育",
    "desc": "10/17 台北零基礎學 AI 課全紀錄：現場一人一句寫成的歌、歌詞、提示詞、影片、簡報與海鮮鍋之夜。",
@@ -248,6 +271,56 @@
     "mac-openclaw-workflows.netlify.app"
    ],
    "cat": "程式／內部倉庫",
+   "updated": "2026-12-25",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "jiang-yilun",
+   "name": "江宜倫老師｜鋼琴・歌唱老師・《音樂。人生。診聊室》主持人",
+   "desc": "台中音樂課工作室江宜倫（泡芙老師 Eleen）：鋼琴、歌唱、古箏、小提琴教學，Podcast《音樂。人生。診聊室》主持人，BNI 大台南南區真誠線上分會夥伴。",
+   "url": "https://event.bymyway.com/curated/jiang-yilun/",
+   "repoUrl": "https://github.com/Coach1973/jiang-yilun",
+   "repo": "jiang-yilun",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/jiang-yilun",
+    "event.bymyway.com/curated/jiang-yilun",
+    "event.bymyway.com/jiang-yilun",
+    "jiang-yilun.bymyway.com",
+    "jiang-yilun.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-25",
+   "inRegistry": true,
+   "delisted": true,
+   "unlistedAt": "2026-11-14 19:46",
+   "aliases": [
+    "歌老師",
+    "江老師",
+    "泡老師"
+   ]
+  },
+  {
+   "id": "jarvis-constitution-20261225",
+   "name": "賈維斯極簡作戰憲法＆規則大掃除架構報告（2026-12-25）",
+   "desc": "賈維斯極簡作戰憲法＆規則大掃除架構報告（2026-12-25）",
+   "url": "https://coach1973.github.io/jarvis-constitution-20261225/",
+   "repoUrl": "https://github.com/Coach1973/jarvis-constitution-20261225",
+   "repo": "jarvis-constitution-20261225",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/jarvis-constitution-20261225",
+    "event.bymyway.com/curated/jarvis-constitution-20261225",
+    "event.bymyway.com/jarvis-constitution-20261225",
+    "jarvis-constitution-20261225.bymyway.com",
+    "jarvis-constitution-20261225.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
    "updated": "2026-12-25",
    "inRegistry": false,
    "delisted": false,
@@ -8358,33 +8431,6 @@
    ]
   },
   {
-   "id": "jiang-yilun",
-   "name": "江宜倫老師｜鋼琴・歌唱老師・《音樂。人生。診聊室》主持人",
-   "desc": "台中音樂課工作室江宜倫（泡芙老師 Eleen）：鋼琴、歌唱、古箏、小提琴教學，Podcast《音樂。人生。診聊室》主持人，BNI 大台南南區真誠線上分會夥伴。",
-   "url": "https://event.bymyway.com/curated/jiang-yilun/",
-   "repoUrl": "https://github.com/Coach1973/jiang-yilun",
-   "repo": "jiang-yilun",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/jiang-yilun",
-    "event.bymyway.com/curated/jiang-yilun",
-    "event.bymyway.com/jiang-yilun",
-    "jiang-yilun.bymyway.com",
-    "jiang-yilun.netlify.app"
-   ],
-   "cat": "策展・樂",
-   "updated": "2026-11-13",
-   "inRegistry": true,
-   "delisted": true,
-   "unlistedAt": "2026-11-14 19:46",
-   "aliases": [
-    "歌老師",
-    "江老師",
-    "泡老師"
-   ]
-  },
-  {
    "id": "helen",
    "name": "鄒祥星 CP Helen｜新竹竹夢扶輪社創社社長・亞勃華騰國際商業董事長",
    "desc": "鄒祥星（CP Helen），新竹竹夢扶輪社創社社長、亞勃華騰國際商業股份有限公司董事長、國際扶輪 3501 地區 2025–26 年度地區社員發展主委。",
@@ -12614,5 +12660,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-25T07:27:11Z"
+ "generated": "2026-12-25T11:12:19Z"
 }
