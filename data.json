@@ -25,6 +25,29 @@
    "aliases": []
   },
   {
+   "id": "liu-pinchen",
+   "name": "劉品辰 Diane Liu｜理理創意行銷行銷總監・政府補助與 AI 網站行銷顧問",
+   "desc": "劉品辰，理理創意行銷行銷總監，協助中小企業善用政府補助資源、AI 網站與數位行銷，讓資源挹注企業發展。",
+   "url": "https://event.bymyway.com/curated/liu-pinchen/",
+   "repoUrl": "https://github.com/Coach1973/liu-pinchen",
+   "repo": "liu-pinchen",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/liu-pinchen",
+    "event.bymyway.com/curated/liu-pinchen",
+    "event.bymyway.com/liu-pinchen",
+    "liu-pinchen.bymyway.com",
+    "liu-pinchen.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-26",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "huang-chao-qin",
    "name": "黃朝琴｜鈦神奇・以登企業執行長",
    "desc": "黃朝琴，以登企業有限公司執行長，三十多年機械設計製造經驗，開發鈦合金按摩用具「鈦神奇」與「琳鉑石」，工廠直營、台灣專利，活動講師。",
@@ -39,6 +62,29 @@
     "event.bymyway.com/huang-chao-qin",
     "huang-chao-qin.bymyway.com",
     "huang-chao-qin.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-26",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "chen-qiannuo",
+   "name": "陳芊諾（思安）｜政府標案帶路人・紫銨整合行銷創辦人",
+   "desc": "陳芊諾（思安），20年政府標案實戰經驗，紫銨整合行銷有限公司創辦人兼負責人、QBid標案軍師共同創辦人。選案、寫案、評選簡報到履約驗收，一路帶你走。",
+   "url": "https://event.bymyway.com/curated/chen-qiannuo/",
+   "repoUrl": "https://github.com/Coach1973/chen-qiannuo",
+   "repo": "chen-qiannuo",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "chen-qiannuo.bymyway.com",
+    "chen-qiannuo.netlify.app",
+    "coach1973.github.io/chen-qiannuo",
+    "event.bymyway.com/chen-qiannuo",
+    "event.bymyway.com/curated/chen-qiannuo"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-26",
@@ -12683,5 +12729,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-25T18:56:36Z"
+ "generated": "2026-12-25T19:02:38Z"
 }
