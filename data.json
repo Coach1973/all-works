@@ -25,6 +25,29 @@
    "aliases": []
   },
   {
+   "id": "tina-yin",
+   "name": "殷嬿婷 Tina Yin｜莫象文集創辦人・品牌顧問",
+   "desc": "殷嬿婷 Tina Yin，莫象文集創辦人、品牌顧問。17 年品牌與廣告資歷，300+ 品牌實戰案例，以文學語言發掘品牌故事。",
+   "url": "https://event.bymyway.com/curated/tina-yin/",
+   "repoUrl": "https://github.com/Coach1973/tina-yin",
+   "repo": "tina-yin",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tina-yin",
+    "event.bymyway.com/curated/tina-yin",
+    "event.bymyway.com/tina-yin",
+    "tina-yin.bymyway.com",
+    "tina-yin.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-25",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "taipeiema1017",
    "name": "10/17 台北・一支手機的魔法夜｜中華網紅協會 × 大樹教育",
    "desc": "10/17 台北零基礎學 AI 課全紀錄：現場一人一句寫成的歌、歌詞、提示詞、影片、簡報與海鮮鍋之夜。",
@@ -39,6 +62,29 @@
     "event.bymyway.com/taipeiema1017",
     "taipeiema1017.bymyway.com",
     "taipeiema1017.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-25",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "skyteam",
+   "name": "人才軍火庫顧問師天團",
+   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
+   "url": "https://event.bymyway.com/curated/skyteam/",
+   "repoUrl": "https://github.com/Coach1973/skyteam",
+   "repo": "skyteam",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/skyteam",
+    "event.bymyway.com/curated/skyteam",
+    "event.bymyway.com/skyteam",
+    "skyteam.bymyway.com",
+    "skyteam.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-25",
@@ -71,6 +117,29 @@
    "aliases": []
   },
   {
+   "id": "real-ai-core9",
+   "name": "真 AI 核心隊員｜九位專家的人才資源庫",
+   "desc": "連啓佑、邱裕榮、顧瀚鈞、鄒昆廷、凌榆舜、林家旭、孫林宏証、李中閔、楊豐憶——九位核心隊員形成人才資源庫，串接商務資源，一起合作做大事。你會不會是下一個？",
+   "url": "https://event.bymyway.com/curated/real-ai-core9/",
+   "repoUrl": "https://github.com/Coach1973/real-ai-core9",
+   "repo": "real-ai-core9",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/real-ai-core9",
+    "event.bymyway.com/curated/real-ai-core9",
+    "event.bymyway.com/real-ai-core9",
+    "real-ai-core9.bymyway.com",
+    "real-ai-core9.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-25",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peng-yijia",
    "name": "彭益家｜商務合作夥伴・大台南南區",
    "desc": "彭益家，商務合作夥伴，大台南南區。",
@@ -89,6 +158,29 @@
    "cat": "教練個人創作",
    "updated": "2026-12-25",
    "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "peipei-pc-ai",
+   "name": "peipei-pc-ai",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-pc-ai",
+   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
+   "repo": "peipei-pc-ai",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-pc-ai",
+    "event.bymyway.com/curated/peipei-pc-ai",
+    "event.bymyway.com/peipei-pc-ai",
+    "peipei-pc-ai.bymyway.com",
+    "peipei-pc-ai.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-25",
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -321,6 +413,29 @@
     "coach1973.github.io/chen-jialing",
     "event.bymyway.com/chen-jialing",
     "event.bymyway.com/curated/chen-jialing"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-25",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "chen-guo-zhang",
+   "name": "陳國彰 Jerry Chen｜數位轉型與系統思考",
+   "desc": "陳國彰 Jerry Chen，精誠資訊數位化轉型規劃服務處資深處長，逾二十年企業電子化與系統整合經驗，淡江大學第 12 屆卓越校友，系統思考著作共同作者。",
+   "url": "https://event.bymyway.com/curated/chen-guo-zhang/",
+   "repoUrl": "https://github.com/Coach1973/chen-guo-zhang",
+   "repo": "chen-guo-zhang",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "chen-guo-zhang.bymyway.com",
+    "chen-guo-zhang.netlify.app",
+    "coach1973.github.io/chen-guo-zhang",
+    "event.bymyway.com/chen-guo-zhang",
+    "event.bymyway.com/curated/chen-guo-zhang"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-25",
@@ -678,29 +793,6 @@
    "aliases": []
   },
   {
-   "id": "tina-yin",
-   "name": "殷嬿婷 Tina Yin｜莫象文集創辦人・品牌顧問",
-   "desc": "殷嬿婷 Tina Yin，莫象文集創辦人、品牌顧問。17 年品牌與廣告資歷，300+ 品牌實戰案例，以文學語言發掘品牌故事。",
-   "url": "https://event.bymyway.com/curated/tina-yin/",
-   "repoUrl": "https://github.com/Coach1973/tina-yin",
-   "repo": "tina-yin",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tina-yin",
-    "event.bymyway.com/curated/tina-yin",
-    "event.bymyway.com/tina-yin",
-    "tina-yin.bymyway.com",
-    "tina-yin.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "talent-match",
    "name": "人才資源合作邀請｜市場這麼大，唯有合作拿得下",
    "desc": "188 位人才收錄、81 位核心隊員與顧問師天團、400 多則 YouTube 見證。勾選你欣賞、想合作、想認識的人，組一支屬於你的合作隊伍。",
@@ -715,29 +807,6 @@
     "event.bymyway.com/talent-match",
     "talent-match.bymyway.com",
     "talent-match.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "skyteam",
-   "name": "人才軍火庫顧問師天團",
-   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
-   "url": "https://event.bymyway.com/curated/skyteam/",
-   "repoUrl": "https://github.com/Coach1973/skyteam",
-   "repo": "skyteam",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/skyteam",
-    "event.bymyway.com/curated/skyteam",
-    "event.bymyway.com/skyteam",
-    "skyteam.bymyway.com",
-    "skyteam.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -813,29 +882,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-24",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "peipei-pc-ai",
-   "name": "peipei-pc-ai",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-pc-ai",
-   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
-   "repo": "peipei-pc-ai",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-pc-ai",
-    "event.bymyway.com/curated/peipei-pc-ai",
-    "event.bymyway.com/peipei-pc-ai",
-    "peipei-pc-ai.bymyway.com",
-    "peipei-pc-ai.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-24",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -1557,29 +1603,6 @@
     "event.bymyway.com/wu-you-jing",
     "wu-you-jing.bymyway.com",
     "wu-you-jing.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-22",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "real-ai-core9",
-   "name": "真 AI 核心隊員｜九位專家的人才資源庫",
-   "desc": "連啓佑、邱裕榮、顧瀚鈞、鄒昆廷、凌榆舜、林家旭、孫林宏証、李中閔、楊豐憶——九位核心隊員形成人才資源庫，串接商務資源，一起合作做大事。你會不會是下一個？",
-   "url": "https://event.bymyway.com/curated/real-ai-core9/",
-   "repoUrl": "https://github.com/Coach1973/real-ai-core9",
-   "repo": "real-ai-core9",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/real-ai-core9",
-    "event.bymyway.com/curated/real-ai-core9",
-    "event.bymyway.com/real-ai-core9",
-    "real-ai-core9.bymyway.com",
-    "real-ai-core9.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-22",
@@ -12591,5 +12614,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-25T03:51:22Z"
+ "generated": "2026-12-25T07:27:11Z"
 }
