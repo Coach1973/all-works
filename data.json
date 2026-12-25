@@ -2,6 +2,194 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "yijing-ai-backup",
+   "name": "yijing-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/yijing-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/yijing-ai-backup",
+   "repo": "yijing-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/yijing-ai-backup",
+    "event.bymyway.com/curated/yijing-ai-backup",
+    "event.bymyway.com/yijing-ai-backup",
+    "yijing-ai-backup.bymyway.com",
+    "yijing-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-25",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "peipei-ai-backup",
+   "name": "peipei-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
+   "repo": "peipei-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-ai-backup",
+    "event.bymyway.com/curated/peipei-ai-backup",
+    "event.bymyway.com/peipei-ai-backup",
+    "peipei-ai-backup.bymyway.com",
+    "peipei-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-25",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "mac-openclaw-workflows",
+   "name": "mac-openclaw-workflows",
+   "desc": "",
+   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repo": "mac-openclaw-workflows",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/mac-openclaw-workflows",
+    "event.bymyway.com/curated/mac-openclaw-workflows",
+    "event.bymyway.com/mac-openclaw-workflows",
+    "mac-openclaw-workflows.bymyway.com",
+    "mac-openclaw-workflows.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-25",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "event-partner-join",
+   "name": "活動講師／工作人員／贊助廠商資料登錄｜填一次，製作你的專屬資料",
+   "desc": "活動講師、工作人員、贊助廠商都可填：花 5 分鐘登錄資料，製作你的專屬介紹頁與活動資料。",
+   "url": "https://event.bymyway.com/curated/event-partner-join/",
+   "repoUrl": "https://github.com/Coach1973/event-partner-join",
+   "repo": "event-partner-join",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/event-partner-join",
+    "event-partner-join.bymyway.com",
+    "event-partner-join.netlify.app",
+    "event.bymyway.com/curated/event-partner-join",
+    "event.bymyway.com/event-partner-join"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-25",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "dashu-qishilu",
+   "name": "大樹學法啟示錄｜學到哪一段，就記下哪一段",
+   "desc": "大樹教練的學法筆記：學到哪一段法，就記下哪一段。第一則「正念闖關」——正法是絕對嚴肅的，現在就得靠你正念闖關了。",
+   "url": "https://event.bymyway.com/curated/dashu-qishilu/",
+   "repoUrl": "https://github.com/Coach1973/dashu-qishilu",
+   "repo": "dashu-qishilu",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-qishilu",
+    "dashu-qishilu.bymyway.com",
+    "dashu-qishilu.netlify.app",
+    "event.bymyway.com/curated/dashu-qishilu",
+    "event.bymyway.com/dashu-qishilu"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-25",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "dashu-coach-ai-lessons",
+   "name": "dashu-coach-ai-lessons",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repo": "dashu-coach-ai-lessons",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-coach-ai-lessons",
+    "dashu-coach-ai-lessons.bymyway.com",
+    "dashu-coach-ai-lessons.netlify.app",
+    "event.bymyway.com/curated/dashu-coach-ai-lessons",
+    "event.bymyway.com/dashu-coach-ai-lessons"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-25",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "dashu-christmas",
+   "name": "聖誕驚喜｜大樹教練的 3D 聖誕賀卡",
+   "desc": "一份可以傳下去的 3D 聖誕賀卡：點星星、開禮物，再加上你的名字傳給下一位朋友。",
+   "url": "https://event.bymyway.com/curated/dashu-christmas/",
+   "repoUrl": "https://github.com/Coach1973/dashu-christmas",
+   "repo": "dashu-christmas",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-christmas",
+    "dashu-christmas.bymyway.com",
+    "dashu-christmas.netlify.app",
+    "event.bymyway.com/curated/dashu-christmas",
+    "event.bymyway.com/dashu-christmas"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-25",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "coach888",
+   "name": "大樹AI作品總覽（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/coach888/",
+   "repoUrl": "https://github.com/Coach1973/coach888",
+   "repo": "coach888",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coach888",
+    "coach888.bymyway.com",
+    "coach888.netlify.app",
+    "event.bymyway.com/coach888",
+    "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-25",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zhuang-zheng-chuan",
    "name": "莊政川｜商業電工",
    "desc": "莊政川，商業電工。店面、辦公室與營業場所的用電大小事，先把電路想清楚，再動手。",
@@ -89,29 +277,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-24",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "yijing-ai-backup",
-   "name": "yijing-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/yijing-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/yijing-ai-backup",
-   "repo": "yijing-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/yijing-ai-backup",
-    "event.bymyway.com/curated/yijing-ai-backup",
-    "event.bymyway.com/yijing-ai-backup",
-    "yijing-ai-backup.bymyway.com",
-    "yijing-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-24",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -248,6 +413,52 @@
     "event.bymyway.com/wu-ya-ping",
     "wu-ya-ping.bymyway.com",
     "wu-ya-ping.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "wu-mei-xuan",
+   "name": "吳玫萱｜美仙說財，富傳千載",
+   "desc": "吳玫萱，智匯保經。專業風險規劃、財務規劃、產險服務、車禍調解理賠。美仙說財，富傳千載。",
+   "url": "https://event.bymyway.com/curated/wu-mei-xuan/",
+   "repoUrl": "https://github.com/Coach1973/wu-mei-xuan",
+   "repo": "wu-mei-xuan",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-mei-xuan",
+    "event.bymyway.com/curated/wu-mei-xuan",
+    "event.bymyway.com/wu-mei-xuan",
+    "wu-mei-xuan.bymyway.com",
+    "wu-mei-xuan.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "wang-tong",
+   "name": "王彤 Tom｜政府補助 × AI 落地陪跑",
+   "desc": "王彤 Tom，雲智永續發展顧問專案經理。協助近百間中小企業參與政府補助計畫，把企業需求轉譯為 Prompt 與 AI 工具 SOP，陪品牌跨越數位落差。",
+   "url": "https://event.bymyway.com/curated/wang-tong/",
+   "repoUrl": "https://github.com/Coach1973/wang-tong",
+   "repo": "wang-tong",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wang-tong",
+    "event.bymyway.com/curated/wang-tong",
+    "event.bymyway.com/wang-tong",
+    "wang-tong.bymyway.com",
+    "wang-tong.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -397,121 +608,6 @@
    ]
   },
   {
-   "id": "reg:wu-mei-xuan",
-   "name": "吳玫萱｜美仙說財，富傳千載",
-   "desc": "吳玫萱，智匯保經。專業風險規劃、財務規劃、產險服務、車禍調解理賠。美仙說財，富傳千載。",
-   "url": "https://event.bymyway.com/curated/wu-mei-xuan/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/wu-mei-xuan",
-    "event.bymyway.com/curated/wu-mei-xuan",
-    "event.bymyway.com/wu-mei-xuan",
-    "wu-mei-xuan.bymyway.com",
-    "wu-mei-xuan.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "reg:wang-tong",
-   "name": "王彤 Tom｜政府補助 × AI 落地陪跑",
-   "desc": "王彤 Tom，雲智永續發展顧問專案經理。協助近百間中小企業參與政府補助計畫，把企業需求轉譯為 Prompt 與 AI 工具 SOP，陪品牌跨越數位落差。",
-   "url": "https://event.bymyway.com/curated/wang-tong/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/wang-tong",
-    "event.bymyway.com/curated/wang-tong",
-    "event.bymyway.com/wang-tong",
-    "wang-tong.bymyway.com",
-    "wang-tong.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "reg:peng-yijia",
-   "name": "彭益家｜真貴籌備會籌備會員・大台南南區",
-   "desc": "彭益家，BNI 真貴籌備會（Real Wealth Chapter）籌備會員，大台南南區。真貴籌備會籌備中，招募創始會員。",
-   "url": "https://event.bymyway.com/curated/peng-yijia/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peng-yijia",
-    "event.bymyway.com/curated/peng-yijia",
-    "event.bymyway.com/peng-yijia",
-    "peng-yijia.bymyway.com",
-    "peng-yijia.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "reg:ke-zong-you",
-   "name": "柯宗佑｜佑曄空調工程・家用冷氣安裝",
-   "desc": "柯宗佑，佑曄空調工程。家用冷氣場勘設計、安裝、移機、清潔保養、高空作業，服務台南、嘉義、高雄、屏東。冷氣安裝找宗佑，祖宗ㄟ保佑。",
-   "url": "https://event.bymyway.com/curated/ke-zong-you/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/ke-zong-you",
-    "event.bymyway.com/curated/ke-zong-you",
-    "event.bymyway.com/ke-zong-you",
-    "ke-zong-you.bymyway.com",
-    "ke-zong-you.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "reg:cai-pei-tong",
-   "name": "蔡姵彤｜溢節清潔・台南住宅清潔",
-   "desc": "蔡姵彤，溢節清潔，台南住宅清潔。每日 08:00–20:00，位在台南市南區夏林路。把家交回乾淨明亮的樣子。",
-   "url": "https://event.bymyway.com/curated/cai-pei-tong/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "cai-pei-tong.bymyway.com",
-    "cai-pei-tong.netlify.app",
-    "coach1973.github.io/cai-pei-tong",
-    "event.bymyway.com/cai-pei-tong",
-    "event.bymyway.com/curated/cai-pei-tong"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "referral-calculator",
    "name": "引薦計算機｜2027 個人目標換算",
    "desc": "引薦計算機：輸入營業額目標、每筆平均成交金額與成交率，馬上算出要完成幾件、需要多少引薦單、每週做幾次一對一。",
@@ -535,6 +631,29 @@
    "aliases": []
   },
   {
+   "id": "peng-yijia",
+   "name": "彭益家｜真貴籌備會籌備會員・大台南南區",
+   "desc": "彭益家，BNI 真貴籌備會（Real Wealth Chapter）籌備會員，大台南南區。真貴籌備會籌備中，招募創始會員。",
+   "url": "https://event.bymyway.com/curated/peng-yijia/",
+   "repoUrl": "https://github.com/Coach1973/peng-yijia",
+   "repo": "peng-yijia",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peng-yijia",
+    "event.bymyway.com/curated/peng-yijia",
+    "event.bymyway.com/peng-yijia",
+    "peng-yijia.bymyway.com",
+    "peng-yijia.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peipei-pc-ai",
    "name": "peipei-pc-ai",
    "desc": "",
@@ -549,29 +668,6 @@
     "event.bymyway.com/peipei-pc-ai",
     "peipei-pc-ai.bymyway.com",
     "peipei-pc-ai.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-24",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "peipei-ai-backup",
-   "name": "peipei-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
-   "repo": "peipei-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-ai-backup",
-    "event.bymyway.com/curated/peipei-ai-backup",
-    "event.bymyway.com/peipei-ai-backup",
-    "peipei-ai-backup.bymyway.com",
-    "peipei-ai-backup.netlify.app"
    ],
    "cat": "程式／內部倉庫",
    "updated": "2026-12-24",
@@ -622,29 +718,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-24",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "mac-openclaw-workflows",
-   "name": "mac-openclaw-workflows",
-   "desc": "",
-   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repo": "mac-openclaw-workflows",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/mac-openclaw-workflows",
-    "event.bymyway.com/curated/mac-openclaw-workflows",
-    "event.bymyway.com/mac-openclaw-workflows",
-    "mac-openclaw-workflows.bymyway.com",
-    "mac-openclaw-workflows.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-24",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -733,6 +806,29 @@
     "event.bymyway.com/lian-hao-yu",
     "lian-hao-yu.bymyway.com",
     "lian-hao-yu.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "ke-zong-you",
+   "name": "柯宗佑｜佑曄空調工程・家用冷氣安裝",
+   "desc": "柯宗佑，佑曄空調工程。家用冷氣場勘設計、安裝、移機、清潔保養、高空作業，服務台南、嘉義、高雄、屏東。冷氣安裝找宗佑，祖宗ㄟ保佑。",
+   "url": "https://event.bymyway.com/curated/ke-zong-you/",
+   "repoUrl": "https://github.com/Coach1973/ke-zong-you",
+   "repo": "ke-zong-you",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/ke-zong-you",
+    "event.bymyway.com/curated/ke-zong-you",
+    "event.bymyway.com/ke-zong-you",
+    "ke-zong-you.bymyway.com",
+    "ke-zong-you.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -841,79 +937,6 @@
    ]
   },
   {
-   "id": "dashu-qishilu",
-   "name": "大樹學法啟示錄｜學到哪一段，就記下哪一段",
-   "desc": "大樹教練的學法筆記：學到哪一段法，就記下哪一段。第一則「正念闖關」——正法是絕對嚴肅的，現在就得靠你正念闖關了。",
-   "url": "https://event.bymyway.com/curated/dashu-qishilu/",
-   "repoUrl": "https://github.com/Coach1973/dashu-qishilu",
-   "repo": "dashu-qishilu",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-qishilu",
-    "dashu-qishilu.bymyway.com",
-    "dashu-qishilu.netlify.app",
-    "event.bymyway.com/curated/dashu-qishilu",
-    "event.bymyway.com/dashu-qishilu"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
-   "id": "dashu-coach-ai-lessons",
-   "name": "dashu-coach-ai-lessons",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repo": "dashu-coach-ai-lessons",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-coach-ai-lessons",
-    "dashu-coach-ai-lessons.bymyway.com",
-    "dashu-coach-ai-lessons.netlify.app",
-    "event.bymyway.com/curated/dashu-coach-ai-lessons",
-    "event.bymyway.com/dashu-coach-ai-lessons"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-24",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "dashu-christmas",
-   "name": "聖誕驚喜｜大樹教練的 3D 聖誕賀卡",
-   "desc": "一份可以傳下去的 3D 聖誕賀卡：點星星、開禮物，再加上你的名字傳給下一位朋友。",
-   "url": "https://event.bymyway.com/curated/dashu-christmas/",
-   "repoUrl": "https://github.com/Coach1973/dashu-christmas",
-   "repo": "dashu-christmas",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-christmas",
-    "dashu-christmas.bymyway.com",
-    "dashu-christmas.netlify.app",
-    "event.bymyway.com/curated/dashu-christmas",
-    "event.bymyway.com/dashu-christmas"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "coachwu",
    "name": "大樹教練 吳大樹｜有效溝通，就是無價之寶",
    "desc": "投入培訓業 27 年、超過 6,000 場演講。大樹教育顧問創辦人、海餅乾俱樂部創辦人、AI 百人導師團隊發起人、BNI 大台南南區執行董事。",
@@ -940,29 +963,6 @@
    ]
   },
   {
-   "id": "coach888",
-   "name": "大樹AI作品總覽（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/coach888/",
-   "repoUrl": "https://github.com/Coach1973/coach888",
-   "repo": "coach888",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/coach888",
-    "coach888.bymyway.com",
-    "coach888.netlify.app",
-    "event.bymyway.com/coach888",
-    "event.bymyway.com/curated/coach888"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-24",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "claire-zhengui",
    "name": "Claire｜真貴籌備會籌備會員",
    "desc": "Claire，BNI 大台南南區真貴籌備會籌備會員。在籌備中的分會裡，和一群認真的夥伴一起，把信任做成生意。",
@@ -977,6 +977,29 @@
     "coach1973.github.io/claire-zhengui",
     "event.bymyway.com/claire-zhengui",
     "event.bymyway.com/curated/claire-zhengui"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-24",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "cai-pei-tong",
+   "name": "蔡姵彤｜溢節清潔・台南住宅清潔",
+   "desc": "蔡姵彤，溢節清潔，台南住宅清潔。每日 08:00–20:00，位在台南市南區夏林路。把家交回乾淨明亮的樣子。",
+   "url": "https://event.bymyway.com/curated/cai-pei-tong/",
+   "repoUrl": "https://github.com/Coach1973/cai-pei-tong",
+   "repo": "cai-pei-tong",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "cai-pei-tong.bymyway.com",
+    "cai-pei-tong.netlify.app",
+    "coach1973.github.io/cai-pei-tong",
+    "event.bymyway.com/cai-pei-tong",
+    "event.bymyway.com/curated/cai-pei-tong"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -12545,5 +12568,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-24T14:55:25Z"
+ "generated": "2026-12-25T02:26:48Z"
 }
