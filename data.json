@@ -238,6 +238,29 @@
    "aliases": []
   },
   {
+   "id": "rs-demo",
+   "name": "反向技能書示範",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/rs-demo/",
+   "repoUrl": "https://github.com/Coach1973/rs-demo",
+   "repo": "rs-demo",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/rs-demo",
+    "event.bymyway.com/curated/rs-demo",
+    "event.bymyway.com/rs-demo",
+    "rs-demo.bymyway.com",
+    "rs-demo.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-26",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peipei-pc-ai",
    "name": "peipei-pc-ai",
    "desc": "",
@@ -354,8 +377,8 @@
   },
   {
    "id": "lee-chungmin",
-   "name": "李中閔｜港都的主持人、AI 影音講師與商圈推手",
-   "desc": "李中閔：高雄市網紅部落客聯盟協會成立大會主持人、社團法人高雄市職能發展協會常務理事、AI 數位培力講師、長明商圈總幹事、AI 影音房仲。",
+   "name": "李中閔｜AI 影視應用暨企業整合行銷顧問",
+   "desc": "李中閔：AI夢影工坊創辦人、AI 影視應用暨企業整合行銷顧問，長期深耕房地產服務、企業經營、AI科技應用、數位行銷及人才教育培訓。",
    "url": "https://event.bymyway.com/curated/lee-chungmin/",
    "repoUrl": "https://github.com/Coach1973/lee-chungmin",
    "repo": "lee-chungmin",
@@ -373,9 +396,7 @@
    "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
-   "aliases": [
-    "港主持人"
-   ]
+   "aliases": []
   },
   {
    "id": "infinite-game",
@@ -588,6 +609,31 @@
    "aliases": []
   },
   {
+   "id": "bigtree-web-guide",
+   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "url": "https://coach1973.github.io/bigtree-web-guide/",
+   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
+   "repo": "bigtree-web-guide",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "bigtree-web-guide.bymyway.com",
+    "bigtree-web-guide.netlify.app",
+    "coach1973.github.io/bigtree-web-guide",
+    "event.bymyway.com/bigtree-web-guide",
+    "event.bymyway.com/curated/bigtree-web-guide"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-26",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "art-lab",
    "name": "林丁禾 Lin Ding-He｜藝術孵化實驗室 創辦人",
    "desc": "",
@@ -671,29 +717,6 @@
     "event.bymyway.com/taipeiema1017",
     "taipeiema1017.bymyway.com",
     "taipeiema1017.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-25",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "rs-demo",
-   "name": "反向技能書 14 招示範",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/rs-demo/",
-   "repoUrl": "https://github.com/Coach1973/rs-demo",
-   "repo": "rs-demo",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/rs-demo",
-    "event.bymyway.com/curated/rs-demo",
-    "event.bymyway.com/rs-demo",
-    "rs-demo.bymyway.com",
-    "rs-demo.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-25",
@@ -4041,31 +4064,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "bigtree-web-guide",
-   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "url": "https://coach1973.github.io/bigtree-web-guide/",
-   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
-   "repo": "bigtree-web-guide",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "bigtree-web-guide.bymyway.com",
-    "bigtree-web-guide.netlify.app",
-    "coach1973.github.io/bigtree-web-guide",
-    "event.bymyway.com/bigtree-web-guide",
-    "event.bymyway.com/curated/bigtree-web-guide"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-18",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "zhenhaisheng-guests",
@@ -12797,5 +12795,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-26T13:09:32Z"
+ "generated": "2026-12-26T13:58:17Z"
 }
