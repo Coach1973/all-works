@@ -50,6 +50,54 @@
    ]
   },
   {
+   "id": "wu-jinchang",
+   "name": "吳錦昌董事長｜順發電腦創辦人・用消費改變世界",
+   "desc": "順發電腦創辦人暨董事長吳錦昌。2010 年起承諾捐出淨利 20%，17 年累積捐款 3 億 3,016 萬元；Run for Future 公益路跑發起人。",
+   "url": "https://event.bymyway.com/curated/wu-jinchang/",
+   "repoUrl": "https://github.com/Coach1973/wu-jinchang",
+   "repo": "wu-jinchang",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-jinchang",
+    "event.bymyway.com/curated/wu-jinchang",
+    "event.bymyway.com/wu-jinchang",
+    "wu-jinchang.bymyway.com",
+    "wu-jinchang.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-26",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "吳董事長"
+   ]
+  },
+  {
+   "id": "wang-tong",
+   "name": "王彤 Tom｜政府補助 × AI 落地陪跑",
+   "desc": "王彤 Tom，雲智永續發展顧問專案經理。協助近百間中小企業參與政府補助計畫，把企業需求轉譯為 Prompt 與 AI 工具 SOP，陪品牌跨越數位落差。",
+   "url": "https://event.bymyway.com/curated/wang-tong/",
+   "repoUrl": "https://github.com/Coach1973/wang-tong",
+   "repo": "wang-tong",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wang-tong",
+    "event.bymyway.com/curated/wang-tong",
+    "event.bymyway.com/wang-tong",
+    "wang-tong.bymyway.com",
+    "wang-tong.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-26",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "talent-match-1225",
    "name": "市場那麼大，唯有合作拿得下｜人才軍火庫・顧問師天團 1225",
    "desc": "你有才華，我有資源。175 位人才軍火庫、顧問師天團、477 則 YouTube 真人見證。10 秒一鍵 AI 媒合，秒出你的專屬資源圖。明亮暖陽二合一正式版。",
@@ -70,6 +118,29 @@
    "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "social-club",
+   "name": "真公益・企業家俱樂部｜參與，就是公益",
+   "desc": "真公益企業家俱樂部：公益不一定要很花錢，參與就是公益。以順發電腦 17 年「消費做公益」為示範，邀請企業家一起把好事做大。",
+   "url": "https://event.bymyway.com/curated/social-club/",
+   "repoUrl": "https://github.com/Coach1973/social-club",
+   "repo": "social-club",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/social-club",
+    "event.bymyway.com/curated/social-club",
+    "event.bymyway.com/social-club",
+    "social-club.bymyway.com",
+    "social-club.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-26",
+   "inRegistry": true,
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -98,6 +169,52 @@
    ]
   },
   {
+   "id": "skyteam",
+   "name": "人才軍火庫顧問師天團",
+   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
+   "url": "https://event.bymyway.com/curated/skyteam/",
+   "repoUrl": "https://github.com/Coach1973/skyteam",
+   "repo": "skyteam",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/skyteam",
+    "event.bymyway.com/curated/skyteam",
+    "event.bymyway.com/skyteam",
+    "skyteam.bymyway.com",
+    "skyteam.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-26",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "runforfuture",
+   "name": "Run for Future 2027｜成為 100 家共同發起人之一",
+   "desc": "2027.04.18 第五屆順發×港都公益路跑。聯合公益・運動幸福——一家公司可以做公益，100 家公司可以改變世界。誠邀企業、社團、協會成為 100 家共同發起人。",
+   "url": "https://event.bymyway.com/curated/runforfuture/",
+   "repoUrl": "https://github.com/Coach1973/runforfuture",
+   "repo": "runforfuture",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/runforfuture",
+    "event.bymyway.com/curated/runforfuture",
+    "event.bymyway.com/runforfuture",
+    "runforfuture.bymyway.com",
+    "runforfuture.netlify.app"
+   ],
+   "cat": "策展・育",
+   "updated": "2026-12-26",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "rueihungma",
    "name": "店面戰神小馬哥 馬瑞鴻｜33 年，我在街頭幫夢想找一個門牌",
    "desc": "馬瑞鴻（Alain Ma），店面戰神小馬哥。33 年店面租賃買賣經驗，專營百貨商圈、連鎖品牌展店、醫美診所與黃金店面規劃。",
@@ -118,6 +235,29 @@
    "inRegistry": true,
    "delisted": true,
    "unlistedAt": "2026-12-21 21:30",
+   "aliases": []
+  },
+  {
+   "id": "peipei-pc-ai",
+   "name": "peipei-pc-ai",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-pc-ai",
+   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
+   "repo": "peipei-pc-ai",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-pc-ai",
+    "event.bymyway.com/curated/peipei-pc-ai",
+    "event.bymyway.com/peipei-pc-ai",
+    "peipei-pc-ai.bymyway.com",
+    "peipei-pc-ai.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-26",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
    "aliases": []
   },
   {
@@ -213,6 +353,54 @@
    "aliases": []
   },
   {
+   "id": "lee-chungmin",
+   "name": "李中閔｜港都的主持人、AI 影音講師與商圈推手",
+   "desc": "李中閔：高雄市網紅部落客聯盟協會成立大會主持人、社團法人高雄市職能發展協會常務理事、AI 數位培力講師、長明商圈總幹事、AI 影音房仲。",
+   "url": "https://event.bymyway.com/curated/lee-chungmin/",
+   "repoUrl": "https://github.com/Coach1973/lee-chungmin",
+   "repo": "lee-chungmin",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lee-chungmin",
+    "event.bymyway.com/curated/lee-chungmin",
+    "event.bymyway.com/lee-chungmin",
+    "lee-chungmin.bymyway.com",
+    "lee-chungmin.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-26",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "港主持人"
+   ]
+  },
+  {
+   "id": "infinite-game",
+   "name": "無限賽局 — 市場那麼大，唯有合作拿得下",
+   "desc": "有限遊戲以取勝為目的，無限賽局以延續為目的。互動體驗下棋與跳舞、邊界實驗室、賽局體質診斷與宣言產生器。",
+   "url": "https://event.bymyway.com/curated/infinite-game/",
+   "repoUrl": "https://github.com/Coach1973/infinite-game",
+   "repo": "infinite-game",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/infinite-game",
+    "event.bymyway.com/curated/infinite-game",
+    "event.bymyway.com/infinite-game",
+    "infinite-game.bymyway.com",
+    "infinite-game.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-26",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "huang-chao-qin",
    "name": "黃朝琴｜鈦神奇・以登企業執行長",
    "desc": "黃朝琴，以登企業有限公司執行長，三十多年機械設計製造經驗，開發鈦合金按摩用具「鈦神奇」與「琳鉑石」，工廠直營、台灣專利，活動講師。",
@@ -234,6 +422,31 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "go",
+   "name": "大樹入口",
+   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
+   "url": "https://event.bymyway.com/curated/go/",
+   "repoUrl": "https://github.com/Coach1973/go",
+   "repo": "go",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/go",
+    "event.bymyway.com/curated/go",
+    "event.bymyway.com/go",
+    "go.bymyway.com",
+    "go.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-26",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
   },
   {
    "id": "gara-joseph-cloth",
@@ -305,6 +518,29 @@
    "aliases": []
   },
   {
+   "id": "coach888",
+   "name": "大樹AI作品總覽（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/coach888/",
+   "repoUrl": "https://github.com/Coach1973/coach888",
+   "repo": "coach888",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coach888",
+    "coach888.bymyway.com",
+    "coach888.netlify.app",
+    "event.bymyway.com/coach888",
+    "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-26",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "chen-qiannuo",
    "name": "陳芊諾（思安）｜政府標案帶路人・紫銨整合行銷創辦人",
    "desc": "陳芊諾（思安），20年政府標案實戰經驗，紫銨整合行銷有限公司創辦人兼負責人、QBid標案軍師共同創辦人。選案、寫案、評選簡報到履約驗收，一路帶你走。",
@@ -352,6 +588,52 @@
    "aliases": []
   },
   {
+   "id": "art-lab",
+   "name": "林丁禾 Lin Ding-He｜藝術孵化實驗室 創辦人",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/art-lab/",
+   "repoUrl": "https://github.com/Coach1973/art-lab",
+   "repo": "art-lab",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "art-lab.bymyway.com",
+    "art-lab.netlify.app",
+    "coach1973.github.io/art-lab",
+    "event.bymyway.com/art-lab",
+    "event.bymyway.com/curated/art-lab"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-26",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "all-works",
+   "name": "完整作品一覽（教練自用清單，noindex）",
+   "desc": "完整作品一覽（教練自用清單，noindex）",
+   "url": "https://coach1973.github.io/all-works/",
+   "repoUrl": "https://github.com/Coach1973/all-works",
+   "repo": "all-works",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "all-works.bymyway.com",
+    "all-works.netlify.app",
+    "coach1973.github.io/all-works",
+    "event.bymyway.com/all-works",
+    "event.bymyway.com/curated/all-works"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-26",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "tina-yin",
    "name": "殷嬿婷 Tina Yin｜莫象文集創辦人・品牌顧問",
    "desc": "殷嬿婷 Tina Yin，莫象文集創辦人、品牌顧問。17 年品牌與廣告資歷，300+ 品牌實戰案例，以文學語言發掘品牌故事。",
@@ -389,29 +671,6 @@
     "event.bymyway.com/taipeiema1017",
     "taipeiema1017.bymyway.com",
     "taipeiema1017.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-25",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "skyteam",
-   "name": "人才軍火庫顧問師天團",
-   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
-   "url": "https://event.bymyway.com/curated/skyteam/",
-   "repoUrl": "https://github.com/Coach1973/skyteam",
-   "repo": "skyteam",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/skyteam",
-    "event.bymyway.com/curated/skyteam",
-    "event.bymyway.com/skyteam",
-    "skyteam.bymyway.com",
-    "skyteam.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-25",
@@ -538,29 +797,6 @@
    "aliases": []
   },
   {
-   "id": "peipei-pc-ai",
-   "name": "peipei-pc-ai",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-pc-ai",
-   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
-   "repo": "peipei-pc-ai",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-pc-ai",
-    "event.bymyway.com/curated/peipei-pc-ai",
-    "event.bymyway.com/peipei-pc-ai",
-    "peipei-pc-ai.bymyway.com",
-    "peipei-pc-ai.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-25",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "my-tools",
    "name": "大樹的常用查詢網站（個人專用）",
    "desc": "",
@@ -657,31 +893,6 @@
    "aliases": []
   },
   {
-   "id": "go",
-   "name": "大樹入口",
-   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
-   "url": "https://event.bymyway.com/curated/go/",
-   "repoUrl": "https://github.com/Coach1973/go",
-   "repo": "go",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/go",
-    "event.bymyway.com/curated/go",
-    "event.bymyway.com/go",
-    "go.bymyway.com",
-    "go.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-25",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "falun-dafa-books",
    "name": "法輪大法・比學比修",
    "desc": "",
@@ -753,29 +964,6 @@
    ]
   },
   {
-   "id": "coach888",
-   "name": "大樹AI作品總覽（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/coach888/",
-   "repoUrl": "https://github.com/Coach1973/coach888",
-   "repo": "coach888",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/coach888",
-    "coach888.bymyway.com",
-    "coach888.netlify.app",
-    "event.bymyway.com/coach888",
-    "event.bymyway.com/curated/coach888"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-25",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "chen-jialing",
    "name": "陳佳伶｜好本事教育主理人・用創意、設計與 AI 放大你的本事",
    "desc": "陳佳伶，社群小編、好本事教育主理人。用創意、設計與 AI 放大你的本事，幫助有專業、有理念的個人、教育講師及品牌經營者，讓價值被更多人看見。",
@@ -817,29 +1005,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-25",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "all-works",
-   "name": "完整作品一覽（教練自用清單，noindex）",
-   "desc": "完整作品一覽（教練自用清單，noindex）",
-   "url": "https://coach1973.github.io/all-works/",
-   "repoUrl": "https://github.com/Coach1973/all-works",
-   "repo": "all-works",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "all-works.bymyway.com",
-    "all-works.netlify.app",
-    "coach1973.github.io/all-works",
-    "event.bymyway.com/all-works",
-    "event.bymyway.com/curated/all-works"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-25",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -1066,29 +1231,6 @@
     "event.bymyway.com/wu-mei-xuan",
     "wu-mei-xuan.bymyway.com",
     "wu-mei-xuan.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "wang-tong",
-   "name": "王彤 Tom｜政府補助 × AI 落地陪跑",
-   "desc": "王彤 Tom，雲智永續發展顧問專案經理。協助近百間中小企業參與政府補助計畫，把企業需求轉譯為 Prompt 與 AI 工具 SOP，陪品牌跨越數位落差。",
-   "url": "https://event.bymyway.com/curated/wang-tong/",
-   "repoUrl": "https://github.com/Coach1973/wang-tong",
-   "repo": "wang-tong",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/wang-tong",
-    "event.bymyway.com/curated/wang-tong",
-    "event.bymyway.com/wang-tong",
-    "wang-tong.bymyway.com",
-    "wang-tong.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -3155,29 +3297,6 @@
    "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "social-club",
-   "name": "真公益・企業家俱樂部｜參與，就是公益",
-   "desc": "真公益企業家俱樂部：公益不一定要很花錢，參與就是公益。以順發電腦 17 年「消費做公益」為示範，邀請企業家一起把好事做大。",
-   "url": "https://event.bymyway.com/curated/social-club/",
-   "repoUrl": "https://github.com/Coach1973/social-club",
-   "repo": "social-club",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/social-club",
-    "event.bymyway.com/curated/social-club",
-    "event.bymyway.com/social-club",
-    "social-club.bymyway.com",
-    "social-club.netlify.app"
-   ],
-   "cat": "策展・樂",
-   "updated": "2026-12-19",
-   "inRegistry": true,
-   "delisted": true,
-   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -7095,26 +7214,25 @@
   },
   {
    "id": "yang-shang-ru",
-   "name": "楊尚儒 Shang-Ju Yang, D.M.A.｜小提琴・中提琴・弦樂團訓練｜台南",
-   "desc": "楊尚儒（Shang-Ju Yang, D.M.A.），小提琴與中提琴演奏者、弦樂教育者，現居台南。亞利桑那大學音樂藝術博士；曾任 Sierra Vista Symphony Orchestra 協理首席、藝曲愛樂管弦樂團首席（2012–2019）。專注於樂團組建、室內樂訓練與弦…",
-   "url": "https://event.bymyway.com/curated/yang-shang-ru/",
+   "name": "yang-shang-ru",
+   "desc": "",
+   "url": "https://github.com/Coach1973/yang-shang-ru",
    "repoUrl": "https://github.com/Coach1973/yang-shang-ru",
    "repo": "yang-shang-ru",
-   "private": false,
+   "private": true,
    "archived": false,
    "keys": [
     "coach1973.github.io/yang-shang-ru",
     "event.bymyway.com/curated/yang-shang-ru",
-    "event.bymyway.com/curated/yang-shang-ru-shang-juyangdma",
     "event.bymyway.com/yang-shang-ru",
     "yang-shang-ru.bymyway.com",
     "yang-shang-ru.netlify.app"
    ],
-   "cat": "策展・育",
+   "cat": "程式／內部倉庫",
    "updated": "2026-11-20",
-   "inRegistry": true,
-   "delisted": true,
-   "unlistedAt": "2026-11-14 19:46",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
    "aliases": []
   },
   {
@@ -7910,31 +8028,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "lee-chungmin",
-   "name": "李中閔｜港都的主持人、AI 影音講師與商圈推手",
-   "desc": "李中閔：高雄市網紅部落客聯盟協會成立大會主持人、社團法人高雄市職能發展協會常務理事、AI 數位培力講師、長明商圈總幹事、AI 影音房仲。",
-   "url": "https://event.bymyway.com/curated/lee-chungmin/",
-   "repoUrl": "https://github.com/Coach1973/lee-chungmin",
-   "repo": "lee-chungmin",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/lee-chungmin",
-    "event.bymyway.com/curated/lee-chungmin",
-    "event.bymyway.com/lee-chungmin",
-    "lee-chungmin.bymyway.com",
-    "lee-chungmin.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-19",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "港主持人"
-   ]
   },
   {
    "id": "lai-yaojia",
@@ -8850,12 +8943,12 @@
   },
   {
    "id": "wangyu",
-   "name": "王鈺｜新局藍圖 AI 商業架構師｜AI 獲客・銷售轉化・自動化・降本增效",
-   "desc": "王鈺｜新局藍圖，提供企業 AI 商業診斷、AI 獲客、銷售流程優化、自動化工作流及企業知識系統規劃。從實際問題出發，協助企業評估 AI 應用與工作效率改善機會。",
-   "url": "https://event.bymyway.com/curated/wangyu/",
+   "name": "wangyu",
+   "desc": "",
+   "url": "https://github.com/Coach1973/wangyu",
    "repoUrl": "https://github.com/Coach1973/wangyu",
    "repo": "wangyu",
-   "private": false,
+   "private": true,
    "archived": false,
    "keys": [
     "coach1973.github.io/wangyu",
@@ -8864,9 +8957,9 @@
     "wangyu.bymyway.com",
     "wangyu.netlify.app"
    ],
-   "cat": "教練個人創作",
+   "cat": "程式／內部倉庫",
    "updated": "2026-11-11",
-   "inRegistry": true,
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -8966,31 +9059,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "wu-jinchang",
-   "name": "吳錦昌董事長｜順發電腦創辦人・用消費改變世界",
-   "desc": "順發電腦創辦人暨董事長吳錦昌。2010 年起承諾捐出淨利 20%，17 年累積捐款 3 億 3,016 萬元；Run for Future 公益路跑發起人。",
-   "url": "https://event.bymyway.com/curated/wu-jinchang/",
-   "repoUrl": "https://github.com/Coach1973/wu-jinchang",
-   "repo": "wu-jinchang",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/wu-jinchang",
-    "event.bymyway.com/curated/wu-jinchang",
-    "event.bymyway.com/wu-jinchang",
-    "wu-jinchang.bymyway.com",
-    "wu-jinchang.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-06",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "吳董事長"
-   ]
   },
   {
    "id": "kang-pastor",
@@ -9967,29 +10035,6 @@
    ]
   },
   {
-   "id": "runforfuture",
-   "name": "Run for Future 2027｜成為 100 家共同發起人之一",
-   "desc": "2027.04.18 第五屆順發×港都公益路跑。聯合公益・運動幸福——一家公司可以做公益，100 家公司可以改變世界。誠邀企業、社團、協會成為 100 家共同發起人。",
-   "url": "https://event.bymyway.com/curated/runforfuture/",
-   "repoUrl": "https://github.com/Coach1973/runforfuture",
-   "repo": "runforfuture",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/runforfuture",
-    "event.bymyway.com/curated/runforfuture",
-    "event.bymyway.com/runforfuture",
-    "runforfuture.bymyway.com",
-    "runforfuture.netlify.app"
-   ],
-   "cat": "策展・育",
-   "updated": "2026-10-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "qiu-yurong",
    "name": "當 AI 遇上農業｜從媒體到使命的跨界行者 · 邱裕榮",
    "desc": "二十餘年財經媒體人邱裕榮，將採訪與 AI 技術帶回土地。四大跨界支柱、三階段落地路徑，以及一個關於價值觀、呼召與生命抉擇的計畫。",
@@ -10444,29 +10489,6 @@
     "coach1973.github.io/big-plan",
     "event.bymyway.com/big-plan",
     "event.bymyway.com/curated/big-plan"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-10-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "art-lab",
-   "name": "林丁禾 Lin Ding-He｜藝術孵化實驗室 創辦人",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/art-lab/",
-   "repoUrl": "https://github.com/Coach1973/art-lab",
-   "repo": "art-lab",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "art-lab.bymyway.com",
-    "art-lab.netlify.app",
-    "coach1973.github.io/art-lab",
-    "event.bymyway.com/art-lab",
-    "event.bymyway.com/curated/art-lab"
    ],
    "cat": "教練個人創作",
    "updated": "2026-10-24",
@@ -12775,5 +12797,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-26T07:07:22Z"
+ "generated": "2026-12-26T13:09:32Z"
 }
