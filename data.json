@@ -94,6 +94,29 @@
    "aliases": []
   },
   {
+   "id": "matt-yao",
+   "name": "麥特姚 Matt Yao｜Swee Vital 光療苑品牌主理人",
+   "desc": "麥特姚，Swee Vital 光療苑共同創辦人。在光療苑，用暖光與聲波，陪下班後腦袋還在加班的人慢下來。",
+   "url": "https://event.bymyway.com/curated/matt-yao/",
+   "repoUrl": "https://github.com/Coach1973/matt-yao",
+   "repo": "matt-yao",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/matt-yao",
+    "event.bymyway.com/curated/matt-yao",
+    "event.bymyway.com/matt-yao",
+    "matt-yao.bymyway.com",
+    "matt-yao.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-28",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "mac-openclaw-workflows",
    "name": "mac-openclaw-workflows",
    "desc": "",
@@ -12889,5 +12912,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-28T05:38:31Z"
+ "generated": "2026-12-28T08:15:26Z"
 }
