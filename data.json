@@ -25,6 +25,52 @@
    "aliases": []
   },
   {
+   "id": "wang-xiaomi-sandra",
+   "name": "王小咪 Sandra｜台南 AI 實體小聚主辦人・AI 實作者",
+   "desc": "王小咪（Sandra），台南 AI 實體小聚主辦人、Mii Lab 創辦人。14 年品牌行銷 PM，非工程背景，自學 AI 做出 50+ 件能動的作品。",
+   "url": "https://event.bymyway.com/curated/wang-xiaomi-sandra/",
+   "repoUrl": "https://github.com/Coach1973/wang-xiaomi-sandra",
+   "repo": "wang-xiaomi-sandra",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wang-xiaomi-sandra",
+    "event.bymyway.com/curated/wang-xiaomi-sandra",
+    "event.bymyway.com/wang-xiaomi-sandra",
+    "wang-xiaomi-sandra.bymyway.com",
+    "wang-xiaomi-sandra.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-28",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "rueihungma",
+   "name": "店面戰神小馬哥 馬瑞鴻｜33 年，我在街頭幫夢想找一個門牌",
+   "desc": "馬瑞鴻（Alain Ma），店面戰神小馬哥。33 年店面租賃買賣經驗，專營百貨商圈、連鎖品牌展店、醫美診所與黃金店面規劃。",
+   "url": "https://event.bymyway.com/curated/rueihungma/",
+   "repoUrl": "https://github.com/Coach1973/rueihungma",
+   "repo": "rueihungma",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/rueihungma",
+    "event.bymyway.com/curated/rueihungma",
+    "event.bymyway.com/rueihungma",
+    "rueihungma.bymyway.com",
+    "rueihungma.netlify.app"
+   ],
+   "cat": "策展・衣",
+   "updated": "2026-12-28",
+   "inRegistry": true,
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
+   "aliases": []
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -469,29 +515,6 @@
    "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "rueihungma",
-   "name": "店面戰神小馬哥 馬瑞鴻｜33 年，我在街頭幫夢想找一個門牌",
-   "desc": "馬瑞鴻（Alain Ma），店面戰神小馬哥。33 年店面租賃買賣經驗，專營百貨商圈、連鎖品牌展店、醫美診所與黃金店面規劃。",
-   "url": "https://event.bymyway.com/curated/rueihungma/",
-   "repoUrl": "https://github.com/Coach1973/rueihungma",
-   "repo": "rueihungma",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/rueihungma",
-    "event.bymyway.com/curated/rueihungma",
-    "event.bymyway.com/rueihungma",
-    "rueihungma.bymyway.com",
-    "rueihungma.netlify.app"
-   ],
-   "cat": "策展・衣",
-   "updated": "2026-12-26",
-   "inRegistry": true,
-   "delisted": true,
-   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -12843,5 +12866,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-28T02:55:22Z"
+ "generated": "2026-12-28T04:59:34Z"
 }
