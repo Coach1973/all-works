@@ -48,6 +48,29 @@
    "aliases": []
   },
   {
+   "id": "shuxinyi",
+   "name": "舒心儀｜躺著，讓循環動起來・台灣首創氣動按摩循環儀",
+   "desc": "舒心儀氣動按摩循環儀：小腿、大腿、臀部三段律動，躺著享受60分鐘被動運動。體驗、租賃、買斷與百工百業合作，全省服務。",
+   "url": "https://event.bymyway.com/curated/shuxinyi/",
+   "repoUrl": "https://github.com/Coach1973/shuxinyi",
+   "repo": "shuxinyi",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/shuxinyi",
+    "event.bymyway.com/curated/shuxinyi",
+    "event.bymyway.com/shuxinyi",
+    "shuxinyi.bymyway.com",
+    "shuxinyi.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-28",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "rueihungma",
    "name": "店面戰神小馬哥 馬瑞鴻｜33 年，我在街頭幫夢想找一個門牌",
    "desc": "馬瑞鴻（Alain Ma），店面戰神小馬哥。33 年店面租賃買賣經驗，專營百貨商圈、連鎖品牌展店、醫美診所與黃金店面規劃。",
@@ -12912,5 +12935,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-28T08:15:26Z"
+ "generated": "2026-12-28T13:11:57Z"
 }
