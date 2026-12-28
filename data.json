@@ -18,7 +18,193 @@
     "yijing-ai-backup.netlify.app"
    ],
    "cat": "程式／內部倉庫",
-   "updated": "2026-12-26",
+   "updated": "2026-12-28",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "peipei-ai-backup",
+   "name": "peipei-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
+   "repo": "peipei-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-ai-backup",
+    "event.bymyway.com/curated/peipei-ai-backup",
+    "event.bymyway.com/peipei-ai-backup",
+    "peipei-ai-backup.bymyway.com",
+    "peipei-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-28",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "mac-openclaw-workflows",
+   "name": "mac-openclaw-workflows",
+   "desc": "",
+   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repo": "mac-openclaw-workflows",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/mac-openclaw-workflows",
+    "event.bymyway.com/curated/mac-openclaw-workflows",
+    "event.bymyway.com/mac-openclaw-workflows",
+    "mac-openclaw-workflows.bymyway.com",
+    "mac-openclaw-workflows.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-28",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "lin-zhi-ming",
+   "name": "林志明｜豐玉聚德易學・姓名學與筆跡老師",
+   "desc": "林志明，豐玉聚德易學林老師。姓名學、筆跡、流年年運諮詢，並製作佛法、心想事成與每日開運小程式，陪你把心安下來、把日子過順。",
+   "url": "https://event.bymyway.com/curated/lin-zhi-ming/",
+   "repoUrl": "https://github.com/Coach1973/lin-zhi-ming",
+   "repo": "lin-zhi-ming",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lin-zhi-ming",
+    "event.bymyway.com/curated/lin-zhi-ming",
+    "event.bymyway.com/lin-zhi-ming",
+    "lin-zhi-ming.bymyway.com",
+    "lin-zhi-ming.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-28",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "go",
+   "name": "大樹入口",
+   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
+   "url": "https://event.bymyway.com/curated/go/",
+   "repoUrl": "https://github.com/Coach1973/go",
+   "repo": "go",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/go",
+    "event.bymyway.com/curated/go",
+    "event.bymyway.com/go",
+    "go.bymyway.com",
+    "go.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-28",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "dashu-qishilu",
+   "name": "學法啟示錄｜學到哪一段，就記下哪一段",
+   "desc": "每一位同修專屬的私密學法筆記：學到哪一段法，就記下哪一段。自動核對法輪大法官方出處、親筆定題與點悟、製作三句典雅牌卡，免註冊掃 QR Code 跨裝置永久同步。",
+   "url": "https://event.bymyway.com/curated/dashu-qishilu/",
+   "repoUrl": "https://github.com/Coach1973/dashu-qishilu",
+   "repo": "dashu-qishilu",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-qishilu",
+    "dashu-qishilu.bymyway.com",
+    "dashu-qishilu.netlify.app",
+    "event.bymyway.com/curated/dashu-qishilu",
+    "event.bymyway.com/dashu-qishilu"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-28",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "dashu-coach-ai-lessons",
+   "name": "dashu-coach-ai-lessons",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repo": "dashu-coach-ai-lessons",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-coach-ai-lessons",
+    "dashu-coach-ai-lessons.bymyway.com",
+    "dashu-coach-ai-lessons.netlify.app",
+    "event.bymyway.com/curated/dashu-coach-ai-lessons",
+    "event.bymyway.com/dashu-coach-ai-lessons"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-28",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "coach888",
+   "name": "大樹AI作品總覽（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/coach888/",
+   "repoUrl": "https://github.com/Coach1973/coach888",
+   "repo": "coach888",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coach888",
+    "coach888.bymyway.com",
+    "coach888.netlify.app",
+    "event.bymyway.com/coach888",
+    "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-28",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "tava-to-claude",
+   "name": "手機做網頁｜TAVA 交給 Claude",
+   "desc": "",
+   "url": "https://coach1973.github.io/tava-to-claude/",
+   "repoUrl": "https://github.com/Coach1973/tava-to-claude",
+   "repo": "tava-to-claude",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tava-to-claude",
+    "event.bymyway.com/curated/tava-to-claude",
+    "event.bymyway.com/tava-to-claude",
+    "tava-to-claude.bymyway.com",
+    "tava-to-claude.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-27",
    "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
@@ -51,8 +237,8 @@
   },
   {
    "id": "wu-jinchang",
-   "name": "吳錦昌董事長｜順發電腦創辦人・用消費改變世界",
-   "desc": "順發電腦創辦人暨董事長吳錦昌。2010 年起承諾捐出淨利 20%，17 年累積捐款 3 億 3,016 萬元；Run for Future 公益路跑發起人。",
+   "name": "吳錦昌董事長｜順發電腦・用消費改變世界",
+   "desc": "順發電腦董事長吳錦昌。2010 年起承諾捐出淨利 20%，17 年累積捐款 3 億 3,016 萬元；Run for Future 公益路跑發起人。",
    "url": "https://event.bymyway.com/curated/wu-jinchang/",
    "repoUrl": "https://github.com/Coach1973/wu-jinchang",
    "repo": "wu-jinchang",
@@ -73,6 +259,29 @@
    "aliases": [
     "吳董事長"
    ]
+  },
+  {
+   "id": "works-map",
+   "name": "大樹作品分類表",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/works-map/",
+   "repoUrl": "https://github.com/Coach1973/works-map",
+   "repo": "works-map",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/works-map",
+    "event.bymyway.com/curated/works-map",
+    "event.bymyway.com/works-map",
+    "works-map.bymyway.com",
+    "works-map.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-26",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "wang-tong",
@@ -98,6 +307,31 @@
    "aliases": []
   },
   {
+   "id": "vp-office-review",
+   "name": "大樹教練 AI 團隊協作架構《副總辦公室制》雲端架構師審議報告",
+   "desc": "大樹教練 AI 團隊協作架構《副總辦公室制》雲端架構師審議報告",
+   "url": "https://coach1973.github.io/vp-office-review/",
+   "repoUrl": "https://github.com/Coach1973/vp-office-review",
+   "repo": "vp-office-review",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/vp-office-review",
+    "event.bymyway.com/curated/vp-office-review",
+    "event.bymyway.com/vp-office-review",
+    "vp-office-review.bymyway.com",
+    "vp-office-review.netlify.app"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-26",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "talent-match-1225",
    "name": "市場那麼大，唯有合作拿得下｜人才軍火庫・顧問師天團 1225",
    "desc": "你有才華，我有資源。175 位人才軍火庫、顧問師天團、477 則 YouTube 真人見證。10 秒一鍵 AI 媒合，秒出你的專屬資源圖。明亮暖陽二合一正式版。",
@@ -112,6 +346,29 @@
     "event.bymyway.com/talent-match-1225",
     "talent-match-1225.bymyway.com",
     "talent-match-1225.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-26",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "talent-match",
+   "name": "人才資源合作邀請｜市場這麼大，唯有合作拿得下",
+   "desc": "188 位人才收錄、81 位核心隊員與顧問師天團、400 多則 YouTube 見證。勾選你欣賞、想合作、想認識的人，組一支屬於你的合作隊伍。",
+   "url": "https://event.bymyway.com/curated/talent-match/",
+   "repoUrl": "https://github.com/Coach1973/talent-match",
+   "repo": "talent-match",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/talent-match",
+    "event.bymyway.com/curated/talent-match",
+    "event.bymyway.com/talent-match",
+    "talent-match.bymyway.com",
+    "talent-match.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-26",
@@ -261,6 +518,29 @@
    "aliases": []
   },
   {
+   "id": "rongtree",
+   "name": "榮樹下｜邱裕榮與吳大樹談古論今聊家常",
+   "desc": "榮樹下 Podcast——邱裕榮與吳大樹在榕樹下專訪企業家與發明家。做對的事，自然把事做對；商業即公益，利他即商業。",
+   "url": "https://event.bymyway.com/curated/rongtree/",
+   "repoUrl": "https://github.com/Coach1973/rongtree",
+   "repo": "rongtree",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/rongtree",
+    "event.bymyway.com/curated/rongtree",
+    "event.bymyway.com/rongtree",
+    "rongtree.bymyway.com",
+    "rongtree.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-26",
+   "inRegistry": true,
+   "delisted": true,
+   "unlistedAt": "2026-12-21 21:30",
+   "aliases": []
+  },
+  {
    "id": "peipei-pc-ai",
    "name": "peipei-pc-ai",
    "desc": "",
@@ -275,52 +555,6 @@
     "event.bymyway.com/peipei-pc-ai",
     "peipei-pc-ai.bymyway.com",
     "peipei-pc-ai.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-26",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "peipei-ai-backup",
-   "name": "peipei-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
-   "repo": "peipei-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-ai-backup",
-    "event.bymyway.com/curated/peipei-ai-backup",
-    "event.bymyway.com/peipei-ai-backup",
-    "peipei-ai-backup.bymyway.com",
-    "peipei-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-26",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "mac-openclaw-workflows",
-   "name": "mac-openclaw-workflows",
-   "desc": "",
-   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repo": "mac-openclaw-workflows",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/mac-openclaw-workflows",
-    "event.bymyway.com/curated/mac-openclaw-workflows",
-    "event.bymyway.com/mac-openclaw-workflows",
-    "mac-openclaw-workflows.bymyway.com",
-    "mac-openclaw-workflows.netlify.app"
    ],
    "cat": "程式／內部倉庫",
    "updated": "2026-12-26",
@@ -401,7 +635,7 @@
   {
    "id": "infinite-game",
    "name": "無限賽局 — 市場那麼大，唯有合作拿得下",
-   "desc": "有限遊戲以取勝為目的，無限賽局以延續為目的。互動體驗下棋與跳舞、邊界實驗室、賽局體質診斷與宣言產生器。",
+   "desc": "有限遊戲以取勝為目的，無限賽局以延續為目的。互動體驗摔跤與社交的對比、邊界實驗室、賽局體質診斷與宣言產生器。",
    "url": "https://event.bymyway.com/curated/infinite-game/",
    "repoUrl": "https://github.com/Coach1973/infinite-game",
    "repo": "infinite-game",
@@ -445,31 +679,6 @@
    "aliases": []
   },
   {
-   "id": "go",
-   "name": "大樹入口",
-   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
-   "url": "https://event.bymyway.com/curated/go/",
-   "repoUrl": "https://github.com/Coach1973/go",
-   "repo": "go",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/go",
-    "event.bymyway.com/curated/go",
-    "event.bymyway.com/go",
-    "go.bymyway.com",
-    "go.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-26",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
    "id": "gara-joseph-cloth",
    "name": "約瑟布 GARA｜生命安全農業生態系・只租不賣月租 999",
    "desc": "約瑟布垂直滲透生態栽培，綠植車只租不賣押金18,888月租999，六大專業服務商平台、雙翼三層通路、1%股東治理，培訓班升級AI智能體。",
@@ -488,75 +697,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-26",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "dashu-qishilu",
-   "name": "學法啟示錄｜學到哪一段，就記下哪一段",
-   "desc": "每一位同修專屬的私密學法筆記：學到哪一段法，就記下哪一段。自動核對法輪大法官方出處、親筆定題與點悟、製作三句典雅牌卡，免註冊掃 QR Code 跨裝置永久同步。",
-   "url": "https://event.bymyway.com/curated/dashu-qishilu/",
-   "repoUrl": "https://github.com/Coach1973/dashu-qishilu",
-   "repo": "dashu-qishilu",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-qishilu",
-    "dashu-qishilu.bymyway.com",
-    "dashu-qishilu.netlify.app",
-    "event.bymyway.com/curated/dashu-qishilu",
-    "event.bymyway.com/dashu-qishilu"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-26",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "dashu-coach-ai-lessons",
-   "name": "dashu-coach-ai-lessons",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repo": "dashu-coach-ai-lessons",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-coach-ai-lessons",
-    "dashu-coach-ai-lessons.bymyway.com",
-    "dashu-coach-ai-lessons.netlify.app",
-    "event.bymyway.com/curated/dashu-coach-ai-lessons",
-    "event.bymyway.com/dashu-coach-ai-lessons"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-26",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "coach888",
-   "name": "大樹AI作品總覽（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/coach888/",
-   "repoUrl": "https://github.com/Coach1973/coach888",
-   "repo": "coach888",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/coach888",
-    "coach888.bymyway.com",
-    "coach888.netlify.app",
-    "event.bymyway.com/coach888",
-    "event.bymyway.com/curated/coach888"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-26",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -723,29 +863,6 @@
    "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "rongtree",
-   "name": "榮樹下｜邱裕榮與吳大樹談古論今聊家常",
-   "desc": "榮樹下 Podcast——邱裕榮與吳大樹在榕樹下專訪企業家與發明家。做對的事，自然把事做對；商業即公益，利他即商業。",
-   "url": "https://event.bymyway.com/curated/rongtree/",
-   "repoUrl": "https://github.com/Coach1973/rongtree",
-   "repo": "rongtree",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/rongtree",
-    "event.bymyway.com/curated/rongtree",
-    "event.bymyway.com/rongtree",
-    "rongtree.bymyway.com",
-    "rongtree.netlify.app"
-   ],
-   "cat": "策展・樂",
-   "updated": "2026-12-25",
-   "inRegistry": true,
-   "delisted": true,
-   "unlistedAt": "2026-12-21 21:30",
    "aliases": []
   },
   {
@@ -1277,29 +1394,6 @@
     "event.bymyway.com/wang-sheng-kai",
     "wang-sheng-kai.bymyway.com",
     "wang-sheng-kai.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "talent-match",
-   "name": "人才資源合作邀請｜市場這麼大，唯有合作拿得下",
-   "desc": "188 位人才收錄、81 位核心隊員與顧問師天團、400 多則 YouTube 見證。勾選你欣賞、想合作、想認識的人，組一支屬於你的合作隊伍。",
-   "url": "https://event.bymyway.com/curated/talent-match/",
-   "repoUrl": "https://github.com/Coach1973/talent-match",
-   "repo": "talent-match",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/talent-match",
-    "event.bymyway.com/curated/talent-match",
-    "event.bymyway.com/talent-match",
-    "talent-match.bymyway.com",
-    "talent-match.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-24",
@@ -2219,29 +2313,6 @@
    "inRegistry": true,
    "delisted": true,
    "unlistedAt": "2026-12-21 21:30",
-   "aliases": []
-  },
-  {
-   "id": "tava-to-claude",
-   "name": "手機做網頁｜TAVA 交給 Claude",
-   "desc": "",
-   "url": "https://coach1973.github.io/tava-to-claude/",
-   "repoUrl": "https://github.com/Coach1973/tava-to-claude",
-   "repo": "tava-to-claude",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/tava-to-claude",
-    "event.bymyway.com/curated/tava-to-claude",
-    "event.bymyway.com/tava-to-claude",
-    "tava-to-claude.bymyway.com",
-    "tava-to-claude.netlify.app"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-21",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
    "aliases": []
   },
   {
@@ -7138,29 +7209,6 @@
    "updated": "2026-11-22",
    "inRegistry": false,
    "delisted": true,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "works-map",
-   "name": "大樹作品分類表",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/works-map/",
-   "repoUrl": "https://github.com/Coach1973/works-map",
-   "repo": "works-map",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/works-map",
-    "event.bymyway.com/curated/works-map",
-    "event.bymyway.com/works-map",
-    "works-map.bymyway.com",
-    "works-map.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-11-21",
-   "inRegistry": true,
-   "delisted": false,
    "unlistedAt": "",
    "aliases": []
   },
@@ -12795,5 +12843,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-26T13:58:17Z"
+ "generated": "2026-12-28T02:55:22Z"
 }
