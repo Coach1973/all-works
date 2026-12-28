@@ -165,6 +165,29 @@
    ]
   },
   {
+   "id": "dong-jiajie",
+   "name": "董家婕（董娘）｜永旭保險經紀人資深副總・心存善念，生活更有力量",
+   "desc": "董家婕，朋友口中的董娘。永旭保險經紀人資深副總、投資型保單專業經理人，喬誠營業部。抗癌鬥士、1995生命線志工，高雄出發，守護每一個家庭。",
+   "url": "https://event.bymyway.com/curated/dong-jiajie/",
+   "repoUrl": "https://github.com/Coach1973/dong-jiajie",
+   "repo": "dong-jiajie",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dong-jiajie",
+    "dong-jiajie.bymyway.com",
+    "dong-jiajie.netlify.app",
+    "event.bymyway.com/curated/dong-jiajie",
+    "event.bymyway.com/dong-jiajie"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-28",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "dashu-qishilu",
    "name": "學法啟示錄｜學到哪一段，就記下哪一段",
    "desc": "每一位同修專屬的私密學法筆記：學到哪一段法，就記下哪一段。自動核對法輪大法官方出處、親筆定題與點悟、製作三句典雅牌卡，免註冊掃 QR Code 跨裝置永久同步。",
@@ -232,6 +255,31 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "bigtree-web-guide",
+   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "url": "https://coach1973.github.io/bigtree-web-guide/",
+   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
+   "repo": "bigtree-web-guide",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "bigtree-web-guide.bymyway.com",
+    "bigtree-web-guide.netlify.app",
+    "coach1973.github.io/bigtree-web-guide",
+    "event.bymyway.com/bigtree-web-guide",
+    "event.bymyway.com/curated/bigtree-web-guide"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-28",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
   },
   {
    "id": "tava-to-claude",
@@ -770,31 +818,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "bigtree-web-guide",
-   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "url": "https://coach1973.github.io/bigtree-web-guide/",
-   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
-   "repo": "bigtree-web-guide",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "bigtree-web-guide.bymyway.com",
-    "bigtree-web-guide.netlify.app",
-    "coach1973.github.io/bigtree-web-guide",
-    "event.bymyway.com/bigtree-web-guide",
-    "event.bymyway.com/curated/bigtree-web-guide"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-26",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "art-lab",
@@ -12866,5 +12889,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-28T04:59:34Z"
+ "generated": "2026-12-28T05:38:31Z"
 }
