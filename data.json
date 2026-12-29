@@ -18,8 +18,123 @@
     "yijing-ai-backup.netlify.app"
    ],
    "cat": "程式／內部倉庫",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "shuxinyi",
+   "name": "舒心儀｜躺著，讓循環動起來・台灣首創氣動按摩循環儀",
+   "desc": "舒心儀氣動按摩循環儀：小腿、大腿、臀部三段律動，躺著享受60分鐘被動運動。體驗、租賃、買斷與百工百業合作，全省服務。",
+   "url": "https://event.bymyway.com/curated/shuxinyi/",
+   "repoUrl": "https://github.com/Coach1973/shuxinyi",
+   "repo": "shuxinyi",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/shuxinyi",
+    "event.bymyway.com/curated/shuxinyi",
+    "event.bymyway.com/shuxinyi",
+    "shuxinyi.bymyway.com",
+    "shuxinyi.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-29",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "peipei-ai-backup",
+   "name": "peipei-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
+   "repo": "peipei-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-ai-backup",
+    "event.bymyway.com/curated/peipei-ai-backup",
+    "event.bymyway.com/peipei-ai-backup",
+    "peipei-ai-backup.bymyway.com",
+    "peipei-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-29",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "mac-openclaw-workflows",
+   "name": "mac-openclaw-workflows",
+   "desc": "",
+   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repo": "mac-openclaw-workflows",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/mac-openclaw-workflows",
+    "event.bymyway.com/curated/mac-openclaw-workflows",
+    "event.bymyway.com/mac-openclaw-workflows",
+    "mac-openclaw-workflows.bymyway.com",
+    "mac-openclaw-workflows.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-29",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "coach888",
+   "name": "大樹AI作品總覽（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/coach888/",
+   "repoUrl": "https://github.com/Coach1973/coach888",
+   "repo": "coach888",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coach888",
+    "coach888.bymyway.com",
+    "coach888.netlify.app",
+    "event.bymyway.com/coach888",
+    "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-29",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "albert-chen",
+   "name": "陳谷枝 Albert Chen｜GT-Amar 伴永年饗食坊創辦人",
+   "desc": "陳谷枝 Albert Chen，從資訊安全到手工巧克力與義式冰淇淋，GT-Amar 伴永年饗食坊創辦人，專注樂齡健康養生休閒食品。",
+   "url": "https://event.bymyway.com/curated/albert-chen/",
+   "repoUrl": "https://github.com/Coach1973/albert-chen",
+   "repo": "albert-chen",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "albert-chen.bymyway.com",
+    "albert-chen.netlify.app",
+    "coach1973.github.io/albert-chen",
+    "event.bymyway.com/albert-chen",
+    "event.bymyway.com/curated/albert-chen"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-29",
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -48,22 +163,22 @@
    "aliases": []
   },
   {
-   "id": "shuxinyi",
-   "name": "舒心儀｜躺著，讓循環動起來・台灣首創氣動按摩循環儀",
-   "desc": "舒心儀氣動按摩循環儀：小腿、大腿、臀部三段律動，躺著享受60分鐘被動運動。體驗、租賃、買斷與百工百業合作，全省服務。",
-   "url": "https://event.bymyway.com/curated/shuxinyi/",
-   "repoUrl": "https://github.com/Coach1973/shuxinyi",
-   "repo": "shuxinyi",
+   "id": "skyteam",
+   "name": "人才軍火庫顧問師天團",
+   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
+   "url": "https://event.bymyway.com/curated/skyteam/",
+   "repoUrl": "https://github.com/Coach1973/skyteam",
+   "repo": "skyteam",
    "private": false,
    "archived": false,
    "keys": [
-    "coach1973.github.io/shuxinyi",
-    "event.bymyway.com/curated/shuxinyi",
-    "event.bymyway.com/shuxinyi",
-    "shuxinyi.bymyway.com",
-    "shuxinyi.netlify.app"
+    "coach1973.github.io/skyteam",
+    "event.bymyway.com/curated/skyteam",
+    "event.bymyway.com/skyteam",
+    "skyteam.bymyway.com",
+    "skyteam.netlify.app"
    ],
-   "cat": "策展・樂",
+   "cat": "教練個人創作",
    "updated": "2026-12-28",
    "inRegistry": true,
    "delisted": false,
@@ -94,29 +209,6 @@
    "aliases": []
   },
   {
-   "id": "peipei-ai-backup",
-   "name": "peipei-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
-   "repo": "peipei-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-ai-backup",
-    "event.bymyway.com/curated/peipei-ai-backup",
-    "event.bymyway.com/peipei-ai-backup",
-    "peipei-ai-backup.bymyway.com",
-    "peipei-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-28",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "matt-yao",
    "name": "麥特姚 Matt Yao｜Swee Vital 光療苑品牌主理人",
    "desc": "麥特姚，Swee Vital 光療苑共同創辦人。在光療苑，用暖光與聲波，陪下班後腦袋還在加班的人慢下來。",
@@ -135,29 +227,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-28",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "mac-openclaw-workflows",
-   "name": "mac-openclaw-workflows",
-   "desc": "",
-   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repo": "mac-openclaw-workflows",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/mac-openclaw-workflows",
-    "event.bymyway.com/curated/mac-openclaw-workflows",
-    "event.bymyway.com/mac-openclaw-workflows",
-    "mac-openclaw-workflows.bymyway.com",
-    "mac-openclaw-workflows.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-28",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -208,6 +277,34 @@
    "unlistedAt": "",
    "aliases": [
     "大教練"
+   ]
+  },
+  {
+   "id": "dr-soonlin",
+   "name": "Dr. Soonlin｜教學進化學院創辦人・講師教練",
+   "desc": "Dr. Soonlin，資訊教育博士、教學進化學院創辦人，陪專業人士把專業變成學員聽得懂、想跟著學的課程與品牌。",
+   "url": "https://event.bymyway.com/curated/dr-soonlin/",
+   "repoUrl": "https://github.com/Coach1973/dr-soonlin",
+   "repo": "dr-soonlin",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dr-soonlin",
+    "dr-soonlin.bymyway.com",
+    "dr-soonlin.netlify.app",
+    "event.bymyway.com/curated/dr-soonlin",
+    "event.bymyway.com/curated/dr-soonlin-2",
+    "event.bymyway.com/curated/dr-soonlin-tw",
+    "event.bymyway.com/curated/drsoonlin-2",
+    "event.bymyway.com/dr-soonlin"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-28",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "講教練"
    ]
   },
   {
@@ -273,29 +370,6 @@
     "event.bymyway.com/dashu-coach-ai-lessons"
    ],
    "cat": "程式／內部倉庫",
-   "updated": "2026-12-28",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "coach888",
-   "name": "大樹AI作品總覽（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/coach888/",
-   "repoUrl": "https://github.com/Coach1973/coach888",
-   "repo": "coach888",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/coach888",
-    "coach888.bymyway.com",
-    "coach888.netlify.app",
-    "event.bymyway.com/coach888",
-    "event.bymyway.com/curated/coach888"
-   ],
-   "cat": "GitHub 網頁",
    "updated": "2026-12-28",
    "inRegistry": false,
    "delisted": false,
@@ -564,29 +638,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "skyteam",
-   "name": "人才軍火庫顧問師天團",
-   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
-   "url": "https://event.bymyway.com/curated/skyteam/",
-   "repoUrl": "https://github.com/Coach1973/skyteam",
-   "repo": "skyteam",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/skyteam",
-    "event.bymyway.com/curated/skyteam",
-    "event.bymyway.com/skyteam",
-    "skyteam.bymyway.com",
-    "skyteam.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-26",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "runforfuture",
@@ -1723,34 +1774,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "dr-soonlin",
-   "name": "Dr. Soonlin｜教學進化學院創辦人・講師教練",
-   "desc": "Dr. Soonlin，資訊教育博士、教學進化學院創辦人，陪專業人士把專業變成學員聽得懂、想跟著學的課程與品牌。",
-   "url": "https://event.bymyway.com/curated/dr-soonlin/",
-   "repoUrl": "https://github.com/Coach1973/dr-soonlin",
-   "repo": "dr-soonlin",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dr-soonlin",
-    "dr-soonlin.bymyway.com",
-    "dr-soonlin.netlify.app",
-    "event.bymyway.com/curated/dr-soonlin",
-    "event.bymyway.com/curated/dr-soonlin-2",
-    "event.bymyway.com/curated/dr-soonlin-tw",
-    "event.bymyway.com/curated/drsoonlin-2",
-    "event.bymyway.com/dr-soonlin"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-24",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "講教練"
-   ]
   },
   {
    "id": "coachwu",
@@ -12935,5 +12958,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-28T13:11:57Z"
+ "generated": "2026-12-29T11:42:08Z"
 }
