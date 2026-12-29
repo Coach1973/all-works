@@ -94,6 +94,29 @@
    "aliases": []
   },
   {
+   "id": "lin-bei-ru",
+   "name": "林倍如｜薛林納文化藝術發展有限公司代表人・藝術顧問",
+   "desc": "林倍如，薛林納文化藝術發展有限公司代表人與董事，雕塑大師薛林納的學生助理，深耕藝文服務、藝術品諮詢顧問與國際貿易。",
+   "url": "https://event.bymyway.com/curated/lin-bei-ru/",
+   "repoUrl": "https://github.com/Coach1973/lin-bei-ru",
+   "repo": "lin-bei-ru",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lin-bei-ru",
+    "event.bymyway.com/curated/lin-bei-ru",
+    "event.bymyway.com/lin-bei-ru",
+    "lin-bei-ru.bymyway.com",
+    "lin-bei-ru.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-29",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "coach888",
    "name": "大樹AI作品總覽（個人專用）",
    "desc": "",
@@ -12958,5 +12981,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-29T11:42:08Z"
+ "generated": "2026-12-29T11:53:18Z"
 }
