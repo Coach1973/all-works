@@ -25,6 +25,29 @@
    "aliases": []
   },
   {
+   "id": "wang-qixiang-muse",
+   "name": "王祈祥｜阿娘喂 anyway 磚粿推手・嘉義磚磘社區",
+   "desc": "王祈祥，嘉義磚磘社區發展協會理事、前理事長，愛．幸福社會企業青年工坊計畫負責人，阿娘喂 anyway 磚粿與磚心便當推手，慶生蒸粿共同創辦人。",
+   "url": "https://event.bymyway.com/curated/wang-qixiang-muse/",
+   "repoUrl": "https://github.com/Coach1973/wang-qixiang-muse",
+   "repo": "wang-qixiang-muse",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wang-qixiang-muse",
+    "event.bymyway.com/curated/wang-qixiang-muse",
+    "event.bymyway.com/wang-qixiang-muse",
+    "wang-qixiang-muse.bymyway.com",
+    "wang-qixiang-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-29",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "shuxinyi",
    "name": "舒心儀｜躺著，讓循環動起來・台灣首創氣動按摩循環儀",
    "desc": "舒心儀氣動按摩循環儀：小腿、大腿、臀部三段律動，躺著享受60分鐘被動運動。體驗、租賃、買斷與百工百業合作，全省服務。",
@@ -135,6 +158,29 @@
    "cat": "教練個人創作",
    "updated": "2026-12-29",
    "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "dashu-coach-ai-lessons",
+   "name": "dashu-coach-ai-lessons",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repo": "dashu-coach-ai-lessons",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-coach-ai-lessons",
+    "dashu-coach-ai-lessons.bymyway.com",
+    "dashu-coach-ai-lessons.netlify.app",
+    "event.bymyway.com/curated/dashu-coach-ai-lessons",
+    "event.bymyway.com/dashu-coach-ai-lessons"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-29",
+   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -395,29 +441,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-28",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "dashu-coach-ai-lessons",
-   "name": "dashu-coach-ai-lessons",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repo": "dashu-coach-ai-lessons",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-coach-ai-lessons",
-    "dashu-coach-ai-lessons.bymyway.com",
-    "dashu-coach-ai-lessons.netlify.app",
-    "event.bymyway.com/curated/dashu-coach-ai-lessons",
-    "event.bymyway.com/dashu-coach-ai-lessons"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-28",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -13004,5 +13027,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-29T15:10:54Z"
+ "generated": "2026-12-29T15:16:18Z"
 }
