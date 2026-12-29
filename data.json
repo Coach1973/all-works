@@ -48,6 +48,29 @@
    "aliases": []
   },
   {
+   "id": "shi-zongjian-muse",
+   "name": "石總監 Winston｜創始人 IP 操盤手・黑客商學創始人",
+   "desc": "石總監 Winston，台灣新媒體商業顧問、創始人 IP 操盤手，「上班黑客」與「黑客商學」創始人。全網商業粉逾 50 萬、商業流量破億、輔導學員 4,200+、操盤老闆 90+。讓觀眾需要你，比喜歡你重要。",
+   "url": "https://event.bymyway.com/curated/shi-zongjian-muse/",
+   "repoUrl": "https://github.com/Coach1973/shi-zongjian-muse",
+   "repo": "shi-zongjian-muse",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/shi-zongjian-muse",
+    "event.bymyway.com/curated/shi-zongjian-muse",
+    "event.bymyway.com/shi-zongjian-muse",
+    "shi-zongjian-muse.bymyway.com",
+    "shi-zongjian-muse.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-29",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -12981,5 +13004,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-29T11:53:18Z"
+ "generated": "2026-12-29T15:10:54Z"
 }
