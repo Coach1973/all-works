@@ -234,6 +234,52 @@
    "aliases": []
   },
   {
+   "id": "jiang-sen-hui",
+   "name": "江森輝｜品德教育・反毒・慈善",
+   "desc": "江森輝：高雄市少年觀護慈愛協會創會長、國際獅子會反毒委員會主任委員，以品德教育、反毒、慈善守護青少年與家庭。",
+   "url": "https://event.bymyway.com/curated/jiang-sen-hui/",
+   "repoUrl": "https://github.com/Coach1973/jiang-sen-hui",
+   "repo": "jiang-sen-hui",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/jiang-sen-hui",
+    "event.bymyway.com/curated/jiang-sen-hui",
+    "event.bymyway.com/jiang-sen-hui",
+    "jiang-sen-hui.bymyway.com",
+    "jiang-sen-hui.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "guo-ying-yao",
+   "name": "郭英耀｜工程顧問・監工把關，台南老屋整建",
+   "desc": "郭英耀，台南工程顧問。工地主任出身，受託擔任監工與工程顧問，做工程估算、施工把關與老屋整建顧問。",
+   "url": "https://event.bymyway.com/curated/guo-ying-yao/",
+   "repoUrl": "https://github.com/Coach1973/guo-ying-yao",
+   "repo": "guo-ying-yao",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/guo-ying-yao",
+    "event.bymyway.com/curated/guo-ying-yao",
+    "event.bymyway.com/guo-ying-yao",
+    "guo-ying-yao.bymyway.com",
+    "guo-ying-yao.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "go",
    "name": "大樹入口",
    "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
@@ -13236,5 +13282,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-30T09:33:32Z"
+ "generated": "2026-12-30T10:11:08Z"
 }
