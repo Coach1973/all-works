@@ -330,6 +330,29 @@
    "aliases": []
   },
   {
+   "id": "ai-tezhu-quiz",
+   "name": "AI 特助準備度測驗｜原型",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/ai-tezhu-quiz/",
+   "repoUrl": "https://github.com/Coach1973/ai-tezhu-quiz",
+   "repo": "ai-tezhu-quiz",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "ai-tezhu-quiz.bymyway.com",
+    "ai-tezhu-quiz.netlify.app",
+    "coach1973.github.io/ai-tezhu-quiz",
+    "event.bymyway.com/ai-tezhu-quiz",
+    "event.bymyway.com/curated/ai-tezhu-quiz"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "wang-qixiang-muse",
    "name": "王祈祥｜阿娘喂 anyway 磚粿推手・嘉義磚磘社區",
    "desc": "王祈祥，嘉義磚磘社區發展協會理事、前理事長，愛．幸福社會企業青年工坊計畫負責人，阿娘喂 anyway 磚粿與磚心便當推手，慶生蒸粿共同創辦人。",
@@ -13167,5 +13190,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-30T05:49:38Z"
+ "generated": "2026-12-30T05:55:07Z"
 }
