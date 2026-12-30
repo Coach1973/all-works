@@ -165,6 +165,29 @@
    "aliases": []
   },
   {
+   "id": "lin-shu-zhen",
+   "name": "林淑珍｜春暉獅子會・品德教育推動者",
+   "desc": "林淑珍，台南市春暉獅子會前會長、國際獅子會300E-1區第22分區主席，長年推動校園品德教育、讀報教育與乾淨校園。",
+   "url": "https://event.bymyway.com/curated/lin-shu-zhen/",
+   "repoUrl": "https://github.com/Coach1973/lin-shu-zhen",
+   "repo": "lin-shu-zhen",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/lin-shu-zhen",
+    "event.bymyway.com/curated/lin-shu-zhen",
+    "event.bymyway.com/lin-shu-zhen",
+    "lin-shu-zhen.bymyway.com",
+    "lin-shu-zhen.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "kong-ai-backup",
    "name": "kong-ai-backup",
    "desc": "",
@@ -13190,5 +13213,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-30T05:55:07Z"
+ "generated": "2026-12-30T07:12:36Z"
 }
