@@ -96,6 +96,29 @@
    "aliases": []
   },
   {
+   "id": "tsai-wei",
+   "name": "蔡筱薇｜臺南市東區市議員（第十選區）連續三屆當選・南應大傑出校友",
+   "desc": "蔡筱薇，臺南市東區（第十選區）市議員，2018、2022、2026 連續三屆當選。台南應用科技大學傑出校友、南應之友聯誼會會員。有薇力，新東區。",
+   "url": "https://event.bymyway.com/curated/tsai-wei/",
+   "repoUrl": "https://github.com/Coach1973/tsai-wei",
+   "repo": "tsai-wei",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tsai-wei",
+    "event.bymyway.com/curated/tsai-wei",
+    "event.bymyway.com/tsai-wei",
+    "tsai-wei.bymyway.com",
+    "tsai-wei.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "superpower-training-data",
    "name": "超能力訓練：來賓回訪與邀約超能力 Data 總覽",
    "desc": "超能力訓練：來賓回訪與邀約超能力 Data 總覽",
@@ -13351,5 +13374,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-30T13:25:29Z"
+ "generated": "2026-12-30T15:32:46Z"
 }
