@@ -281,8 +281,8 @@
   },
   {
    "id": "jiang-sen-hui",
-   "name": "江森輝｜品德教育・反毒・慈善",
-   "desc": "江森輝：高雄市少年觀護慈愛協會創會長、國際獅子會反毒委員會主任委員，以品德教育、反毒、慈善守護青少年與家庭。",
+   "name": "江森煇｜品德教育・反毒・慈善",
+   "desc": "江森煇：高雄市少年觀護慈愛協會創會長、國際獅子會反毒委員會主任委員，以品德教育、反毒、慈善守護青少年與家庭。",
    "url": "https://event.bymyway.com/curated/jiang-sen-hui/",
    "repoUrl": "https://github.com/Coach1973/jiang-sen-hui",
    "repo": "jiang-sen-hui",
@@ -5107,7 +5107,7 @@
    "url": "https://event.bymyway.com/curated/zhenzuan-guests-4/",
    "repoUrl": "https://github.com/Coach1973/zhenzuan-guests-4",
    "repo": "zhenzuan-guests-4",
-   "private": false,
+   "private": true,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhenzuan-guests-4",
@@ -5130,7 +5130,7 @@
    "url": "https://event.bymyway.com/curated/zhenzuan-guests-3/",
    "repoUrl": "https://github.com/Coach1973/zhenzuan-guests-3",
    "repo": "zhenzuan-guests-3",
-   "private": false,
+   "private": true,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhenzuan-guests-3",
@@ -5153,7 +5153,7 @@
    "url": "https://event.bymyway.com/curated/zhenzuan-guests-2/",
    "repoUrl": "https://github.com/Coach1973/zhenzuan-guests-2",
    "repo": "zhenzuan-guests-2",
-   "private": false,
+   "private": true,
    "archived": false,
    "keys": [
     "coach1973.github.io/zhenzuan-guests-2",
@@ -12892,12 +12892,12 @@
   },
   {
    "id": "claude-workflows",
-   "name": "Claude AI 自動化工作流腳本備份",
-   "desc": "Claude AI 自動化工作流腳本備份",
+   "name": "claude-workflows",
+   "desc": "",
    "url": "https://github.com/Coach1973/claude-workflows",
    "repoUrl": "https://github.com/Coach1973/claude-workflows",
    "repo": "claude-workflows",
-   "private": false,
+   "private": true,
    "archived": false,
    "keys": [
     "claude-workflows.bymyway.com",
@@ -13328,5 +13328,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-30T10:42:09Z"
+ "generated": "2026-12-30T12:54:21Z"
 }
