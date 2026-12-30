@@ -234,6 +234,29 @@
    "aliases": []
   },
   {
+   "id": "jiang-sen-hui-shanxin-video",
+   "name": "全國善心慈善團高雄分會長江森煇",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/jiang-sen-hui-shanxin-video/",
+   "repoUrl": "https://github.com/Coach1973/jiang-sen-hui-shanxin-video",
+   "repo": "jiang-sen-hui-shanxin-video",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/jiang-sen-hui-shanxin-video",
+    "event.bymyway.com/curated/jiang-sen-hui-shanxin-video",
+    "event.bymyway.com/jiang-sen-hui-shanxin-video",
+    "jiang-sen-hui-shanxin-video.bymyway.com",
+    "jiang-sen-hui-shanxin-video.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "jiang-sen-hui",
    "name": "江森輝｜品德教育・反毒・慈善",
    "desc": "江森輝：高雄市少年觀護慈愛協會創會長、國際獅子會反毒委員會主任委員，以品德教育、反毒、慈善守護青少年與家庭。",
@@ -13282,5 +13305,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-30T10:11:08Z"
+ "generated": "2026-12-30T10:33:57Z"
 }
