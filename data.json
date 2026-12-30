@@ -73,6 +73,29 @@
    "aliases": []
   },
   {
+   "id": "wu-yi-xuan",
+   "name": "吳怡萱｜跨業交流 × 品德教育 × 美麗健康",
+   "desc": "吳怡萱：中華中小企業跨業交流協會理事長、國際獅子會品德教育推動者、艾琳諾生物科技有限公司創辦人。",
+   "url": "https://event.bymyway.com/curated/wu-yi-xuan/",
+   "repoUrl": "https://github.com/Coach1973/wu-yi-xuan",
+   "repo": "wu-yi-xuan",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wu-yi-xuan",
+    "event.bymyway.com/curated/wu-yi-xuan",
+    "event.bymyway.com/wu-yi-xuan",
+    "wu-yi-xuan.bymyway.com",
+    "wu-yi-xuan.netlify.app"
+   ],
+   "cat": "策展・育",
+   "updated": "2026-12-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "superpower-training-data",
    "name": "超能力訓練：來賓回訪與邀約超能力 Data 總覽",
    "desc": "超能力訓練：來賓回訪與邀約超能力 Data 總覽",
@@ -13328,5 +13351,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-30T12:54:21Z"
+ "generated": "2026-12-30T13:25:29Z"
 }
