@@ -234,6 +234,29 @@
    "aliases": []
   },
   {
+   "id": "jiang-sen-hui-shanxin-video-a",
+   "name": "江森煇善心影片",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/jiang-sen-hui-shanxin-video-a/",
+   "repoUrl": "https://github.com/Coach1973/jiang-sen-hui-shanxin-video-a",
+   "repo": "jiang-sen-hui-shanxin-video-a",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/jiang-sen-hui-shanxin-video-a",
+    "event.bymyway.com/curated/jiang-sen-hui-shanxin-video-a",
+    "event.bymyway.com/jiang-sen-hui-shanxin-video-a",
+    "jiang-sen-hui-shanxin-video-a.bymyway.com",
+    "jiang-sen-hui-shanxin-video-a.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "jiang-sen-hui-shanxin-video",
    "name": "全國善心慈善團高雄分會長江森煇",
    "desc": "",
@@ -13305,5 +13328,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-30T10:33:57Z"
+ "generated": "2026-12-30T10:42:09Z"
 }
