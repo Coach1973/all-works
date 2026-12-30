@@ -119,6 +119,29 @@
    "aliases": []
   },
   {
+   "id": "muse-exchange",
+   "name": "零基礎學 AI｜Muse 邀請碼交換站",
+   "desc": "零基礎學 AI 社群專用 Muse 邀請碼交換站：你領一組碼，你和給碼的夥伴各拿 10 億 token，系統公平輪替，每一組都被輪到。",
+   "url": "https://event.bymyway.com/curated/muse-exchange/",
+   "repoUrl": "https://github.com/Coach1973/muse-exchange",
+   "repo": "muse-exchange",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/muse-exchange",
+    "event.bymyway.com/curated/muse-exchange",
+    "event.bymyway.com/muse-exchange",
+    "muse-exchange.bymyway.com",
+    "muse-exchange.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "mac-openclaw-workflows",
    "name": "mac-openclaw-workflows",
    "desc": "",
@@ -163,6 +186,31 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "go",
+   "name": "大樹入口",
+   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
+   "url": "https://event.bymyway.com/curated/go/",
+   "repoUrl": "https://github.com/Coach1973/go",
+   "repo": "go",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/go",
+    "event.bymyway.com/curated/go",
+    "event.bymyway.com/go",
+    "go.bymyway.com",
+    "go.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
   },
   {
    "id": "fb-groups-funnel",
@@ -556,31 +604,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "go",
-   "name": "大樹入口",
-   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
-   "url": "https://event.bymyway.com/curated/go/",
-   "repoUrl": "https://github.com/Coach1973/go",
-   "repo": "go",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/go",
-    "event.bymyway.com/curated/go",
-    "event.bymyway.com/go",
-    "go.bymyway.com",
-    "go.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-28",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "dr-soonlin",
@@ -13144,5 +13167,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-30T05:40:34Z"
+ "generated": "2026-12-30T05:49:38Z"
 }
