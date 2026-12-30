@@ -50,6 +50,29 @@
    "aliases": []
   },
   {
+   "id": "xiong-yu-xian",
+   "name": "熊育賢｜安平同濟會前會長・品德教育與神韻推廣・艾琳諾生技經營者",
+   "desc": "熊育賢，台南安平國際同濟會前會長、澎嘉南區教育長，長年推動校園品德教育與反毒宣導、推廣神韻藝術，艾琳諾生技經營者，成功大學EMBA碩士。",
+   "url": "https://event.bymyway.com/curated/xiong-yu-xian/",
+   "repoUrl": "https://github.com/Coach1973/xiong-yu-xian",
+   "repo": "xiong-yu-xian",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/xiong-yu-xian",
+    "event.bymyway.com/curated/xiong-yu-xian",
+    "event.bymyway.com/xiong-yu-xian",
+    "xiong-yu-xian.bymyway.com",
+    "xiong-yu-xian.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-30",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "superpower-training-data",
    "name": "超能力訓練：來賓回訪與邀約超能力 Data 總覽",
    "desc": "超能力訓練：來賓回訪與邀約超能力 Data 總覽",
@@ -13213,5 +13236,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-30T07:12:36Z"
+ "generated": "2026-12-30T09:33:32Z"
 }
