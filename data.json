@@ -2,6 +2,31 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "tian-xiao-hui",
+   "name": "田小慧｜FREEYOGA 瑜伽老師・兒童瑜伽・頌缽冥想・皮拉提斯",
+   "desc": "田小慧瑜伽老師：用瑜伽遇見更好的自己。成人瑜伽、兒童瑜伽、頌缽冥想、器械皮拉提斯，14 張專業證照，深入校園、社區與運動中心教學。",
+   "url": "https://event.bymyway.com/curated/tian-xiao-hui/",
+   "repoUrl": "https://github.com/Coach1973/tian-xiao-hui",
+   "repo": "tian-xiao-hui",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/tian-xiao-hui",
+    "event.bymyway.com/curated/tian-xiao-hui",
+    "event.bymyway.com/tian-xiao-hui",
+    "tian-xiao-hui.bymyway.com",
+    "tian-xiao-hui.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2026-12-31",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "瑜老師"
+   ]
+  },
+  {
    "id": "zero-to-ai-28days",
    "name": "大樹教練《零基礎學 AI・28 天每天 10 分鐘實戰落地課程》互動圖文總藍圖",
    "desc": "大樹教練《零基礎學 AI・28 天每天 10 分鐘實戰落地課程》互動圖文總藍圖",
@@ -13374,5 +13399,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-30T15:32:46Z"
+ "generated": "2026-12-30T17:57:38Z"
 }
