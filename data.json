@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "yijing-ai-backup",
+   "name": "yijing-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/yijing-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/yijing-ai-backup",
+   "repo": "yijing-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/yijing-ai-backup",
+    "event.bymyway.com/curated/yijing-ai-backup",
+    "event.bymyway.com/yijing-ai-backup",
+    "yijing-ai-backup.bymyway.com",
+    "yijing-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-31",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "tian-xiao-hui",
    "name": "田小慧｜FREEYOGA 瑜伽老師・兒童瑜伽・頌缽冥想・皮拉提斯",
    "desc": "田小慧瑜伽老師：用瑜伽遇見更好的自己。成人瑜伽、兒童瑜伽、頌缽冥想、器械皮拉提斯，14 張專業證照，深入校園、社區與運動中心教學。",
@@ -27,6 +50,146 @@
    ]
   },
   {
+   "id": "report-coach",
+   "name": "《報告教練》漫畫｜大樹教練",
+   "desc": "大樹教練把 AI 養成特助的真實踩坑紀錄。《報告教練》漫畫固定網址，捲動閱讀或翻頁閱讀，新集數都在同一頁更新。",
+   "url": "https://event.bymyway.com/curated/report-coach/",
+   "repoUrl": "https://github.com/Coach1973/report-coach",
+   "repo": "report-coach",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/report-coach",
+    "event.bymyway.com/curated/report-coach",
+    "event.bymyway.com/report-coach",
+    "report-coach.bymyway.com",
+    "report-coach.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-31",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "peipei-ai-backup",
+   "name": "peipei-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
+   "repo": "peipei-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-ai-backup",
+    "event.bymyway.com/curated/peipei-ai-backup",
+    "event.bymyway.com/peipei-ai-backup",
+    "peipei-ai-backup.bymyway.com",
+    "peipei-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-31",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "online-seminar",
+   "name": "世界級打法線上座談會｜每週二、四晚上 8 點線上見",
+   "desc": "每週二、四晚上 8 點，線上座談會。跟大樹教練用一套世界級的遊戲規則、世界級的打法，快速連結各領域優秀的人，壯大你的事業。免費參加。",
+   "url": "https://event.bymyway.com/curated/online-seminar/",
+   "repoUrl": "https://github.com/Coach1973/online-seminar",
+   "repo": "online-seminar",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/online-seminar",
+    "event.bymyway.com/curated/online-seminar",
+    "event.bymyway.com/online-seminar",
+    "online-seminar.bymyway.com",
+    "online-seminar.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-31",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "mac-openclaw-workflows",
+   "name": "mac-openclaw-workflows",
+   "desc": "",
+   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
+   "repo": "mac-openclaw-workflows",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/mac-openclaw-workflows",
+    "event.bymyway.com/curated/mac-openclaw-workflows",
+    "event.bymyway.com/mac-openclaw-workflows",
+    "mac-openclaw-workflows.bymyway.com",
+    "mac-openclaw-workflows.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-31",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "kong-ai-backup",
+   "name": "kong-ai-backup",
+   "desc": "",
+   "url": "https://github.com/Coach1973/kong-ai-backup",
+   "repoUrl": "https://github.com/Coach1973/kong-ai-backup",
+   "repo": "kong-ai-backup",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/kong-ai-backup",
+    "event.bymyway.com/curated/kong-ai-backup",
+    "event.bymyway.com/kong-ai-backup",
+    "kong-ai-backup.bymyway.com",
+    "kong-ai-backup.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-31",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "coach888",
+   "name": "大樹AI作品總覽（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/coach888/",
+   "repoUrl": "https://github.com/Coach1973/coach888",
+   "repo": "coach888",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coach888",
+    "coach888.bymyway.com",
+    "coach888.netlify.app",
+    "event.bymyway.com/coach888",
+    "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2026-12-31",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zero-to-ai-28days",
    "name": "大樹教練《零基礎學 AI・28 天每天 10 分鐘實戰落地課程》互動圖文總藍圖",
    "desc": "大樹教練《零基礎學 AI・28 天每天 10 分鐘實戰落地課程》互動圖文總藍圖",
@@ -50,29 +213,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "yijing-ai-backup",
-   "name": "yijing-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/yijing-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/yijing-ai-backup",
-   "repo": "yijing-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/yijing-ai-backup",
-    "event.bymyway.com/curated/yijing-ai-backup",
-    "event.bymyway.com/yijing-ai-backup",
-    "yijing-ai-backup.bymyway.com",
-    "yijing-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-30",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "xiong-yu-xian",
@@ -190,29 +330,6 @@
    "aliases": []
   },
   {
-   "id": "peipei-ai-backup",
-   "name": "peipei-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/peipei-ai-backup",
-   "repo": "peipei-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-ai-backup",
-    "event.bymyway.com/curated/peipei-ai-backup",
-    "event.bymyway.com/peipei-ai-backup",
-    "peipei-ai-backup.bymyway.com",
-    "peipei-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-30",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "muse-exchange",
    "name": "零基礎學 AI｜Muse 邀請碼交換站",
    "desc": "零基礎學 AI 社群專用 Muse 邀請碼交換站：你領一組碼，你和給碼的夥伴各拿 10 億 token，系統公平輪替，每一組都被輪到。",
@@ -236,29 +353,6 @@
    "aliases": []
   },
   {
-   "id": "mac-openclaw-workflows",
-   "name": "mac-openclaw-workflows",
-   "desc": "",
-   "url": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repoUrl": "https://github.com/Coach1973/mac-openclaw-workflows",
-   "repo": "mac-openclaw-workflows",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/mac-openclaw-workflows",
-    "event.bymyway.com/curated/mac-openclaw-workflows",
-    "event.bymyway.com/mac-openclaw-workflows",
-    "mac-openclaw-workflows.bymyway.com",
-    "mac-openclaw-workflows.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-30",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "lin-shu-zhen",
    "name": "林淑珍｜春暉獅子會・品德教育推動者",
    "desc": "林淑珍，台南市春暉獅子會前會長、國際獅子會300E-1區第22分區主席，長年推動校園品德教育、讀報教育與乾淨校園。",
@@ -277,29 +371,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-30",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "kong-ai-backup",
-   "name": "kong-ai-backup",
-   "desc": "",
-   "url": "https://github.com/Coach1973/kong-ai-backup",
-   "repoUrl": "https://github.com/Coach1973/kong-ai-backup",
-   "repo": "kong-ai-backup",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/kong-ai-backup",
-    "event.bymyway.com/curated/kong-ai-backup",
-    "event.bymyway.com/kong-ai-backup",
-    "kong-ai-backup.bymyway.com",
-    "kong-ai-backup.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-30",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -461,29 +532,6 @@
     "event.bymyway.com/dashu-coach-ai-lessons"
    ],
    "cat": "程式／內部倉庫",
-   "updated": "2026-12-30",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "coach888",
-   "name": "大樹AI作品總覽（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/coach888/",
-   "repoUrl": "https://github.com/Coach1973/coach888",
-   "repo": "coach888",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/coach888",
-    "coach888.bymyway.com",
-    "coach888.netlify.app",
-    "event.bymyway.com/coach888",
-    "event.bymyway.com/curated/coach888"
-   ],
-   "cat": "GitHub 網頁",
    "updated": "2026-12-30",
    "inRegistry": false,
    "delisted": false,
@@ -5046,29 +5094,6 @@
     "event.bymyway.com/xmas-gift-1213",
     "xmas-gift-1213.bymyway.com",
     "xmas-gift-1213.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-12",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "online-seminar",
-   "name": "世界級打法線上座談會｜每週二、四晚上 8 點線上見",
-   "desc": "每週二、四晚上 8 點，線上座談會。跟大樹教練用一套世界級的遊戲規則、世界級的打法，快速連結各領域優秀的人，壯大你的事業。免費參加。",
-   "url": "https://event.bymyway.com/curated/online-seminar/",
-   "repoUrl": "https://github.com/Coach1973/online-seminar",
-   "repo": "online-seminar",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/online-seminar",
-    "event.bymyway.com/curated/online-seminar",
-    "event.bymyway.com/online-seminar",
-    "online-seminar.bymyway.com",
-    "online-seminar.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2026-12-12",
@@ -13399,5 +13424,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-30T17:57:38Z"
+ "generated": "2026-12-31T03:37:41Z"
 }
