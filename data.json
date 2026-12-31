@@ -167,6 +167,29 @@
    "aliases": []
   },
   {
+   "id": "kao-chenlong",
+   "name": "高見龍 Eddie Kao｜希望寫一輩子程式的電腦阿宅",
+   "desc": "高見龍，開發者、講師、作者。五倍學院負責人，WebConf Taiwan 與 PHPConf Taiwan 發起人，《為你自己學 Git》《為你自己學 Python》作者，iThome 鐵人賽多次冠軍。",
+   "url": "https://event.bymyway.com/curated/kao-chenlong/",
+   "repoUrl": "https://github.com/Coach1973/kao-chenlong",
+   "repo": "kao-chenlong",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/kao-chenlong",
+    "event.bymyway.com/curated/kao-chenlong",
+    "event.bymyway.com/kao-chenlong",
+    "kao-chenlong.bymyway.com",
+    "kao-chenlong.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2026-12-31",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "go",
    "name": "大樹入口",
    "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
@@ -190,6 +213,29 @@
    "aliases": [
     "大教練"
    ]
+  },
+  {
+   "id": "dashu-coach-ai-lessons",
+   "name": "dashu-coach-ai-lessons",
+   "desc": "",
+   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
+   "repo": "dashu-coach-ai-lessons",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/dashu-coach-ai-lessons",
+    "dashu-coach-ai-lessons.bymyway.com",
+    "dashu-coach-ai-lessons.netlify.app",
+    "event.bymyway.com/curated/dashu-coach-ai-lessons",
+    "event.bymyway.com/dashu-coach-ai-lessons"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2026-12-31",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "coach888",
@@ -534,29 +580,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-30",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "dashu-coach-ai-lessons",
-   "name": "dashu-coach-ai-lessons",
-   "desc": "",
-   "url": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repoUrl": "https://github.com/Coach1973/dashu-coach-ai-lessons",
-   "repo": "dashu-coach-ai-lessons",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/dashu-coach-ai-lessons",
-    "dashu-coach-ai-lessons.bymyway.com",
-    "dashu-coach-ai-lessons.netlify.app",
-    "event.bymyway.com/curated/dashu-coach-ai-lessons",
-    "event.bymyway.com/dashu-coach-ai-lessons"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-30",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -13424,5 +13447,5 @@
    "aliases": []
   }
  ],
- "generated": "2026-12-31T03:51:05Z"
+ "generated": "2026-12-31T04:04:53Z"
 }
