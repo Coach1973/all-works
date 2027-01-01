@@ -430,6 +430,31 @@
    "aliases": []
   },
   {
+   "id": "cai-yiru",
+   "name": "蔡宜儒｜A咖本舖 AKKA.Coffee 業務主任",
+   "desc": "蔡宜儒，台中咖啡烘焙品牌 A咖本舖（AKKA.Coffee）業務主任，與咖啡烘焙師莊以新共同經營，義式咖啡結構與精品淺烘焙，家用好上手、商用穩定。",
+   "url": "https://event.bymyway.com/curated/cai-yiru/",
+   "repoUrl": "https://github.com/Coach1973/cai-yiru",
+   "repo": "cai-yiru",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "cai-yiru.bymyway.com",
+    "cai-yiru.netlify.app",
+    "coach1973.github.io/cai-yiru",
+    "event.bymyway.com/cai-yiru",
+    "event.bymyway.com/curated/cai-yiru"
+   ],
+   "cat": "策展・食",
+   "updated": "2027-01-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "業主任"
+   ]
+  },
+  {
    "id": "all-works",
    "name": "完整作品一覽（教練自用清單，noindex）",
    "desc": "完整作品一覽（教練自用清單，noindex）",
@@ -13662,5 +13687,5 @@
    "aliases": []
   }
  ],
- "generated": "2027-01-01T12:31:04Z"
+ "generated": "2027-01-01T12:33:23Z"
 }
