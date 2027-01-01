@@ -265,6 +265,29 @@
    ]
   },
   {
+   "id": "he-wanjing",
+   "name": "何琬菁｜玉山人壽資深業務主管・資產傳承規劃",
+   "desc": "何琬菁，玉山人壽（原三商美邦人壽）1453通訊處資深業務主管，專長人身保險、退休理財與資產傳承規劃，BNI資產傳承主題主講人。",
+   "url": "https://event.bymyway.com/curated/he-wanjing/",
+   "repoUrl": "https://github.com/Coach1973/he-wanjing",
+   "repo": "he-wanjing",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/he-wanjing",
+    "event.bymyway.com/curated/he-wanjing",
+    "event.bymyway.com/he-wanjing",
+    "he-wanjing.bymyway.com",
+    "he-wanjing.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2027-01-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "go",
    "name": "大樹入口",
    "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
@@ -13591,5 +13614,5 @@
    "aliases": []
   }
  ],
- "generated": "2027-01-01T12:16:14Z"
+ "generated": "2027-01-01T12:20:34Z"
 }
