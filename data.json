@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zhuang-youjun",
+   "name": "莊佑駿｜碳管家監察人・Soletec 超鐵安全鞋創辦人",
+   "desc": "莊佑駿，碳管家科技監察人與顧問、Soletec 超鐵安全鞋創辦人。碳健檢啟動永續第一步，工作就該穿好鞋。",
+   "url": "https://event.bymyway.com/curated/zhuang-youjun/",
+   "repoUrl": "https://github.com/Coach1973/zhuang-youjun",
+   "repo": "zhuang-youjun",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhuang-youjun",
+    "event.bymyway.com/curated/zhuang-youjun",
+    "event.bymyway.com/zhuang-youjun",
+    "zhuang-youjun.bymyway.com",
+    "zhuang-youjun.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2027-01-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zheng-zhixian",
    "name": "鄭志先｜AI 工具客製化・為企業量身打造專用 AI",
    "desc": "元智大學工管系博士生鄭志先，十年製造業現場、五年 AI 實作，為企業量身打造專用 AI 工具與模型。",
@@ -46,6 +69,31 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
+  },
+  {
+   "id": "xihuan-ni-song",
+   "name": "喜歡你｜大樹教練",
+   "desc": "《喜歡你》男生版／女生版，歌詞逐句同步跟唱。",
+   "url": "https://event.bymyway.com/curated/xihuan-ni-song/",
+   "repoUrl": "https://github.com/Coach1973/xihuan-ni-song",
+   "repo": "xihuan-ni-song",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/xihuan-ni-song",
+    "event.bymyway.com/curated/xihuan-ni-song",
+    "event.bymyway.com/xihuan-ni-song",
+    "xihuan-ni-song.bymyway.com",
+    "xihuan-ni-song.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2027-01-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
   },
   {
    "id": "wang-tianci",
@@ -165,29 +213,6 @@
    "aliases": [
     "大教練"
    ]
-  },
-  {
-   "id": "reg:zhuang-youjun",
-   "name": "莊佑駿｜碳管家監察人・Soletec 超鐵安全鞋創辦人",
-   "desc": "莊佑駿，碳管家科技監察人與顧問、Soletec 超鐵安全鞋創辦人。碳健檢啟動永續第一步，工作就該穿好鞋。",
-   "url": "https://event.bymyway.com/curated/zhuang-youjun/",
-   "repoUrl": "",
-   "repo": "",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/zhuang-youjun",
-    "event.bymyway.com/curated/zhuang-youjun",
-    "event.bymyway.com/zhuang-youjun",
-    "zhuang-youjun.bymyway.com",
-    "zhuang-youjun.netlify.app"
-   ],
-   "cat": "策展・樂",
-   "updated": "2027-01-01",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "peipei-ai-backup",
@@ -499,6 +524,30 @@
    "aliases": [
     "業主任"
    ]
+  },
+  {
+   "id": "bni-chapters",
+   "name": "BNI大台南南區・分會列表",
+   "desc": "",
+   "url": "https://chapters.bymyway.com/",
+   "repoUrl": "https://github.com/Coach1973/bni-chapters",
+   "repo": "bni-chapters",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "bni-chapters.bymyway.com",
+    "bni-chapters.netlify.app",
+    "chapters.bymyway.com",
+    "coach1973.github.io/bni-chapters",
+    "event.bymyway.com/bni-chapters",
+    "event.bymyway.com/curated/bni-chapters"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2027-01-01",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
   },
   {
    "id": "all-works",
@@ -847,30 +896,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-31",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "bni-chapters",
-   "name": "BNI大台南南區・分會列表",
-   "desc": "",
-   "url": "https://chapters.bymyway.com/",
-   "repoUrl": "https://github.com/Coach1973/bni-chapters",
-   "repo": "bni-chapters",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "bni-chapters.bymyway.com",
-    "bni-chapters.netlify.app",
-    "chapters.bymyway.com",
-    "coach1973.github.io/bni-chapters",
-    "event.bymyway.com/bni-chapters",
-    "event.bymyway.com/curated/bni-chapters"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-31",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -13733,5 +13758,5 @@
    "aliases": []
   }
  ],
- "generated": "2027-01-01T12:43:06Z"
+ "generated": "2027-01-01T14:48:43Z"
 }
