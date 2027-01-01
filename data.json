@@ -48,6 +48,29 @@
    "aliases": []
   },
   {
+   "id": "wang-tianci",
+   "name": "王天賜｜賜果源・從選果到平台",
+   "desc": "王天賜，志立商流股份有限公司負責人、賜果源水果銷售代表。為耕者謀利，為食者造福。",
+   "url": "https://event.bymyway.com/curated/wang-tianci/",
+   "repoUrl": "https://github.com/Coach1973/wang-tianci",
+   "repo": "wang-tianci",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wang-tianci",
+    "event.bymyway.com/curated/wang-tianci",
+    "event.bymyway.com/wang-tianci",
+    "wang-tianci.bymyway.com",
+    "wang-tianci.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2027-01-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "wang-muxuan",
    "name": "王慕玄 Eric｜誠信汽車商行・藏玖餐酒館・BNI 真海盛分會",
    "desc": "王慕玄 Eric，誠信汽車商行，經營藏玖餐酒館，BNI 真海盛分會會員。白天談車，夜晚藏玖。",
@@ -13687,5 +13710,5 @@
    "aliases": []
   }
  ],
- "generated": "2027-01-01T12:33:23Z"
+ "generated": "2027-01-01T12:38:17Z"
 }
