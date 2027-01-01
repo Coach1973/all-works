@@ -167,6 +167,29 @@
    ]
   },
   {
+   "id": "reg:zhuang-youjun",
+   "name": "莊佑駿｜碳管家監察人・Soletec 超鐵安全鞋創辦人",
+   "desc": "莊佑駿，碳管家科技監察人與顧問、Soletec 超鐵安全鞋創辦人。碳健檢啟動永續第一步，工作就該穿好鞋。",
+   "url": "https://event.bymyway.com/curated/zhuang-youjun/",
+   "repoUrl": "",
+   "repo": "",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zhuang-youjun",
+    "event.bymyway.com/curated/zhuang-youjun",
+    "event.bymyway.com/zhuang-youjun",
+    "zhuang-youjun.bymyway.com",
+    "zhuang-youjun.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2027-01-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "peipei-ai-backup",
    "name": "peipei-ai-backup",
    "desc": "",
@@ -13710,5 +13733,5 @@
    "aliases": []
   }
  ],
- "generated": "2027-01-01T12:38:17Z"
+ "generated": "2027-01-01T12:43:06Z"
 }
