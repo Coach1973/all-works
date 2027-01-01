@@ -94,6 +94,31 @@
    "aliases": []
   },
   {
+   "id": "liu-junhao",
+   "name": "劉鈞豪律師｜企業法律風險管理・台中執業律師",
+   "desc": "劉鈞豪律師，劉鈞豪律師事務所主持律師、靜宜大學法律學系兼任講師，專長企業法律風險管理、勞資、家事、刑事與長照法規。",
+   "url": "https://event.bymyway.com/curated/liu-junhao/",
+   "repoUrl": "https://github.com/Coach1973/liu-junhao",
+   "repo": "liu-junhao",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/liu-junhao",
+    "event.bymyway.com/curated/liu-junhao",
+    "event.bymyway.com/liu-junhao",
+    "liu-junhao.bymyway.com",
+    "liu-junhao.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2027-01-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "劉律師"
+   ]
+  },
+  {
    "id": "jiang-yilun",
    "name": "江宜倫老師｜鋼琴・歌唱老師・《音樂。人生。診聊室》主持人",
    "desc": "台中音樂課工作室江宜倫（泡芙老師 Eleen）：鋼琴、歌唱、古箏、小提琴教學，Podcast《音樂。人生。診聊室》主持人，BNI 大台南南區真誠線上分會夥伴。",
@@ -162,6 +187,29 @@
     "event.bymyway.com/dashu-coach-ai-lessons"
    ],
    "cat": "程式／內部倉庫",
+   "updated": "2027-01-01",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "coach888",
+   "name": "大樹AI作品總覽（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/coach888/",
+   "repoUrl": "https://github.com/Coach1973/coach888",
+   "repo": "coach888",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coach888",
+    "coach888.bymyway.com",
+    "coach888.netlify.app",
+    "event.bymyway.com/coach888",
+    "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
    "updated": "2027-01-01",
    "inRegistry": false,
    "delisted": false,
@@ -492,29 +540,6 @@
    "cat": "教練個人創作",
    "updated": "2026-12-31",
    "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "coach888",
-   "name": "大樹AI作品總覽（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/coach888/",
-   "repoUrl": "https://github.com/Coach1973/coach888",
-   "repo": "coach888",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/coach888",
-    "coach888.bymyway.com",
-    "coach888.netlify.app",
-    "event.bymyway.com/coach888",
-    "event.bymyway.com/curated/coach888"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-31",
-   "inRegistry": false,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -13472,5 +13497,5 @@
    "aliases": []
   }
  ],
- "generated": "2027-01-01T11:33:23Z"
+ "generated": "2027-01-01T11:49:24Z"
 }
