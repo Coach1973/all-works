@@ -238,6 +238,31 @@
    ]
   },
   {
+   "id": "li-jiemin",
+   "name": "李杰珉 Alex｜劍道小哥・智匯保經行銷總監",
+   "desc": "李杰珉（劍道小哥 Alex）：國立臺灣體育運動大學休閒運動管理研究所碩士、劍道選手與教練、健身教練，2026 年 9 月晉升智匯保險經紀人公司行銷總監。",
+   "url": "https://event.bymyway.com/curated/li-jiemin/",
+   "repoUrl": "https://github.com/Coach1973/li-jiemin",
+   "repo": "li-jiemin",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/li-jiemin",
+    "event.bymyway.com/curated/li-jiemin",
+    "event.bymyway.com/li-jiemin",
+    "li-jiemin.bymyway.com",
+    "li-jiemin.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2027-01-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "健教練"
+   ]
+  },
+  {
    "id": "jiang-yilun",
    "name": "江宜倫老師｜鋼琴・歌唱老師・《音樂。人生。診聊室》主持人",
    "desc": "台中音樂課工作室江宜倫（泡芙老師 Eleen）：鋼琴、歌唱、古箏、小提琴教學，Podcast《音樂。人生。診聊室》主持人，BNI 大台南南區真誠線上分會夥伴。",
@@ -13614,5 +13639,5 @@
    "aliases": []
   }
  ],
- "generated": "2027-01-01T12:20:34Z"
+ "generated": "2027-01-01T12:23:28Z"
 }
