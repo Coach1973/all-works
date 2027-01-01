@@ -96,6 +96,31 @@
    ]
   },
   {
+   "id": "wenda-song",
+   "name": "問答｜大樹教練",
+   "desc": "《問答》今晚一起來問答——我問大樹快樂是什麼，大樹沒說，我已經懂了。歌詞逐句同步跟唱。",
+   "url": "https://event.bymyway.com/curated/wenda-song/",
+   "repoUrl": "https://github.com/Coach1973/wenda-song",
+   "repo": "wenda-song",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/wenda-song",
+    "event.bymyway.com/curated/wenda-song",
+    "event.bymyway.com/wenda-song",
+    "wenda-song.bymyway.com",
+    "wenda-song.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2027-01-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "wang-tianci",
    "name": "王天賜｜賜果源・從選果到平台",
    "desc": "王天賜，志立商流股份有限公司負責人、賜果源水果銷售代表。為耕者謀利，為食者造福。",
@@ -13758,5 +13783,5 @@
    "aliases": []
   }
  ],
- "generated": "2027-01-01T14:48:43Z"
+ "generated": "2027-01-01T14:53:31Z"
 }
