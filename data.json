@@ -2,6 +2,31 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "yaoyue-tegongdui",
+   "name": "邀約特攻隊｜大樹教練",
+   "desc": "《邀約特攻隊》POP 版／ROCK 版雙版本切換，歌詞逐句同步跟唱。",
+   "url": "https://event.bymyway.com/curated/yaoyue-tegongdui/",
+   "repoUrl": "https://github.com/Coach1973/yaoyue-tegongdui",
+   "repo": "yaoyue-tegongdui",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/yaoyue-tegongdui",
+    "event.bymyway.com/curated/yaoyue-tegongdui",
+    "event.bymyway.com/yaoyue-tegongdui",
+    "yaoyue-tegongdui.bymyway.com",
+    "yaoyue-tegongdui.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2027-01-02",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "zhuang-youjun",
    "name": "莊佑駿｜碳管家監察人・Soletec 超鐵安全鞋創辦人",
    "desc": "莊佑駿，碳管家科技監察人與顧問、Soletec 超鐵安全鞋創辦人。碳健檢啟動永續第一步，工作就該穿好鞋。",
@@ -13783,5 +13808,5 @@
    "aliases": []
   }
  ],
- "generated": "2027-01-01T14:53:31Z"
+ "generated": "2027-01-01T22:11:33Z"
 }
