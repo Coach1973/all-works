@@ -2,6 +2,29 @@
  "owner": "Coach1973",
  "items": [
   {
+   "id": "zheng-zhixian",
+   "name": "鄭志先｜AI 工具客製化・為企業量身打造專用 AI",
+   "desc": "元智大學工管系博士生鄭志先，十年製造業現場、五年 AI 實作，為企業量身打造專用 AI 工具與模型。",
+   "url": "https://event.bymyway.com/curated/zheng-zhixian/",
+   "repoUrl": "https://github.com/Coach1973/zheng-zhixian",
+   "repo": "zheng-zhixian",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/zheng-zhixian",
+    "event.bymyway.com/curated/zheng-zhixian",
+    "event.bymyway.com/zheng-zhixian",
+    "zheng-zhixian.bymyway.com",
+    "zheng-zhixian.netlify.app"
+   ],
+   "cat": "策展・樂",
+   "updated": "2027-01-01",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "yijing-ai-backup",
    "name": "yijing-ai-backup",
    "desc": "",
@@ -212,6 +235,29 @@
    "cat": "GitHub 網頁",
    "updated": "2027-01-01",
    "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "chen-yanzong",
+   "name": "陳晏綜｜勞資法規顧問・企業勞動法令與風險管理",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/chen-yanzong/",
+   "repoUrl": "https://github.com/Coach1973/chen-yanzong",
+   "repo": "chen-yanzong",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "chen-yanzong.bymyway.com",
+    "chen-yanzong.netlify.app",
+    "coach1973.github.io/chen-yanzong",
+    "event.bymyway.com/chen-yanzong",
+    "event.bymyway.com/curated/chen-yanzong"
+   ],
+   "cat": "策展・樂",
+   "updated": "2027-01-01",
+   "inRegistry": true,
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
@@ -13497,5 +13543,5 @@
    "aliases": []
   }
  ],
- "generated": "2027-01-01T11:49:24Z"
+ "generated": "2027-01-01T11:56:06Z"
 }
