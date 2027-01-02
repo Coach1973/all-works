@@ -192,6 +192,29 @@
    "aliases": []
   },
   {
+   "id": "skyteam",
+   "name": "人才軍火庫顧問師天團",
+   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
+   "url": "https://event.bymyway.com/curated/skyteam/",
+   "repoUrl": "https://github.com/Coach1973/skyteam",
+   "repo": "skyteam",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/skyteam",
+    "event.bymyway.com/curated/skyteam",
+    "event.bymyway.com/skyteam",
+    "skyteam.bymyway.com",
+    "skyteam.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2027-01-02",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "rueihungma",
    "name": "店面戰神小馬哥 馬瑞鴻｜33 年，我在街頭幫夢想找一個門牌",
    "desc": "馬瑞鴻（Alain Ma），店面戰神小馬哥。33 年店面租賃買賣經驗，專營百貨商圈、連鎖品牌展店、醫美診所與黃金店面規劃。",
@@ -212,6 +235,102 @@
    "inRegistry": true,
    "delisted": true,
    "unlistedAt": "2026-12-21 21:30",
+   "aliases": []
+  },
+  {
+   "id": "rs-demo",
+   "name": "反向技能書示範",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/rs-demo/",
+   "repoUrl": "https://github.com/Coach1973/rs-demo",
+   "repo": "rs-demo",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/rs-demo",
+    "event.bymyway.com/curated/rs-demo",
+    "event.bymyway.com/rs-demo",
+    "rs-demo.bymyway.com",
+    "rs-demo.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2027-01-02",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "reverse-skill",
+   "name": "反向操作技能書｜看到喜歡的網頁，拆解後換成你的產品重做",
+   "desc": "大樹教練的反向操作技能書：把別人網站上的特效拆開、看懂，再換成自己的產品與服務重做。附開工指令、技法庫、製作經驗與交付檢查表。",
+   "url": "https://event.bymyway.com/curated/reverse-skill/",
+   "repoUrl": "https://github.com/Coach1973/reverse-skill",
+   "repo": "reverse-skill",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/reverse-skill",
+    "event.bymyway.com/curated/reverse-skill",
+    "event.bymyway.com/reverse-skill",
+    "reverse-skill.bymyway.com",
+    "reverse-skill.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2027-01-02",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "report-coach-ep8-16",
+   "name": "報告教練 第8、13–16集 上線交接包",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/report-coach-ep8-16/",
+   "repoUrl": "https://github.com/Coach1973/report-coach-ep8-16",
+   "repo": "report-coach-ep8-16",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/report-coach-ep8-16",
+    "event.bymyway.com/curated/report-coach-ep8-16",
+    "event.bymyway.com/report-coach-ep8-16",
+    "report-coach-ep8-16.bymyway.com",
+    "report-coach-ep8-16.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2027-01-02",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "報教練"
+   ]
+  },
+  {
+   "id": "peipei-pc-ai",
+   "name": "peipei-pc-ai",
+   "desc": "",
+   "url": "https://github.com/Coach1973/peipei-pc-ai",
+   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
+   "repo": "peipei-pc-ai",
+   "private": true,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/peipei-pc-ai",
+    "event.bymyway.com/curated/peipei-pc-ai",
+    "event.bymyway.com/peipei-pc-ai",
+    "peipei-pc-ai.bymyway.com",
+    "peipei-pc-ai.netlify.app"
+   ],
+   "cat": "程式／內部倉庫",
+   "updated": "2027-01-02",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
    "aliases": []
   },
   {
@@ -284,6 +403,31 @@
    "aliases": []
   },
   {
+   "id": "go",
+   "name": "大樹入口",
+   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
+   "url": "https://event.bymyway.com/curated/go/",
+   "repoUrl": "https://github.com/Coach1973/go",
+   "repo": "go",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/go",
+    "event.bymyway.com/curated/go",
+    "event.bymyway.com/go",
+    "go.bymyway.com",
+    "go.netlify.app"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2027-01-02",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
    "id": "dou-shi-hao-shi-la",
    "name": "都是好事啦｜兒童合唱｜Suno 創作",
    "desc": "一首兒童合唱：遇到好事、遇到難事，都是好事。童趣插畫像 KTV 螢幕一樣輪播，歌詞在底下跟著唱。",
@@ -323,6 +467,29 @@
     "event.bymyway.com/dashu-coach-ai-lessons"
    ],
    "cat": "程式／內部倉庫",
+   "updated": "2027-01-02",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "coach888",
+   "name": "大樹AI作品總覽（個人專用）",
+   "desc": "",
+   "url": "https://coach1973.github.io/coach888/",
+   "repoUrl": "https://github.com/Coach1973/coach888",
+   "repo": "coach888",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "coach1973.github.io/coach888",
+    "coach888.bymyway.com",
+    "coach888.netlify.app",
+    "event.bymyway.com/coach888",
+    "event.bymyway.com/curated/coach888"
+   ],
+   "cat": "GitHub 網頁",
    "updated": "2027-01-02",
    "inRegistry": false,
    "delisted": false,
@@ -377,6 +544,77 @@
    "aliases": []
   },
   {
+   "id": "bigtree-web-guide",
+   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
+   "url": "https://coach1973.github.io/bigtree-web-guide/",
+   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
+   "repo": "bigtree-web-guide",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "bigtree-web-guide.bymyway.com",
+    "bigtree-web-guide.netlify.app",
+    "coach1973.github.io/bigtree-web-guide",
+    "event.bymyway.com/bigtree-web-guide",
+    "event.bymyway.com/curated/bigtree-web-guide"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2027-01-02",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": [
+    "大教練"
+   ]
+  },
+  {
+   "id": "all-works",
+   "name": "完整作品一覽（教練自用清單，noindex）",
+   "desc": "完整作品一覽（教練自用清單，noindex）",
+   "url": "https://coach1973.github.io/all-works/",
+   "repoUrl": "https://github.com/Coach1973/all-works",
+   "repo": "all-works",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "all-works.bymyway.com",
+    "all-works.netlify.app",
+    "coach1973.github.io/all-works",
+    "event.bymyway.com/all-works",
+    "event.bymyway.com/curated/all-works"
+   ],
+   "cat": "GitHub 網頁",
+   "updated": "2027-01-02",
+   "inRegistry": false,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
+   "id": "ai-tezhu-quiz",
+   "name": "AI 特助準備度測驗｜原型",
+   "desc": "",
+   "url": "https://event.bymyway.com/curated/ai-tezhu-quiz/",
+   "repoUrl": "https://github.com/Coach1973/ai-tezhu-quiz",
+   "repo": "ai-tezhu-quiz",
+   "private": false,
+   "archived": false,
+   "keys": [
+    "ai-tezhu-quiz.bymyway.com",
+    "ai-tezhu-quiz.netlify.app",
+    "coach1973.github.io/ai-tezhu-quiz",
+    "event.bymyway.com/ai-tezhu-quiz",
+    "event.bymyway.com/curated/ai-tezhu-quiz"
+   ],
+   "cat": "教練個人創作",
+   "updated": "2027-01-02",
+   "inRegistry": true,
+   "delisted": false,
+   "unlistedAt": "",
+   "aliases": []
+  },
+  {
    "id": "zheng-zhixian",
    "name": "鄭志先｜AI 工具客製化・為企業量身打造專用 AI",
    "desc": "元智大學工管系博士生鄭志先，十年製造業現場、五年 AI 實作，為企業量身打造專用 AI 工具與模型。",
@@ -414,29 +652,6 @@
     "event.bymyway.com/wang-muxuan",
     "wang-muxuan.bymyway.com",
     "wang-muxuan.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2027-01-01",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "skyteam",
-   "name": "人才軍火庫顧問師天團",
-   "desc": "人才軍火庫・顧問師天團。匯聚 AI、品牌、教育、藝術、財金與永續領域的跨界專家，從深厚經歷找到值得同行的專業夥伴。",
-   "url": "https://event.bymyway.com/curated/skyteam/",
-   "repoUrl": "https://github.com/Coach1973/skyteam",
-   "repo": "skyteam",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/skyteam",
-    "event.bymyway.com/curated/skyteam",
-    "event.bymyway.com/skyteam",
-    "skyteam.bymyway.com",
-    "skyteam.netlify.app"
    ],
    "cat": "教練個人創作",
    "updated": "2027-01-01",
@@ -642,54 +857,6 @@
    "aliases": []
   },
   {
-   "id": "go",
-   "name": "大樹入口",
-   "desc": "大樹教練的總入口：六大系列、最常用排行、全部作品一次搜尋。",
-   "url": "https://event.bymyway.com/curated/go/",
-   "repoUrl": "https://github.com/Coach1973/go",
-   "repo": "go",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/go",
-    "event.bymyway.com/curated/go",
-    "event.bymyway.com/go",
-    "go.bymyway.com",
-    "go.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2027-01-01",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
-  },
-  {
-   "id": "coach888",
-   "name": "大樹AI作品總覽（個人專用）",
-   "desc": "",
-   "url": "https://coach1973.github.io/coach888/",
-   "repoUrl": "https://github.com/Coach1973/coach888",
-   "repo": "coach888",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/coach888",
-    "coach888.bymyway.com",
-    "coach888.netlify.app",
-    "event.bymyway.com/coach888",
-    "event.bymyway.com/curated/coach888"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2027-01-01",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "cai-yiru",
    "name": "蔡宜儒｜A咖本舖 AKKA.Coffee 業務主任",
    "desc": "蔡宜儒，台中咖啡烘焙品牌 A咖本舖（AKKA.Coffee）業務主任，與咖啡烘焙師莊以新共同經營，義式咖啡結構與精品淺烘焙，家用好上手、商用穩定。",
@@ -713,52 +880,6 @@
    "aliases": [
     "業主任"
    ]
-  },
-  {
-   "id": "all-works",
-   "name": "完整作品一覽（教練自用清單，noindex）",
-   "desc": "完整作品一覽（教練自用清單，noindex）",
-   "url": "https://coach1973.github.io/all-works/",
-   "repoUrl": "https://github.com/Coach1973/all-works",
-   "repo": "all-works",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "all-works.bymyway.com",
-    "all-works.netlify.app",
-    "coach1973.github.io/all-works",
-    "event.bymyway.com/all-works",
-    "event.bymyway.com/curated/all-works"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2027-01-01",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
-   "id": "ai-tezhu-quiz",
-   "name": "AI 特助準備度測驗｜原型",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/ai-tezhu-quiz/",
-   "repoUrl": "https://github.com/Coach1973/ai-tezhu-quiz",
-   "repo": "ai-tezhu-quiz",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "ai-tezhu-quiz.bymyway.com",
-    "ai-tezhu-quiz.netlify.app",
-    "coach1973.github.io/ai-tezhu-quiz",
-    "event.bymyway.com/ai-tezhu-quiz",
-    "event.bymyway.com/curated/ai-tezhu-quiz"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2027-01-01",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
   },
   {
    "id": "wu-yi-xuan",
@@ -903,29 +1024,6 @@
    "aliases": []
   },
   {
-   "id": "peipei-pc-ai",
-   "name": "peipei-pc-ai",
-   "desc": "",
-   "url": "https://github.com/Coach1973/peipei-pc-ai",
-   "repoUrl": "https://github.com/Coach1973/peipei-pc-ai",
-   "repo": "peipei-pc-ai",
-   "private": true,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/peipei-pc-ai",
-    "event.bymyway.com/curated/peipei-pc-ai",
-    "event.bymyway.com/peipei-pc-ai",
-    "peipei-pc-ai.bymyway.com",
-    "peipei-pc-ai.netlify.app"
-   ],
-   "cat": "程式／內部倉庫",
-   "updated": "2026-12-31",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "online-seminar",
    "name": "世界級打法線上座談會｜每週二、四晚上 8 點線上見",
    "desc": "每週二、四晚上 8 點，線上座談會。跟大樹教練用一套世界級的遊戲規則、世界級的打法，快速連結各領域優秀的人，壯大你的事業。免費參加。",
@@ -1064,31 +1162,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "bigtree-web-guide",
-   "name": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "desc": "大樹教練製作網頁的綜合指令集（TAVA AI／MUSE 共用）",
-   "url": "https://coach1973.github.io/bigtree-web-guide/",
-   "repoUrl": "https://github.com/Coach1973/bigtree-web-guide",
-   "repo": "bigtree-web-guide",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "bigtree-web-guide.bymyway.com",
-    "bigtree-web-guide.netlify.app",
-    "coach1973.github.io/bigtree-web-guide",
-    "event.bymyway.com/bigtree-web-guide",
-    "event.bymyway.com/curated/bigtree-web-guide"
-   ],
-   "cat": "GitHub 網頁",
-   "updated": "2026-12-31",
-   "inRegistry": false,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "zero-to-ai-28days",
@@ -1865,29 +1938,6 @@
    "aliases": []
   },
   {
-   "id": "rs-demo",
-   "name": "反向技能書示範",
-   "desc": "",
-   "url": "https://event.bymyway.com/curated/rs-demo/",
-   "repoUrl": "https://github.com/Coach1973/rs-demo",
-   "repo": "rs-demo",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/rs-demo",
-    "event.bymyway.com/curated/rs-demo",
-    "event.bymyway.com/rs-demo",
-    "rs-demo.bymyway.com",
-    "rs-demo.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-26",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": []
-  },
-  {
    "id": "liu-pinchen",
    "name": "劉品辰 Diane Liu｜理理創意行銷行銷總監・政府補助與 AI 網站行銷顧問",
    "desc": "劉品辰，理理創意行銷行銷總監，協助中小企業善用政府補助資源、AI 網站與數位行銷，讓資源挹注企業發展。",
@@ -2093,31 +2143,6 @@
    "delisted": false,
    "unlistedAt": "",
    "aliases": []
-  },
-  {
-   "id": "reverse-skill",
-   "name": "反向操作技能書｜看到喜歡的網頁，拆解後換成你的產品重做",
-   "desc": "大樹教練的反向操作技能書：把別人網站上的特效拆開、看懂，再換成自己的產品與服務重做。附開工指令、技法庫、製作經驗與交付檢查表。",
-   "url": "https://event.bymyway.com/curated/reverse-skill/",
-   "repoUrl": "https://github.com/Coach1973/reverse-skill",
-   "repo": "reverse-skill",
-   "private": false,
-   "archived": false,
-   "keys": [
-    "coach1973.github.io/reverse-skill",
-    "event.bymyway.com/curated/reverse-skill",
-    "event.bymyway.com/reverse-skill",
-    "reverse-skill.bymyway.com",
-    "reverse-skill.netlify.app"
-   ],
-   "cat": "教練個人創作",
-   "updated": "2026-12-25",
-   "inRegistry": true,
-   "delisted": false,
-   "unlistedAt": "",
-   "aliases": [
-    "大教練"
-   ]
   },
   {
    "id": "real-ai-core9",
@@ -13808,5 +13833,5 @@
    "aliases": []
   }
  ],
- "generated": "2027-01-02T06:34:20Z"
+ "generated": "2027-01-02T14:28:53Z"
 }
